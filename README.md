@@ -20,16 +20,15 @@ Codex and other coding assistants should read [AGENTS.md](AGENTS.md) and the pro
 
 ## Current state
 
-The complete prepared dataset is saved as **`redaabid/iot-prepare-cli/1`**. It contains **14,830,486 retained unique records and 37 features**, derived from 46,649,056 source rows. All eight saved arrays passed shape, dtype and byte-length checks, including the full feature matrix.
+**The entire declared core study is complete: 105/105 evaluated fits and 33/33 SSL pretraining checkpoints.** This includes 96 neural fits, nine Isolation Forest fits, three seeds, three unseen families, all label budgets, masking ablations and four neural novelty scores. All five saved training jobs are COMPLETE. Stage success markers, training source/configuration, cache lineage and exact evaluation populations have been verified.
 
-Two version-1 jobs are **COMPLETE**, with all expected fits and source/cache identities verified on 17 December 2026:
+Read the [complete results and interpretation](docs/evidence/FULL_RESULTS.md), [main overview PDF](docs/evidence/figures/full_study_overview.pdf), and [metric definitions](docs/evidence/METRICS_AND_NEXT_METHOD.md). There are **28 passing synthetic/integrity tests**, separate from real benchmark performance.
 
-- [`redaabid/iot-main-recon-s17`](https://www.kaggle.com/code/redaabid/iot-main-recon-s17): two SSL pretraining stages and nine downstream neural fits.
-- [`redaabid/iot-baseline-recon`](https://www.kaggle.com/code/redaabid/iot-baseline-recon): three CPU Isolation Forest fits, seeds 17, 29 and 43.
+The prepared data remains **`redaabid/iot-prepare-cli/1`**, with **14,830,486 retained unique records and 37 features** derived from 46,649,056 source rows. The known-training pool is capped at two million per holdout; eligible test rows are evaluated in full.
 
-**First real results are available:** nine neural fits for Recon/seed 17 and three Isolation Forest seeds, **12 of the planned 105 fits**. The GPU notebook took about 11.4 minutes; the CPU baseline took about 6.2 minutes. Group masks improve primary AUROC in this first comparison, but strict-threshold recall and total benign alerts remain limitations. Read the [analysis and visual](docs/evidence/ANALYSIS.md) and [verified metrics](docs/evidence/README.md).
+Results are mixed: group masking improves low-label AUROC on Recon and Web, but does not consistently improve the proposal's primary unfamiliar-attack recall at the benign false-positive target. Semantic groups have no demonstrated decisive advantage over shuffled groups. Full-system benign alert rates remain too high. These are reportable findings, not evidence of universal superiority or deployment readiness.
 
-**All 93 remaining fits have now been submitted**, using the original training source, in three saved jobs: `iot-core-recon-completion` (33), `iot-core-web-mirai` (54), and `iot-baselines-web-mirai` (6). Each schedules its own chunks remotely. The laptop can be off while they run. Submission is not a completed result; check the dated [status snapshot](docs/RUN_STATUS.md) and official CLI. The 21 passing local tests separately use synthetic fixtures.
+There is enough core evidence to start the five-page report and video. The next practical additions are final-alert calibration and the separately evaluated discovery/analyst-feedback component. Those extensions are still plans. Do not resubmit completed core experiments. See the dated [run snapshot](docs/RUN_STATUS.md) and [next steps](docs/NEXT_STEPS.md).
 
 ## What the GPU experiment does
 

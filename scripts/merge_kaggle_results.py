@@ -9,8 +9,8 @@ ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/'scripts'))
 
 
-def find_fits(inputs):
-    fits={};duplicates=[];fingerprints={}
+def find_fits(inputs, allow_transform_roundoff=False, compatibility_audit=None):
+    fits={};duplicates=[];fingerprints={};lineages={}
     for root in inputs:
         for path in sorted(Path(root).rglob('metrics.json')):
             directory=path.parent
@@ -28,8 +28,19 @@ def find_fits(inputs):
             holdout=pipeline['holdout']
             fingerprint=identity['cache_fingerprint']
             if holdout in fingerprints and fingerprints[holdout]!=fingerprint:
-                raise ValueError('Different cache populations detected for one holdout; do not combine them')
-            fingerprints[holdout]=fingerprint
+                if not allow_transform_roundoff:
+                    raise ValueError('Different cache populations detected for one holdout; do not combine them')
+                from cache_compatibility import compare_lineage,load_lineage
+                left_meta,left_state=load_lineage(lineages[holdout],holdout)
+                right_meta,right_state=load_lineage(directory,holdout)
+                if left_meta['cache_fingerprint']!=fingerprints[holdout] or right_meta['cache_fingerprint']!=fingerprint:
+                    raise ValueError('Fit identity does not match its saved cache lineage')
+                report=compare_lineage(left_meta,left_state,right_meta,right_state)
+                if compatibility_audit is not None and report not in compatibility_audit:
+                    compatibility_audit.append(report)
+            if holdout not in fingerprints:
+                fingerprints[holdout]=fingerprint
+                lineages[holdout]=directory
             if key in fits:
                 previous=fits[key]
                 if hashlib.sha256(previous.read_bytes()).digest()!=hashlib.sha256(path.read_bytes()).digest():
@@ -41,7 +52,8 @@ def find_fits(inputs):
 
 def main(args):
     from collect_results import collect
-    fits,duplicates=find_fits(args.input)
+    audit=[]
+    fits,duplicates=find_fits(args.input,getattr(args,'allow_transform_roundoff',False),audit)
     if not fits:
         raise ValueError('No completed real study fits found in attached notebook outputs')
     if args.scratch.exists() and any(args.scratch.iterdir()):
@@ -57,7 +69,7 @@ def main(args):
     summary=collect(args.scratch,args.output)
     (args.output/'merge_sources.json').write_text(json.dumps(dict(
         inputs=[str(p) for p in args.input],fits=[str(p) for p in fits.values()],
-        identical_duplicate_results_ignored=duplicates),indent=2))
+        identical_duplicate_results_ignored=duplicates,transform_roundoff_audit=audit),indent=2))
     return summary
 
 
@@ -66,4 +78,6 @@ if __name__=='__main__':
     parser.add_argument('--input',type=Path,nargs='+',default=[Path('/kaggle/input')])
     parser.add_argument('--scratch',type=Path,default=Path('/kaggle/temp/merged-iot-runs'))
     parser.add_argument('--output',type=Path,default=Path('/kaggle/working/final_results'))
+    parser.add_argument('--allow-transform-roundoff',action='store_true',
+        help='Audit <=1e-14 normalization drift only when all selected-index hashes and other lineage fields match; never changes checkpoints')
     main(parser.parse_args())

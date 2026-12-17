@@ -1,5 +1,5 @@
 {
-  "snapshot_utc": "2026-12-17T16:18:29.832406+00:00",
+  "snapshot_utc": "2026-12-17T19:22:18.677295+00:00",
   "benchmark_results_verified": true,
   "prepared": {
     "reference": "redaabid/iot-prepare-cli/1",
@@ -34,9 +34,9 @@
     {
       "reference": "redaabid/iot-core-recon-completion",
       "version": 1,
-      "last_status": "RUNNING",
+      "last_status": "COMPLETE",
       "expected_fits": 33,
-      "completed_fits": null,
+      "completed_fits": 33,
       "source_pin": "cb37cb5eb35d7e55b2773637eebeeb7be37d1387",
       "scheduler_batch_hours": 9,
       "remote_timeout_hours": 11,
@@ -73,9 +73,9 @@
     {
       "reference": "redaabid/iot-core-web-mirai",
       "version": 1,
-      "last_status": "RUNNING",
+      "last_status": "COMPLETE",
       "expected_fits": 54,
-      "completed_fits": null,
+      "completed_fits": 54,
       "source_pin": "cb37cb5eb35d7e55b2773637eebeeb7be37d1387",
       "scheduler_batch_hours": 9,
       "remote_timeout_hours": 11,
@@ -117,9 +117,9 @@
     {
       "reference": "redaabid/iot-baselines-web-mirai",
       "version": 1,
-      "last_status": "RUNNING",
+      "last_status": "COMPLETE",
       "expected_fits": 6,
-      "completed_fits": null,
+      "completed_fits": 6,
       "source_pin": "cb37cb5eb35d7e55b2773637eebeeb7be37d1387",
       "scheduler_batch_hours": 9,
       "remote_timeout_hours": 11,
@@ -161,9 +161,9 @@
   ],
   "full_study_expected_fits": 105,
   "remaining_jobs_automatically_submitted": true,
-  "verified_completed_fits": 12,
-  "remaining_study_fits": 93,
-  "result_scope": "Verified: Recon neural seed 17 and CPU seeds 17/29/43. All remaining fits submitted; completion must be verified.",
+  "verified_completed_fits": 105,
+  "remaining_study_fits": 0,
+  "result_scope": "Complete declared matrix: Recon/Web/Mirai, seeds 17/29/43, all label budgets, masking ablations and four neural novelty scores.",
   "runtime_evidence": {
     "gpu_notebook_last_log_seconds": 681.136738901,
     "gpu_launcher_seconds": 580.0078390449999,
@@ -171,7 +171,7 @@
     "cpu_session_sum_seconds": 319.998997689
   },
   "submitted_study_fits": 105,
-  "local_tests_passed": 21,
+  "local_tests_passed": 28,
   "local_controller_required": false,
   "result_sources": [
     "redaabid/iot-main-recon-s17/1",
@@ -179,5 +179,29 @@
     "redaabid/iot-core-recon-completion/1",
     "redaabid/iot-core-web-mirai/1",
     "redaabid/iot-baselines-web-mirai/1"
-  ]
+  ],
+  "full_study_complete": true,
+  "pretraining_checkpoints_verified": 33,
+  "normalization_roundoff_audit": [
+    {
+      "holdout": "Mirai",
+      "fingerprints": [
+        "6b1e5f6d9206e6a06e889c96484ceaf313d2aa0378cf3e3fddd7b16369f17885",
+        "cfde1135628b7f839767e5006447a23dfa23270075fca5cab86908151f85a607"
+      ],
+      "selected_populations_identical": true,
+      "other_metadata_identical": true,
+      "other_transform_fields_identical": true,
+      "normalization_absolute_tolerance": 1e-14,
+      "max_absolute_difference_by_field": {
+        "mean": 1.1102230246251565e-16,
+        "median": 4.440892098500626e-16,
+        "scale": 2.220446049250313e-16
+      },
+      "note": "Aggregation-only audit. Original fingerprints, files and checkpoint-resume checks are preserved."
+    }
+  ],
+  "evidence": "docs/evidence/full_study.json",
+  "aggregation": "docs/evidence/full_study_aggregate.json",
+  "result_summary": "docs/evidence/FULL_RESULTS.md"
 }

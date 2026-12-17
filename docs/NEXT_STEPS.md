@@ -1,5 +1,7 @@
 # After the first results
 
+Update: all **105 core fits and 33 SSL checkpoints are verified**. Start the report/video from [full results](evidence/FULL_RESULTS.md). Core training is finished; any calibration or analyst-feedback extension is a separate follow-up experiment.
+
 Update, 17 December: the first 12 fits are verified and all 93 remaining fits are now submitted in three saved completion batches. Start with [run status](RUN_STATUS.md), [the first analysis](evidence/ANALYSIS.md), and the live CLI. Do not resubmit the previously unqueued individual chunks. The current core priority is complete evidence and analysis; optional teammate work remains independent.
 
 ## 1. Establish that the results are valid

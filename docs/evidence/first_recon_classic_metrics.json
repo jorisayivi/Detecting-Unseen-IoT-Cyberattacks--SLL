@@ -1,0 +1,861 @@
+{
+  "created_utc": "2026-12-17T19:24:31.077885+00:00",
+  "sources": [
+    {
+      "file": "first_recon.json",
+      "sha256": "c4a63b520fbd52470d9854f75dc5d675ed5ec1c51623c1bcbfeaa3f597458520"
+    }
+  ],
+  "note": "Postprocessing only; no retraining or threshold change. Unknown precision uses all known rejections as false positives. Classifier accuracy/precision/recall/F1 precede rejection.",
+  "fits": [
+    {
+      "pipeline": "Recon_independent_mask_s17_m30",
+      "holdout": "Recon",
+      "seed": 17,
+      "method": "independent_mask",
+      "label_fraction": 0.01,
+      "study": "main",
+      "mask_fraction": 0.3,
+      "unknown_detection": {
+        "positive": "withheld family",
+        "negative": "all known families including benign",
+        "tp": 11257,
+        "fp": 11856,
+        "fn": 122699,
+        "tn": 2819734,
+        "precision": 0.4870419244580972,
+        "recall": 0.08403505628713906,
+        "f1": 0.14333827808160743,
+        "accuracy": 0.9546272423358126,
+        "always_known_accuracy": 0.9548292287491073,
+        "auroc": 0.8474231228282434,
+        "average_precision": 0.2502594468068678
+      },
+      "benign_novelty_rejection_fpr": 0.00967356373157721,
+      "known_classification_before_rejection": {
+        "accuracy": 0.7580599592455123,
+        "macro_precision": 0.6182543885722035,
+        "macro_recall": 0.7188817499620709,
+        "macro_f1": 0.614555655503644,
+        "classes": [
+          {
+            "class_index": 0,
+            "support": 215019,
+            "precision": 0.9223391733824415,
+            "recall": 0.7616861765704426,
+            "f1": 0.8343496711548553
+          },
+          {
+            "class_index": 1,
+            "support": 2604,
+            "precision": 0.08615193908269878,
+            "recall": 0.3736559139784946,
+            "f1": 0.14002014678370986
+          },
+          {
+            "class_index": 2,
+            "support": 1579145,
+            "precision": 0.9419040257965607,
+            "recall": 0.655181126495667,
+            "f1": 0.7728050564949175
+          },
+          {
+            "class_index": 3,
+            "support": 601910,
+            "precision": 0.49822470506000777,
+            "recall": 0.892877672741772,
+            "f1": 0.6395700593358102
+          },
+          {
+            "class_index": 4,
+            "support": 340239,
+            "precision": 0.9864826309231289,
+            "recall": 0.9958911235925335,
+            "f1": 0.9911645505562926
+          },
+          {
+            "class_index": 5,
+            "support": 87856,
+            "precision": 0.8217699884125145,
+            "recall": 0.7749271535239483,
+            "f1": 0.7976614490580184
+          },
+          {
+            "class_index": 6,
+            "support": 4817,
+            "precision": 0.07090825734807192,
+            "recall": 0.5779530828316379,
+            "f1": 0.1263186551419043
+          }
+        ],
+        "scope": "Known test records; softmax classifier before novelty rejection"
+      },
+      "known_macro_f1_after_rejection": 0.6136956057393432,
+      "benign_total_alert_fpr": 0.24266692710876714,
+      "heldout_binary_malicious_recall": 0.684179879960584
+    },
+    {
+      "pipeline": "Recon_independent_mask_s17_m30",
+      "holdout": "Recon",
+      "seed": 17,
+      "method": "independent_mask",
+      "label_fraction": 0.1,
+      "study": "main",
+      "mask_fraction": 0.3,
+      "unknown_detection": {
+        "positive": "withheld family",
+        "negative": "all known families including benign",
+        "tp": 16171,
+        "fp": 37382,
+        "fn": 117785,
+        "tn": 2794208,
+        "precision": 0.3019625417810393,
+        "recall": 0.12071874346800442,
+        "f1": 0.17248238751206607,
+        "accuracy": 0.947676751599874,
+        "always_known_accuracy": 0.9548292287491073,
+        "auroc": 0.6842230162606997,
+        "average_precision": 0.13752353136884227
+      },
+      "benign_novelty_rejection_fpr": 0.009710769745929429,
+      "known_classification_before_rejection": {
+        "accuracy": 0.772099421173263,
+        "macro_precision": 0.6228056091625305,
+        "macro_recall": 0.7569558628094347,
+        "macro_f1": 0.6252195082504941,
+        "classes": [
+          {
+            "class_index": 0,
+            "support": 215019,
+            "precision": 0.9351016584553467,
+            "recall": 0.7520684218603937,
+            "f1": 0.8336568277952628
+          },
+          {
+            "class_index": 1,
+            "support": 2604,
+            "precision": 0.079477858559154,
+            "recall": 0.554147465437788,
+            "f1": 0.13901734104046243
+          },
+          {
+            "class_index": 2,
+            "support": 1579145,
+            "precision": 0.9345344118739428,
+            "recall": 0.686755807731399,
+            "f1": 0.7917113507728495
+          },
+          {
+            "class_index": 3,
+            "support": 601910,
+            "precision": 0.5168903644819764,
+            "recall": 0.8737302919041052,
+            "f1": 0.6495269101135391
+          },
+          {
+            "class_index": 4,
+            "support": 340239,
+            "precision": 0.9889898300337832,
+            "recall": 0.9963584421538977,
+            "f1": 0.9926604618067298
+          },
+          {
+            "class_index": 5,
+            "support": 87856,
+            "precision": 0.8118603769684022,
+            "recall": 0.804532416681843,
+            "f1": 0.8081797860724106
+          },
+          {
+            "class_index": 6,
+            "support": 4817,
+            "precision": 0.09278476376510804,
+            "recall": 0.6310981938966161,
+            "f1": 0.16178388015220457
+          }
+        ],
+        "scope": "Known test records; softmax classifier before novelty rejection"
+      },
+      "known_macro_f1_after_rejection": 0.6203143296286584,
+      "benign_total_alert_fpr": 0.2531125156381529,
+      "heldout_binary_malicious_recall": 0.77535907312849
+    },
+    {
+      "pipeline": "Recon_independent_mask_s17_m30",
+      "holdout": "Recon",
+      "seed": 17,
+      "method": "independent_mask",
+      "label_fraction": 1.0,
+      "study": "main",
+      "mask_fraction": 0.3,
+      "unknown_detection": {
+        "positive": "withheld family",
+        "negative": "all known families including benign",
+        "tp": 1654,
+        "fp": 5327,
+        "fn": 132302,
+        "tn": 2826263,
+        "precision": 0.236928806761209,
+        "recall": 0.012347337931858222,
+        "f1": 0.023471480164896374,
+        "accuracy": 0.9535906709927953,
+        "always_known_accuracy": 0.9548292287491073,
+        "auroc": 0.5670457315396046,
+        "average_precision": 0.08534186550674026
+      },
+      "benign_novelty_rejection_fpr": 0.010092131393039685,
+      "known_classification_before_rejection": {
+        "accuracy": 0.7936717533258699,
+        "macro_precision": 0.6469665606616117,
+        "macro_recall": 0.7930423385303225,
+        "macro_f1": 0.6522665286682265,
+        "classes": [
+          {
+            "class_index": 0,
+            "support": 215019,
+            "precision": 0.9481027369719803,
+            "recall": 0.8005292555541603,
+            "f1": 0.8680888619915779
+          },
+          {
+            "class_index": 1,
+            "support": 2604,
+            "precision": 0.1121599111604664,
+            "recall": 0.620583717357911,
+            "f1": 0.18998354102986126
+          },
+          {
+            "class_index": 2,
+            "support": 1579145,
+            "precision": 0.9426177140699221,
+            "recall": 0.7128800711777575,
+            "f1": 0.8118082537924349
+          },
+          {
+            "class_index": 3,
+            "support": 601910,
+            "precision": 0.5418280741261641,
+            "recall": 0.8858251233573126,
+            "f1": 0.6723830709689136
+          },
+          {
+            "class_index": 4,
+            "support": 340239,
+            "precision": 0.9906989499849748,
+            "recall": 0.9980307959992829,
+            "f1": 0.9943513578410414
+          },
+          {
+            "class_index": 5,
+            "support": 87856,
+            "precision": 0.8924274504919666,
+            "recall": 0.815573210708432,
+            "f1": 0.8522712404695919
+          },
+          {
+            "class_index": 6,
+            "support": 4817,
+            "precision": 0.10093108782580777,
+            "recall": 0.7178741955574008,
+            "f1": 0.17697937458416502
+          }
+        ],
+        "scope": "Known test records; softmax classifier before novelty rejection"
+      },
+      "known_macro_f1_after_rejection": 0.6498955055018504,
+      "benign_total_alert_fpr": 0.2090419916379483,
+      "heldout_binary_malicious_recall": 0.7715891785362358
+    },
+    {
+      "pipeline": "Recon_grouped_mask_s17_m30",
+      "holdout": "Recon",
+      "seed": 17,
+      "method": "grouped_mask",
+      "label_fraction": 0.01,
+      "study": "main",
+      "mask_fraction": 0.3,
+      "unknown_detection": {
+        "positive": "withheld family",
+        "negative": "all known families including benign",
+        "tp": 9170,
+        "fp": 9305,
+        "fn": 124786,
+        "tn": 2822285,
+        "precision": 0.49634641407307173,
+        "recall": 0.06845531368509063,
+        "f1": 0.12031673347285,
+        "accuracy": 0.9547837059347587,
+        "always_known_accuracy": 0.9548292287491073,
+        "auroc": 0.8758632318794922,
+        "average_precision": 0.29204440026324546
+      },
+      "benign_novelty_rejection_fpr": 0.010064226882275519,
+      "known_classification_before_rejection": {
+        "accuracy": 0.7708050953704456,
+        "macro_precision": 0.6270982191079569,
+        "macro_recall": 0.7255489463616721,
+        "macro_f1": 0.6305326346235629,
+        "classes": [
+          {
+            "class_index": 0,
+            "support": 215019,
+            "precision": 0.9164512627997085,
+            "recall": 0.8129142075816556,
+            "f1": 0.861583355103932
+          },
+          {
+            "class_index": 1,
+            "support": 2604,
+            "precision": 0.11003167898627243,
+            "recall": 0.4001536098310292,
+            "f1": 0.1726022859035945
+          },
+          {
+            "class_index": 2,
+            "support": 1579145,
+            "precision": 0.9358668150465612,
+            "recall": 0.6773963125615444,
+            "f1": 0.7859260138191883
+          },
+          {
+            "class_index": 3,
+            "support": 601910,
+            "precision": 0.5104405839376525,
+            "recall": 0.8768221162632287,
+            "f1": 0.645249948650737
+          },
+          {
+            "class_index": 4,
+            "support": 340239,
+            "precision": 0.985633623904531,
+            "recall": 0.9943040039501645,
+            "f1": 0.9899498296196914
+          },
+          {
+            "class_index": 5,
+            "support": 87856,
+            "precision": 0.8456849653808111,
+            "recall": 0.7785353305408851,
+            "f1": 0.810722074720273
+          },
+          {
+            "class_index": 6,
+            "support": 4817,
+            "precision": 0.0855786037001616,
+            "recall": 0.538717043803197,
+            "f1": 0.1476949345475242
+          }
+        ],
+        "scope": "Known test records; softmax classifier before novelty rejection"
+      },
+      "known_macro_f1_after_rejection": 0.6308206217322397,
+      "benign_total_alert_fpr": 0.1927457573516759,
+      "heldout_binary_malicious_recall": 0.6492579653020395
+    },
+    {
+      "pipeline": "Recon_grouped_mask_s17_m30",
+      "holdout": "Recon",
+      "seed": 17,
+      "method": "grouped_mask",
+      "label_fraction": 0.1,
+      "study": "main",
+      "mask_fraction": 0.3,
+      "unknown_detection": {
+        "positive": "withheld family",
+        "negative": "all known families including benign",
+        "tp": 21319,
+        "fp": 25309,
+        "fn": 112637,
+        "tn": 2806281,
+        "precision": 0.4572145491979068,
+        "recall": 0.15914927289557765,
+        "f1": 0.23611172639879502,
+        "accuracy": 0.9534837766805843,
+        "always_known_accuracy": 0.9548292287491073,
+        "auroc": 0.7212116475665611,
+        "average_precision": 0.18302998805816986
+      },
+      "benign_novelty_rejection_fpr": 0.010064226882275519,
+      "known_classification_before_rejection": {
+        "accuracy": 0.769007518743886,
+        "macro_precision": 0.6398704990611679,
+        "macro_recall": 0.7629267680726827,
+        "macro_f1": 0.6403546962054604,
+        "classes": [
+          {
+            "class_index": 0,
+            "support": 215019,
+            "precision": 0.9246253599276992,
+            "recall": 0.818397443946814,
+            "f1": 0.8682743903191188
+          },
+          {
+            "class_index": 1,
+            "support": 2604,
+            "precision": 0.12160940325497288,
+            "recall": 0.5165130568356375,
+            "f1": 0.19686768149882908
+          },
+          {
+            "class_index": 2,
+            "support": 1579145,
+            "precision": 0.946694743460492,
+            "recall": 0.663623036516596,
+            "f1": 0.7802788345521348
+          },
+          {
+            "class_index": 3,
+            "support": 601910,
+            "precision": 0.506743226638385,
+            "recall": 0.9009802129886528,
+            "f1": 0.6486581205015267
+          },
+          {
+            "class_index": 4,
+            "support": 340239,
+            "precision": 0.9866762966220407,
+            "recall": 0.9957647418432337,
+            "f1": 0.9911996863718016
+          },
+          {
+            "class_index": 5,
+            "support": 87856,
+            "precision": 0.8976308204870568,
+            "recall": 0.7727986705518121,
+            "f1": 0.8305503565880094
+          },
+          {
+            "class_index": 6,
+            "support": 4817,
+            "precision": 0.09511364303752863,
+            "recall": 0.6724102138260328,
+            "f1": 0.166653803606802
+          }
+        ],
+        "scope": "Known test records; softmax classifier before novelty rejection"
+      },
+      "known_macro_f1_after_rejection": 0.6371947272542302,
+      "benign_total_alert_fpr": 0.18850892246731685,
+      "heldout_binary_malicious_recall": 0.7634148526381797
+    },
+    {
+      "pipeline": "Recon_grouped_mask_s17_m30",
+      "holdout": "Recon",
+      "seed": 17,
+      "method": "grouped_mask",
+      "label_fraction": 1.0,
+      "study": "main",
+      "mask_fraction": 0.3,
+      "unknown_detection": {
+        "positive": "withheld family",
+        "negative": "all known families including benign",
+        "tp": 16996,
+        "fp": 15839,
+        "fn": 116960,
+        "tn": 2815751,
+        "precision": 0.5176183950053297,
+        "recall": 0.12687748215832065,
+        "f1": 0.2037999652259415,
+        "accuracy": 0.9552193761283757,
+        "always_known_accuracy": 0.9548292287491073,
+        "auroc": 0.6199755762379914,
+        "average_precision": 0.17080366226042784
+      },
+      "benign_novelty_rejection_fpr": 0.009459629149051945,
+      "known_classification_before_rejection": {
+        "accuracy": 0.7915404419425128,
+        "macro_precision": 0.648656717235761,
+        "macro_recall": 0.7927316217304015,
+        "macro_f1": 0.6523932385298024,
+        "classes": [
+          {
+            "class_index": 0,
+            "support": 215019,
+            "precision": 0.9470908908484855,
+            "recall": 0.7902092373232132,
+            "f1": 0.8615667015701496
+          },
+          {
+            "class_index": 1,
+            "support": 2604,
+            "precision": 0.12400435985578939,
+            "recall": 0.5679723502304147,
+            "f1": 0.20356479251255938
+          },
+          {
+            "class_index": 2,
+            "support": 1579145,
+            "precision": 0.9452230861269306,
+            "recall": 0.7078735644921778,
+            "f1": 0.8095091535832223
+          },
+          {
+            "class_index": 3,
+            "support": 601910,
+            "precision": 0.5389483420933034,
+            "recall": 0.8925038627037265,
+            "f1": 0.67206362252835
+          },
+          {
+            "class_index": 4,
+            "support": 340239,
+            "precision": 0.9933799449206735,
+            "recall": 0.9976134423155488,
+            "f1": 0.9954921927241587
+          },
+          {
+            "class_index": 5,
+            "support": 87856,
+            "precision": 0.8964875,
+            "recall": 0.8163244399927153,
+            "f1": 0.8545300733962443
+          },
+          {
+            "class_index": 6,
+            "support": 4817,
+            "precision": 0.09546289680514443,
+            "recall": 0.7766244550550135,
+            "f1": 0.17002613339393252
+          }
+        ],
+        "scope": "Known test records; softmax classifier before novelty rejection"
+      },
+      "known_macro_f1_after_rejection": 0.6479416424929761,
+      "benign_total_alert_fpr": 0.21676223961603394,
+      "heldout_binary_malicious_recall": 0.7932828690017618
+    },
+    {
+      "pipeline": "Recon_supervised_mlp_s17_b001",
+      "holdout": "Recon",
+      "seed": 17,
+      "method": "supervised_mlp",
+      "label_fraction": 0.01,
+      "study": "main",
+      "mask_fraction": 0.3,
+      "unknown_detection": {
+        "positive": "withheld family",
+        "negative": "all known families including benign",
+        "tp": 11348,
+        "fp": 30419,
+        "fn": 122608,
+        "tn": 2801171,
+        "precision": 0.27169775181363276,
+        "recall": 0.08471438382752546,
+        "f1": 0.1291578222543435,
+        "accuracy": 0.9483983725088061,
+        "always_known_accuracy": 0.9548292287491073,
+        "auroc": 0.7377369439904427,
+        "average_precision": 0.11541180212817277
+      },
+      "benign_novelty_rejection_fpr": 0.010273510713006757,
+      "known_classification_before_rejection": {
+        "accuracy": 0.7570407438930071,
+        "macro_precision": 0.6065047684778401,
+        "macro_recall": 0.7017622786002593,
+        "macro_f1": 0.6031170114043451,
+        "classes": [
+          {
+            "class_index": 0,
+            "support": 215019,
+            "precision": 0.9023738309412737,
+            "recall": 0.7520684218603937,
+            "f1": 0.8203935336091501
+          },
+          {
+            "class_index": 1,
+            "support": 2604,
+            "precision": 0.11175910497500595,
+            "recall": 0.36059907834101385,
+            "f1": 0.17063419952753042
+          },
+          {
+            "class_index": 2,
+            "support": 1579145,
+            "precision": 0.9243147470114899,
+            "recall": 0.6759087987486899,
+            "f1": 0.780831493166724
+          },
+          {
+            "class_index": 3,
+            "support": 601910,
+            "precision": 0.5017206679953804,
+            "recall": 0.8552657374026017,
+            "f1": 0.6324374295516182
+          },
+          {
+            "class_index": 4,
+            "support": 340239,
+            "precision": 0.9914694705361164,
+            "recall": 0.9899599987067914,
+            "f1": 0.9907141596564504
+          },
+          {
+            "class_index": 5,
+            "support": 87856,
+            "precision": 0.748280883935921,
+            "recall": 0.6725550901475141,
+            "f1": 0.7084000215800169
+          },
+          {
+            "class_index": 6,
+            "support": 4817,
+            "precision": 0.06561467394969317,
+            "recall": 0.60597882499481,
+            "f1": 0.11840824273892585
+          }
+        ],
+        "scope": "Known test records; softmax classifier before novelty rejection"
+      },
+      "known_macro_f1_after_rejection": 0.5959261833118877,
+      "benign_total_alert_fpr": 0.2563587403903841,
+      "heldout_binary_malicious_recall": 0.7613171489145689
+    },
+    {
+      "pipeline": "Recon_supervised_mlp_s17_b010",
+      "holdout": "Recon",
+      "seed": 17,
+      "method": "supervised_mlp",
+      "label_fraction": 0.1,
+      "study": "main",
+      "mask_fraction": 0.3,
+      "unknown_detection": {
+        "positive": "withheld family",
+        "negative": "all known families including benign",
+        "tp": 25434,
+        "fp": 379479,
+        "fn": 108522,
+        "tn": 2452111,
+        "precision": 0.06281349326892444,
+        "recall": 0.18986831496909434,
+        "f1": 0.09439771076087138,
+        "accuracy": 0.8354431190748685,
+        "always_known_accuracy": 0.9548292287491073,
+        "auroc": 0.5692970069959897,
+        "average_precision": 0.09538225379861817
+      },
+      "benign_novelty_rejection_fpr": 0.009343360354201257,
+      "known_classification_before_rejection": {
+        "accuracy": 0.7606118823699759,
+        "macro_precision": 0.6436408073730755,
+        "macro_recall": 0.7586724434162527,
+        "macro_f1": 0.6449860445796904,
+        "classes": [
+          {
+            "class_index": 0,
+            "support": 215019,
+            "precision": 0.9234462044001746,
+            "recall": 0.8364609639148168,
+            "f1": 0.8778039162095151
+          },
+          {
+            "class_index": 1,
+            "support": 2604,
+            "precision": 0.15064717162032598,
+            "recall": 0.4827188940092166,
+            "f1": 0.22963098282791378
+          },
+          {
+            "class_index": 2,
+            "support": 1579145,
+            "precision": 0.9561188904168915,
+            "recall": 0.6375171374382973,
+            "f1": 0.7649703789511036
+          },
+          {
+            "class_index": 3,
+            "support": 601910,
+            "precision": 0.49337471309646436,
+            "recall": 0.9238806466082969,
+            "f1": 0.6432423710159043
+          },
+          {
+            "class_index": 4,
+            "support": 340239,
+            "precision": 0.9941737988418111,
+            "recall": 0.9945244372338268,
+            "f1": 0.9943490871263212
+          },
+          {
+            "class_index": 5,
+            "support": 87856,
+            "precision": 0.8852444133172509,
+            "recall": 0.7768962848297214,
+            "f1": 0.8275389642274747
+          },
+          {
+            "class_index": 6,
+            "support": 4817,
+            "precision": 0.1024804599186099,
+            "recall": 0.6587087398795931,
+            "f1": 0.17736661169960036
+          }
+        ],
+        "scope": "Known test records; softmax classifier before novelty rejection"
+      },
+      "known_macro_f1_after_rejection": 0.5754418244714066,
+      "benign_total_alert_fpr": 0.16515749770950475,
+      "heldout_binary_malicious_recall": 0.7093448595061065
+    },
+    {
+      "pipeline": "Recon_supervised_mlp_s17_b100",
+      "holdout": "Recon",
+      "seed": 17,
+      "method": "supervised_mlp",
+      "label_fraction": 1.0,
+      "study": "main",
+      "mask_fraction": 0.3,
+      "unknown_detection": {
+        "positive": "withheld family",
+        "negative": "all known families including benign",
+        "tp": 11218,
+        "fp": 96851,
+        "fn": 122738,
+        "tn": 2734739,
+        "precision": 0.10380405111549103,
+        "recall": 0.08374391591268775,
+        "f1": 0.0927011672347898,
+        "accuracy": 0.9259532645927596,
+        "always_known_accuracy": 0.9548292287491073,
+        "auroc": 0.5767330467242946,
+        "average_precision": 0.07032276182700471
+      },
+      "benign_novelty_rejection_fpr": 0.009715420497723457,
+      "known_classification_before_rejection": {
+        "accuracy": 0.7904304648624978,
+        "macro_precision": 0.6526293926347948,
+        "macro_recall": 0.7876779008654692,
+        "macro_f1": 0.656513421929774,
+        "classes": [
+          {
+            "class_index": 0,
+            "support": 215019,
+            "precision": 0.938936592851062,
+            "recall": 0.8309684260460704,
+            "f1": 0.8816593595566884
+          },
+          {
+            "class_index": 1,
+            "support": 2604,
+            "precision": 0.13305984125568537,
+            "recall": 0.5729646697388633,
+            "f1": 0.2159658391836144
+          },
+          {
+            "class_index": 2,
+            "support": 1579145,
+            "precision": 0.9419118568096336,
+            "recall": 0.7047478223975633,
+            "f1": 0.8062507855862893
+          },
+          {
+            "class_index": 3,
+            "support": 601910,
+            "precision": 0.5351798422387154,
+            "recall": 0.885070857769434,
+            "f1": 0.667026014531677
+          },
+          {
+            "class_index": 4,
+            "support": 340239,
+            "precision": 0.9873361048928686,
+            "recall": 0.9981630559694803,
+            "f1": 0.9927200606832124
+          },
+          {
+            "class_index": 5,
+            "support": 87856,
+            "precision": 0.930196310280424,
+            "recall": 0.7879712256419595,
+            "f1": 0.8531972713659808
+          },
+          {
+            "class_index": 6,
+            "support": 4817,
+            "precision": 0.1017852001151742,
+            "recall": 0.7338592484949138,
+            "f1": 0.1787746226009558
+          }
+        ],
+        "scope": "Known test records; softmax classifier before novelty rejection"
+      },
+      "known_macro_f1_after_rejection": 0.6353336395300173,
+      "benign_total_alert_fpr": 0.17753314823341193,
+      "heldout_binary_malicious_recall": 0.7260070470900892
+    },
+    {
+      "pipeline": "Recon_isolation_forest_s17",
+      "holdout": "Recon",
+      "seed": 17,
+      "method": "isolation_forest",
+      "label_fraction": null,
+      "study": "main",
+      "mask_fraction": null,
+      "unknown_detection": {
+        "positive": "withheld family",
+        "negative": "all known families including benign",
+        "tp": 5195,
+        "fp": 161219,
+        "fn": 128761,
+        "tn": 2670371,
+        "precision": 0.031217325465405555,
+        "recall": 0.0387813909044761,
+        "f1": 0.03459067150514366,
+        "accuracy": 0.9022169947793762,
+        "always_known_accuracy": 0.9548292287491073,
+        "auroc": 0.6788775327040415,
+        "average_precision": 0.06660276491632143
+      },
+      "benign_novelty_rejection_fpr": 0.009664262227989155
+    },
+    {
+      "pipeline": "Recon_isolation_forest_s29",
+      "holdout": "Recon",
+      "seed": 29,
+      "method": "isolation_forest",
+      "label_fraction": null,
+      "study": "main",
+      "mask_fraction": null,
+      "unknown_detection": {
+        "positive": "withheld family",
+        "negative": "all known families including benign",
+        "tp": 5461,
+        "fp": 176058,
+        "fn": 128495,
+        "tn": 2655532,
+        "precision": 0.030085004875522674,
+        "recall": 0.040767117560990176,
+        "f1": 0.03462080988984865,
+        "accuracy": 0.8973028912719614,
+        "always_known_accuracy": 0.9548292287491073,
+        "auroc": 0.6385805138571169,
+        "average_precision": 0.06053229995275728
+      },
+      "benign_novelty_rejection_fpr": 0.009529390425962356
+    },
+    {
+      "pipeline": "Recon_isolation_forest_s43",
+      "holdout": "Recon",
+      "seed": 43,
+      "method": "isolation_forest",
+      "label_fraction": null,
+      "study": "main",
+      "mask_fraction": null,
+      "unknown_detection": {
+        "positive": "withheld family",
+        "negative": "all known families including benign",
+        "tp": 5497,
+        "fp": 202438,
+        "fn": 128459,
+        "tn": 2629152,
+        "precision": 0.026436145910981798,
+        "recall": 0.041035862522022154,
+        "f1": 0.03215644752274848,
+        "accuracy": 0.8884195355593877,
+        "always_known_accuracy": 0.9548292287491073,
+        "auroc": 0.6475803725872421,
+        "average_precision": 0.06128903349423024
+      },
+      "benign_novelty_rejection_fpr": 0.009575897943902631
+    }
+  ]
+}

@@ -1,6 +1,10 @@
 # What the first results establish
 
+The later full 105-fit study is complete. Read [the complete three-seed conclusions](FULL_RESULTS.md); the Recon-only example below is historical.
+
 Scope: Recon is completely withheld; neural seed 17 only. Nine neural fits and three Isolation Forest seeds are verified. All numbers below come from [the saved evidence](first_recon.json), not from currently running jobs. The [one-page visual](figures/first_recon_analysis.pdf) puts the main tradeoffs together; [plot source](../../tools/plot_first_results.py).
+
+Metric priority: the proposal's primary outcome is **unfamiliar-attack recall at the 1% benign calibration target**, with achieved test FPR reported. AUROC is a supporting ranking measure. Read the [full metric explanation and conventional scores](METRICS_AND_NEXT_METHOD.md); higher AUROC alone does not establish success on the primary outcome. The later [six CPU results](cpu_web_mirai.json) are separate from this frozen first-Recon record.
 
 ## Promising evidence for masked learning
 

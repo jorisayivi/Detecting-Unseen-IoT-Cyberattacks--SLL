@@ -1,6 +1,10 @@
 # First verified results: Recon held out
 
+The complete study is now verified: **105 fits and 33 SSL pretraining checkpoints**. Read [full results](FULL_RESULTS.md). This page preserves the first Recon-only result set.
+
 Read the [interpretation and one-page visual](ANALYSIS.md) for the distinction between promising ranking results and weak practical-threshold recall. The later [completion batches](../RUN_STATUS.md) are separate from this frozen first-result record.
+
+Accuracy, precision, recall and F1 are now derived explicitly in [the metric guide](METRICS_AND_NEXT_METHOD.md), with [source-linked conventional metrics](first_recon_classic_metrics.json). The proposal's primary metric is held-out recall at the benign false-positive target; AUROC is secondary. The [Web/Mirai CPU evidence](cpu_web_mirai.json) adds six verified fits beyond this first result set.
 
 These are preliminary real-data results, not a completed study. Nine neural fits for seed 17 and three Isolation Forest seeds passed remote success-marker, summary, source-identity and cache-fingerprint checks. Pilots and synthetic fixtures are excluded. The remaining 93 evaluated fits are not supplied by this result set.
 
