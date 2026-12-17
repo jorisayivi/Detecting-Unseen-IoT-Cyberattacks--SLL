@@ -39,6 +39,14 @@ kaggle kernels logs redaabid/iot-main-recon-s17
 
 Inspect actual allocation and first-run timings before launching more GPU jobs. Metadata requests GPU T4 x2; the notebook checks the actual devices. The final collector needs the final saved outputs from the training jobs before submission. Separate folders keep code and metadata for each run together; pushing a folder launches its run.
 
+For an automatic handoff from an already submitted CPU preparation to the first GPU chunk:
+
+```powershell
+& .\.tools\kaggle-cli\Scripts\python.exe tools/continue_kaggle_pipeline.py --prepared redaabid/iot-prepare-cli/1 --job artifacts/kaggle_jobs/iot-main-recon-s17 --state artifacts/kaggle_control/pipeline_state.json
+```
+
+This verifies all required saved arrays through small HTTP range requests, including the feature matrix's full byte length, without downloading the multi-gigabyte dataset to the laptop. It stops on incomplete data and records the GPU submission. Keep the local controller running with internet access until submission; after that the remote GPU job runs independently. Its state file and sanitized receipts contain no authentication tokens or signed download URLs.
+
 Download only compact summaries initially, rather than the multi-gigabyte prepared dataset or prediction arrays:
 
 ```powershell

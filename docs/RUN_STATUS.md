@@ -4,7 +4,15 @@ This is a record of the terminal output shared at submission time. It is not a l
 
 **Subsequent update:** SSH became unreachable and the team reports that support is shutting down Ruche following a security incident. No later job status has been recovered. The account's Kaggle screenshot shows GPU T4 x2 access and 30 hours remaining. Use [KAGGLE.md](KAGGLE.md) for the migration; do not infer completion from the earlier Slurm submission.
 
-The Kaggle migration now has 17 passing local tests, including actual CPU child-worker execution of a synthetic nine-fit chunk, checkpoint identity checks, output publication and experiment accounting. No real Kaggle dataset preparation or GPU run has completed yet.
+The Kaggle migration now has 19 passing local tests, including actual CPU child-worker execution of a synthetic nine-fit chunk, checkpoint identity checks, embedded-source loading, output publication and experiment accounting.
+
+## Kaggle preparation and CLI handoff
+
+Authenticated API inspection recovered the preparation receipts from `redaabid/iot-prepare-ciciot2023-full/1`. Their metadata digest matches the platform manifest. The latest version (2) has no saved output. Version 1 includes receipts and label/provenance arrays but is missing `features.npy`, so it cannot be used for training.
+
+The recovered full-data audit reports 46,649,056 source rows, 15,185,778 unique feature-hash groups and 14,830,486 retained unique records with unambiguous family labels. It quarantines 355,292 conflicting hash groups covering 17,366,336 raw rows. This defines a filtered evaluation population; it is not a raw-traffic accuracy estimate. The split counts are 8,898,719 train, 1,483,951 development, 1,482,270 calibration and 2,965,546 test records. No model statistics were fitted during preparation.
+
+On 17 December, a fresh private CPU-only preparation job was submitted as `redaabid/iot-prepare-cli`, version 1, with a four-hour maximum. It was observed RUNNING. A local controller waits for completion, checks every saved array's shape, dtype and byte length, verifies the metadata digest and dataset revision, and then submits only `redaabid/iot-main-recon-s17` with the pinned preparation version. No GPU submission or real-data training result has been verified at this update. Check the local `artifacts/kaggle_control/pipeline_state.json` and the remote job status for later progress.
 
 ## Completed checks
 
