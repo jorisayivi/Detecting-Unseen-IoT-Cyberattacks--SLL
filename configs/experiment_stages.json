@@ -1,0 +1,1073 @@
+[
+  {
+    "id": "pretrain__Recon__independent_mask__s17",
+    "stage": "pretrain",
+    "holdout": "Recon",
+    "method": "independent_mask",
+    "seed": 17,
+    "depends_on": []
+  },
+  {
+    "id": "pretrain__Recon__grouped_mask__s17",
+    "stage": "pretrain",
+    "holdout": "Recon",
+    "method": "grouped_mask",
+    "seed": 17,
+    "depends_on": []
+  },
+  {
+    "id": "fit__Recon__supervised_mlp__l0.01__s17",
+    "stage": "fit",
+    "holdout": "Recon",
+    "method": "supervised_mlp",
+    "label_fraction": 0.01,
+    "seed": 17,
+    "depends_on": []
+  },
+  {
+    "id": "fit__Recon__supervised_mlp__l0.1__s17",
+    "stage": "fit",
+    "holdout": "Recon",
+    "method": "supervised_mlp",
+    "label_fraction": 0.1,
+    "seed": 17,
+    "depends_on": []
+  },
+  {
+    "id": "fit__Recon__supervised_mlp__l1__s17",
+    "stage": "fit",
+    "holdout": "Recon",
+    "method": "supervised_mlp",
+    "label_fraction": 1.0,
+    "seed": 17,
+    "depends_on": []
+  },
+  {
+    "id": "fit__Recon__independent_mask__l0.01__s17",
+    "stage": "fit",
+    "holdout": "Recon",
+    "method": "independent_mask",
+    "label_fraction": 0.01,
+    "seed": 17,
+    "depends_on": [
+      "pretrain__Recon__independent_mask__s17"
+    ]
+  },
+  {
+    "id": "fit__Recon__independent_mask__l0.1__s17",
+    "stage": "fit",
+    "holdout": "Recon",
+    "method": "independent_mask",
+    "label_fraction": 0.1,
+    "seed": 17,
+    "depends_on": [
+      "pretrain__Recon__independent_mask__s17"
+    ]
+  },
+  {
+    "id": "fit__Recon__independent_mask__l1__s17",
+    "stage": "fit",
+    "holdout": "Recon",
+    "method": "independent_mask",
+    "label_fraction": 1.0,
+    "seed": 17,
+    "depends_on": [
+      "pretrain__Recon__independent_mask__s17"
+    ]
+  },
+  {
+    "id": "fit__Recon__grouped_mask__l0.01__s17",
+    "stage": "fit",
+    "holdout": "Recon",
+    "method": "grouped_mask",
+    "label_fraction": 0.01,
+    "seed": 17,
+    "depends_on": [
+      "pretrain__Recon__grouped_mask__s17"
+    ]
+  },
+  {
+    "id": "fit__Recon__grouped_mask__l0.1__s17",
+    "stage": "fit",
+    "holdout": "Recon",
+    "method": "grouped_mask",
+    "label_fraction": 0.1,
+    "seed": 17,
+    "depends_on": [
+      "pretrain__Recon__grouped_mask__s17"
+    ]
+  },
+  {
+    "id": "fit__Recon__grouped_mask__l1__s17",
+    "stage": "fit",
+    "holdout": "Recon",
+    "method": "grouped_mask",
+    "label_fraction": 1.0,
+    "seed": 17,
+    "depends_on": [
+      "pretrain__Recon__grouped_mask__s17"
+    ]
+  },
+  {
+    "id": "baseline__Recon__isolation_forest__s17",
+    "stage": "baseline",
+    "holdout": "Recon",
+    "method": "isolation_forest",
+    "seed": 17,
+    "depends_on": [],
+    "label_fraction": null,
+    "note": "Fit once; independent of neural label budget"
+  },
+  {
+    "id": "pretrain__Recon__independent_mask__s29",
+    "stage": "pretrain",
+    "holdout": "Recon",
+    "method": "independent_mask",
+    "seed": 29,
+    "depends_on": []
+  },
+  {
+    "id": "pretrain__Recon__grouped_mask__s29",
+    "stage": "pretrain",
+    "holdout": "Recon",
+    "method": "grouped_mask",
+    "seed": 29,
+    "depends_on": []
+  },
+  {
+    "id": "fit__Recon__supervised_mlp__l0.01__s29",
+    "stage": "fit",
+    "holdout": "Recon",
+    "method": "supervised_mlp",
+    "label_fraction": 0.01,
+    "seed": 29,
+    "depends_on": []
+  },
+  {
+    "id": "fit__Recon__supervised_mlp__l0.1__s29",
+    "stage": "fit",
+    "holdout": "Recon",
+    "method": "supervised_mlp",
+    "label_fraction": 0.1,
+    "seed": 29,
+    "depends_on": []
+  },
+  {
+    "id": "fit__Recon__supervised_mlp__l1__s29",
+    "stage": "fit",
+    "holdout": "Recon",
+    "method": "supervised_mlp",
+    "label_fraction": 1.0,
+    "seed": 29,
+    "depends_on": []
+  },
+  {
+    "id": "fit__Recon__independent_mask__l0.01__s29",
+    "stage": "fit",
+    "holdout": "Recon",
+    "method": "independent_mask",
+    "label_fraction": 0.01,
+    "seed": 29,
+    "depends_on": [
+      "pretrain__Recon__independent_mask__s29"
+    ]
+  },
+  {
+    "id": "fit__Recon__independent_mask__l0.1__s29",
+    "stage": "fit",
+    "holdout": "Recon",
+    "method": "independent_mask",
+    "label_fraction": 0.1,
+    "seed": 29,
+    "depends_on": [
+      "pretrain__Recon__independent_mask__s29"
+    ]
+  },
+  {
+    "id": "fit__Recon__independent_mask__l1__s29",
+    "stage": "fit",
+    "holdout": "Recon",
+    "method": "independent_mask",
+    "label_fraction": 1.0,
+    "seed": 29,
+    "depends_on": [
+      "pretrain__Recon__independent_mask__s29"
+    ]
+  },
+  {
+    "id": "fit__Recon__grouped_mask__l0.01__s29",
+    "stage": "fit",
+    "holdout": "Recon",
+    "method": "grouped_mask",
+    "label_fraction": 0.01,
+    "seed": 29,
+    "depends_on": [
+      "pretrain__Recon__grouped_mask__s29"
+    ]
+  },
+  {
+    "id": "fit__Recon__grouped_mask__l0.1__s29",
+    "stage": "fit",
+    "holdout": "Recon",
+    "method": "grouped_mask",
+    "label_fraction": 0.1,
+    "seed": 29,
+    "depends_on": [
+      "pretrain__Recon__grouped_mask__s29"
+    ]
+  },
+  {
+    "id": "fit__Recon__grouped_mask__l1__s29",
+    "stage": "fit",
+    "holdout": "Recon",
+    "method": "grouped_mask",
+    "label_fraction": 1.0,
+    "seed": 29,
+    "depends_on": [
+      "pretrain__Recon__grouped_mask__s29"
+    ]
+  },
+  {
+    "id": "baseline__Recon__isolation_forest__s29",
+    "stage": "baseline",
+    "holdout": "Recon",
+    "method": "isolation_forest",
+    "seed": 29,
+    "depends_on": [],
+    "label_fraction": null,
+    "note": "Fit once; independent of neural label budget"
+  },
+  {
+    "id": "pretrain__Recon__independent_mask__s43",
+    "stage": "pretrain",
+    "holdout": "Recon",
+    "method": "independent_mask",
+    "seed": 43,
+    "depends_on": []
+  },
+  {
+    "id": "pretrain__Recon__grouped_mask__s43",
+    "stage": "pretrain",
+    "holdout": "Recon",
+    "method": "grouped_mask",
+    "seed": 43,
+    "depends_on": []
+  },
+  {
+    "id": "fit__Recon__supervised_mlp__l0.01__s43",
+    "stage": "fit",
+    "holdout": "Recon",
+    "method": "supervised_mlp",
+    "label_fraction": 0.01,
+    "seed": 43,
+    "depends_on": []
+  },
+  {
+    "id": "fit__Recon__supervised_mlp__l0.1__s43",
+    "stage": "fit",
+    "holdout": "Recon",
+    "method": "supervised_mlp",
+    "label_fraction": 0.1,
+    "seed": 43,
+    "depends_on": []
+  },
+  {
+    "id": "fit__Recon__supervised_mlp__l1__s43",
+    "stage": "fit",
+    "holdout": "Recon",
+    "method": "supervised_mlp",
+    "label_fraction": 1.0,
+    "seed": 43,
+    "depends_on": []
+  },
+  {
+    "id": "fit__Recon__independent_mask__l0.01__s43",
+    "stage": "fit",
+    "holdout": "Recon",
+    "method": "independent_mask",
+    "label_fraction": 0.01,
+    "seed": 43,
+    "depends_on": [
+      "pretrain__Recon__independent_mask__s43"
+    ]
+  },
+  {
+    "id": "fit__Recon__independent_mask__l0.1__s43",
+    "stage": "fit",
+    "holdout": "Recon",
+    "method": "independent_mask",
+    "label_fraction": 0.1,
+    "seed": 43,
+    "depends_on": [
+      "pretrain__Recon__independent_mask__s43"
+    ]
+  },
+  {
+    "id": "fit__Recon__independent_mask__l1__s43",
+    "stage": "fit",
+    "holdout": "Recon",
+    "method": "independent_mask",
+    "label_fraction": 1.0,
+    "seed": 43,
+    "depends_on": [
+      "pretrain__Recon__independent_mask__s43"
+    ]
+  },
+  {
+    "id": "fit__Recon__grouped_mask__l0.01__s43",
+    "stage": "fit",
+    "holdout": "Recon",
+    "method": "grouped_mask",
+    "label_fraction": 0.01,
+    "seed": 43,
+    "depends_on": [
+      "pretrain__Recon__grouped_mask__s43"
+    ]
+  },
+  {
+    "id": "fit__Recon__grouped_mask__l0.1__s43",
+    "stage": "fit",
+    "holdout": "Recon",
+    "method": "grouped_mask",
+    "label_fraction": 0.1,
+    "seed": 43,
+    "depends_on": [
+      "pretrain__Recon__grouped_mask__s43"
+    ]
+  },
+  {
+    "id": "fit__Recon__grouped_mask__l1__s43",
+    "stage": "fit",
+    "holdout": "Recon",
+    "method": "grouped_mask",
+    "label_fraction": 1.0,
+    "seed": 43,
+    "depends_on": [
+      "pretrain__Recon__grouped_mask__s43"
+    ]
+  },
+  {
+    "id": "baseline__Recon__isolation_forest__s43",
+    "stage": "baseline",
+    "holdout": "Recon",
+    "method": "isolation_forest",
+    "seed": 43,
+    "depends_on": [],
+    "label_fraction": null,
+    "note": "Fit once; independent of neural label budget"
+  },
+  {
+    "id": "pretrain__Web__independent_mask__s17",
+    "stage": "pretrain",
+    "holdout": "Web",
+    "method": "independent_mask",
+    "seed": 17,
+    "depends_on": []
+  },
+  {
+    "id": "pretrain__Web__grouped_mask__s17",
+    "stage": "pretrain",
+    "holdout": "Web",
+    "method": "grouped_mask",
+    "seed": 17,
+    "depends_on": []
+  },
+  {
+    "id": "fit__Web__supervised_mlp__l0.01__s17",
+    "stage": "fit",
+    "holdout": "Web",
+    "method": "supervised_mlp",
+    "label_fraction": 0.01,
+    "seed": 17,
+    "depends_on": []
+  },
+  {
+    "id": "fit__Web__supervised_mlp__l0.1__s17",
+    "stage": "fit",
+    "holdout": "Web",
+    "method": "supervised_mlp",
+    "label_fraction": 0.1,
+    "seed": 17,
+    "depends_on": []
+  },
+  {
+    "id": "fit__Web__supervised_mlp__l1__s17",
+    "stage": "fit",
+    "holdout": "Web",
+    "method": "supervised_mlp",
+    "label_fraction": 1.0,
+    "seed": 17,
+    "depends_on": []
+  },
+  {
+    "id": "fit__Web__independent_mask__l0.01__s17",
+    "stage": "fit",
+    "holdout": "Web",
+    "method": "independent_mask",
+    "label_fraction": 0.01,
+    "seed": 17,
+    "depends_on": [
+      "pretrain__Web__independent_mask__s17"
+    ]
+  },
+  {
+    "id": "fit__Web__independent_mask__l0.1__s17",
+    "stage": "fit",
+    "holdout": "Web",
+    "method": "independent_mask",
+    "label_fraction": 0.1,
+    "seed": 17,
+    "depends_on": [
+      "pretrain__Web__independent_mask__s17"
+    ]
+  },
+  {
+    "id": "fit__Web__independent_mask__l1__s17",
+    "stage": "fit",
+    "holdout": "Web",
+    "method": "independent_mask",
+    "label_fraction": 1.0,
+    "seed": 17,
+    "depends_on": [
+      "pretrain__Web__independent_mask__s17"
+    ]
+  },
+  {
+    "id": "fit__Web__grouped_mask__l0.01__s17",
+    "stage": "fit",
+    "holdout": "Web",
+    "method": "grouped_mask",
+    "label_fraction": 0.01,
+    "seed": 17,
+    "depends_on": [
+      "pretrain__Web__grouped_mask__s17"
+    ]
+  },
+  {
+    "id": "fit__Web__grouped_mask__l0.1__s17",
+    "stage": "fit",
+    "holdout": "Web",
+    "method": "grouped_mask",
+    "label_fraction": 0.1,
+    "seed": 17,
+    "depends_on": [
+      "pretrain__Web__grouped_mask__s17"
+    ]
+  },
+  {
+    "id": "fit__Web__grouped_mask__l1__s17",
+    "stage": "fit",
+    "holdout": "Web",
+    "method": "grouped_mask",
+    "label_fraction": 1.0,
+    "seed": 17,
+    "depends_on": [
+      "pretrain__Web__grouped_mask__s17"
+    ]
+  },
+  {
+    "id": "baseline__Web__isolation_forest__s17",
+    "stage": "baseline",
+    "holdout": "Web",
+    "method": "isolation_forest",
+    "seed": 17,
+    "depends_on": [],
+    "label_fraction": null,
+    "note": "Fit once; independent of neural label budget"
+  },
+  {
+    "id": "pretrain__Web__independent_mask__s29",
+    "stage": "pretrain",
+    "holdout": "Web",
+    "method": "independent_mask",
+    "seed": 29,
+    "depends_on": []
+  },
+  {
+    "id": "pretrain__Web__grouped_mask__s29",
+    "stage": "pretrain",
+    "holdout": "Web",
+    "method": "grouped_mask",
+    "seed": 29,
+    "depends_on": []
+  },
+  {
+    "id": "fit__Web__supervised_mlp__l0.01__s29",
+    "stage": "fit",
+    "holdout": "Web",
+    "method": "supervised_mlp",
+    "label_fraction": 0.01,
+    "seed": 29,
+    "depends_on": []
+  },
+  {
+    "id": "fit__Web__supervised_mlp__l0.1__s29",
+    "stage": "fit",
+    "holdout": "Web",
+    "method": "supervised_mlp",
+    "label_fraction": 0.1,
+    "seed": 29,
+    "depends_on": []
+  },
+  {
+    "id": "fit__Web__supervised_mlp__l1__s29",
+    "stage": "fit",
+    "holdout": "Web",
+    "method": "supervised_mlp",
+    "label_fraction": 1.0,
+    "seed": 29,
+    "depends_on": []
+  },
+  {
+    "id": "fit__Web__independent_mask__l0.01__s29",
+    "stage": "fit",
+    "holdout": "Web",
+    "method": "independent_mask",
+    "label_fraction": 0.01,
+    "seed": 29,
+    "depends_on": [
+      "pretrain__Web__independent_mask__s29"
+    ]
+  },
+  {
+    "id": "fit__Web__independent_mask__l0.1__s29",
+    "stage": "fit",
+    "holdout": "Web",
+    "method": "independent_mask",
+    "label_fraction": 0.1,
+    "seed": 29,
+    "depends_on": [
+      "pretrain__Web__independent_mask__s29"
+    ]
+  },
+  {
+    "id": "fit__Web__independent_mask__l1__s29",
+    "stage": "fit",
+    "holdout": "Web",
+    "method": "independent_mask",
+    "label_fraction": 1.0,
+    "seed": 29,
+    "depends_on": [
+      "pretrain__Web__independent_mask__s29"
+    ]
+  },
+  {
+    "id": "fit__Web__grouped_mask__l0.01__s29",
+    "stage": "fit",
+    "holdout": "Web",
+    "method": "grouped_mask",
+    "label_fraction": 0.01,
+    "seed": 29,
+    "depends_on": [
+      "pretrain__Web__grouped_mask__s29"
+    ]
+  },
+  {
+    "id": "fit__Web__grouped_mask__l0.1__s29",
+    "stage": "fit",
+    "holdout": "Web",
+    "method": "grouped_mask",
+    "label_fraction": 0.1,
+    "seed": 29,
+    "depends_on": [
+      "pretrain__Web__grouped_mask__s29"
+    ]
+  },
+  {
+    "id": "fit__Web__grouped_mask__l1__s29",
+    "stage": "fit",
+    "holdout": "Web",
+    "method": "grouped_mask",
+    "label_fraction": 1.0,
+    "seed": 29,
+    "depends_on": [
+      "pretrain__Web__grouped_mask__s29"
+    ]
+  },
+  {
+    "id": "baseline__Web__isolation_forest__s29",
+    "stage": "baseline",
+    "holdout": "Web",
+    "method": "isolation_forest",
+    "seed": 29,
+    "depends_on": [],
+    "label_fraction": null,
+    "note": "Fit once; independent of neural label budget"
+  },
+  {
+    "id": "pretrain__Web__independent_mask__s43",
+    "stage": "pretrain",
+    "holdout": "Web",
+    "method": "independent_mask",
+    "seed": 43,
+    "depends_on": []
+  },
+  {
+    "id": "pretrain__Web__grouped_mask__s43",
+    "stage": "pretrain",
+    "holdout": "Web",
+    "method": "grouped_mask",
+    "seed": 43,
+    "depends_on": []
+  },
+  {
+    "id": "fit__Web__supervised_mlp__l0.01__s43",
+    "stage": "fit",
+    "holdout": "Web",
+    "method": "supervised_mlp",
+    "label_fraction": 0.01,
+    "seed": 43,
+    "depends_on": []
+  },
+  {
+    "id": "fit__Web__supervised_mlp__l0.1__s43",
+    "stage": "fit",
+    "holdout": "Web",
+    "method": "supervised_mlp",
+    "label_fraction": 0.1,
+    "seed": 43,
+    "depends_on": []
+  },
+  {
+    "id": "fit__Web__supervised_mlp__l1__s43",
+    "stage": "fit",
+    "holdout": "Web",
+    "method": "supervised_mlp",
+    "label_fraction": 1.0,
+    "seed": 43,
+    "depends_on": []
+  },
+  {
+    "id": "fit__Web__independent_mask__l0.01__s43",
+    "stage": "fit",
+    "holdout": "Web",
+    "method": "independent_mask",
+    "label_fraction": 0.01,
+    "seed": 43,
+    "depends_on": [
+      "pretrain__Web__independent_mask__s43"
+    ]
+  },
+  {
+    "id": "fit__Web__independent_mask__l0.1__s43",
+    "stage": "fit",
+    "holdout": "Web",
+    "method": "independent_mask",
+    "label_fraction": 0.1,
+    "seed": 43,
+    "depends_on": [
+      "pretrain__Web__independent_mask__s43"
+    ]
+  },
+  {
+    "id": "fit__Web__independent_mask__l1__s43",
+    "stage": "fit",
+    "holdout": "Web",
+    "method": "independent_mask",
+    "label_fraction": 1.0,
+    "seed": 43,
+    "depends_on": [
+      "pretrain__Web__independent_mask__s43"
+    ]
+  },
+  {
+    "id": "fit__Web__grouped_mask__l0.01__s43",
+    "stage": "fit",
+    "holdout": "Web",
+    "method": "grouped_mask",
+    "label_fraction": 0.01,
+    "seed": 43,
+    "depends_on": [
+      "pretrain__Web__grouped_mask__s43"
+    ]
+  },
+  {
+    "id": "fit__Web__grouped_mask__l0.1__s43",
+    "stage": "fit",
+    "holdout": "Web",
+    "method": "grouped_mask",
+    "label_fraction": 0.1,
+    "seed": 43,
+    "depends_on": [
+      "pretrain__Web__grouped_mask__s43"
+    ]
+  },
+  {
+    "id": "fit__Web__grouped_mask__l1__s43",
+    "stage": "fit",
+    "holdout": "Web",
+    "method": "grouped_mask",
+    "label_fraction": 1.0,
+    "seed": 43,
+    "depends_on": [
+      "pretrain__Web__grouped_mask__s43"
+    ]
+  },
+  {
+    "id": "baseline__Web__isolation_forest__s43",
+    "stage": "baseline",
+    "holdout": "Web",
+    "method": "isolation_forest",
+    "seed": 43,
+    "depends_on": [],
+    "label_fraction": null,
+    "note": "Fit once; independent of neural label budget"
+  },
+  {
+    "id": "pretrain__Mirai__independent_mask__s17",
+    "stage": "pretrain",
+    "holdout": "Mirai",
+    "method": "independent_mask",
+    "seed": 17,
+    "depends_on": []
+  },
+  {
+    "id": "pretrain__Mirai__grouped_mask__s17",
+    "stage": "pretrain",
+    "holdout": "Mirai",
+    "method": "grouped_mask",
+    "seed": 17,
+    "depends_on": []
+  },
+  {
+    "id": "fit__Mirai__supervised_mlp__l0.01__s17",
+    "stage": "fit",
+    "holdout": "Mirai",
+    "method": "supervised_mlp",
+    "label_fraction": 0.01,
+    "seed": 17,
+    "depends_on": []
+  },
+  {
+    "id": "fit__Mirai__supervised_mlp__l0.1__s17",
+    "stage": "fit",
+    "holdout": "Mirai",
+    "method": "supervised_mlp",
+    "label_fraction": 0.1,
+    "seed": 17,
+    "depends_on": []
+  },
+  {
+    "id": "fit__Mirai__supervised_mlp__l1__s17",
+    "stage": "fit",
+    "holdout": "Mirai",
+    "method": "supervised_mlp",
+    "label_fraction": 1.0,
+    "seed": 17,
+    "depends_on": []
+  },
+  {
+    "id": "fit__Mirai__independent_mask__l0.01__s17",
+    "stage": "fit",
+    "holdout": "Mirai",
+    "method": "independent_mask",
+    "label_fraction": 0.01,
+    "seed": 17,
+    "depends_on": [
+      "pretrain__Mirai__independent_mask__s17"
+    ]
+  },
+  {
+    "id": "fit__Mirai__independent_mask__l0.1__s17",
+    "stage": "fit",
+    "holdout": "Mirai",
+    "method": "independent_mask",
+    "label_fraction": 0.1,
+    "seed": 17,
+    "depends_on": [
+      "pretrain__Mirai__independent_mask__s17"
+    ]
+  },
+  {
+    "id": "fit__Mirai__independent_mask__l1__s17",
+    "stage": "fit",
+    "holdout": "Mirai",
+    "method": "independent_mask",
+    "label_fraction": 1.0,
+    "seed": 17,
+    "depends_on": [
+      "pretrain__Mirai__independent_mask__s17"
+    ]
+  },
+  {
+    "id": "fit__Mirai__grouped_mask__l0.01__s17",
+    "stage": "fit",
+    "holdout": "Mirai",
+    "method": "grouped_mask",
+    "label_fraction": 0.01,
+    "seed": 17,
+    "depends_on": [
+      "pretrain__Mirai__grouped_mask__s17"
+    ]
+  },
+  {
+    "id": "fit__Mirai__grouped_mask__l0.1__s17",
+    "stage": "fit",
+    "holdout": "Mirai",
+    "method": "grouped_mask",
+    "label_fraction": 0.1,
+    "seed": 17,
+    "depends_on": [
+      "pretrain__Mirai__grouped_mask__s17"
+    ]
+  },
+  {
+    "id": "fit__Mirai__grouped_mask__l1__s17",
+    "stage": "fit",
+    "holdout": "Mirai",
+    "method": "grouped_mask",
+    "label_fraction": 1.0,
+    "seed": 17,
+    "depends_on": [
+      "pretrain__Mirai__grouped_mask__s17"
+    ]
+  },
+  {
+    "id": "baseline__Mirai__isolation_forest__s17",
+    "stage": "baseline",
+    "holdout": "Mirai",
+    "method": "isolation_forest",
+    "seed": 17,
+    "depends_on": [],
+    "label_fraction": null,
+    "note": "Fit once; independent of neural label budget"
+  },
+  {
+    "id": "pretrain__Mirai__independent_mask__s29",
+    "stage": "pretrain",
+    "holdout": "Mirai",
+    "method": "independent_mask",
+    "seed": 29,
+    "depends_on": []
+  },
+  {
+    "id": "pretrain__Mirai__grouped_mask__s29",
+    "stage": "pretrain",
+    "holdout": "Mirai",
+    "method": "grouped_mask",
+    "seed": 29,
+    "depends_on": []
+  },
+  {
+    "id": "fit__Mirai__supervised_mlp__l0.01__s29",
+    "stage": "fit",
+    "holdout": "Mirai",
+    "method": "supervised_mlp",
+    "label_fraction": 0.01,
+    "seed": 29,
+    "depends_on": []
+  },
+  {
+    "id": "fit__Mirai__supervised_mlp__l0.1__s29",
+    "stage": "fit",
+    "holdout": "Mirai",
+    "method": "supervised_mlp",
+    "label_fraction": 0.1,
+    "seed": 29,
+    "depends_on": []
+  },
+  {
+    "id": "fit__Mirai__supervised_mlp__l1__s29",
+    "stage": "fit",
+    "holdout": "Mirai",
+    "method": "supervised_mlp",
+    "label_fraction": 1.0,
+    "seed": 29,
+    "depends_on": []
+  },
+  {
+    "id": "fit__Mirai__independent_mask__l0.01__s29",
+    "stage": "fit",
+    "holdout": "Mirai",
+    "method": "independent_mask",
+    "label_fraction": 0.01,
+    "seed": 29,
+    "depends_on": [
+      "pretrain__Mirai__independent_mask__s29"
+    ]
+  },
+  {
+    "id": "fit__Mirai__independent_mask__l0.1__s29",
+    "stage": "fit",
+    "holdout": "Mirai",
+    "method": "independent_mask",
+    "label_fraction": 0.1,
+    "seed": 29,
+    "depends_on": [
+      "pretrain__Mirai__independent_mask__s29"
+    ]
+  },
+  {
+    "id": "fit__Mirai__independent_mask__l1__s29",
+    "stage": "fit",
+    "holdout": "Mirai",
+    "method": "independent_mask",
+    "label_fraction": 1.0,
+    "seed": 29,
+    "depends_on": [
+      "pretrain__Mirai__independent_mask__s29"
+    ]
+  },
+  {
+    "id": "fit__Mirai__grouped_mask__l0.01__s29",
+    "stage": "fit",
+    "holdout": "Mirai",
+    "method": "grouped_mask",
+    "label_fraction": 0.01,
+    "seed": 29,
+    "depends_on": [
+      "pretrain__Mirai__grouped_mask__s29"
+    ]
+  },
+  {
+    "id": "fit__Mirai__grouped_mask__l0.1__s29",
+    "stage": "fit",
+    "holdout": "Mirai",
+    "method": "grouped_mask",
+    "label_fraction": 0.1,
+    "seed": 29,
+    "depends_on": [
+      "pretrain__Mirai__grouped_mask__s29"
+    ]
+  },
+  {
+    "id": "fit__Mirai__grouped_mask__l1__s29",
+    "stage": "fit",
+    "holdout": "Mirai",
+    "method": "grouped_mask",
+    "label_fraction": 1.0,
+    "seed": 29,
+    "depends_on": [
+      "pretrain__Mirai__grouped_mask__s29"
+    ]
+  },
+  {
+    "id": "baseline__Mirai__isolation_forest__s29",
+    "stage": "baseline",
+    "holdout": "Mirai",
+    "method": "isolation_forest",
+    "seed": 29,
+    "depends_on": [],
+    "label_fraction": null,
+    "note": "Fit once; independent of neural label budget"
+  },
+  {
+    "id": "pretrain__Mirai__independent_mask__s43",
+    "stage": "pretrain",
+    "holdout": "Mirai",
+    "method": "independent_mask",
+    "seed": 43,
+    "depends_on": []
+  },
+  {
+    "id": "pretrain__Mirai__grouped_mask__s43",
+    "stage": "pretrain",
+    "holdout": "Mirai",
+    "method": "grouped_mask",
+    "seed": 43,
+    "depends_on": []
+  },
+  {
+    "id": "fit__Mirai__supervised_mlp__l0.01__s43",
+    "stage": "fit",
+    "holdout": "Mirai",
+    "method": "supervised_mlp",
+    "label_fraction": 0.01,
+    "seed": 43,
+    "depends_on": []
+  },
+  {
+    "id": "fit__Mirai__supervised_mlp__l0.1__s43",
+    "stage": "fit",
+    "holdout": "Mirai",
+    "method": "supervised_mlp",
+    "label_fraction": 0.1,
+    "seed": 43,
+    "depends_on": []
+  },
+  {
+    "id": "fit__Mirai__supervised_mlp__l1__s43",
+    "stage": "fit",
+    "holdout": "Mirai",
+    "method": "supervised_mlp",
+    "label_fraction": 1.0,
+    "seed": 43,
+    "depends_on": []
+  },
+  {
+    "id": "fit__Mirai__independent_mask__l0.01__s43",
+    "stage": "fit",
+    "holdout": "Mirai",
+    "method": "independent_mask",
+    "label_fraction": 0.01,
+    "seed": 43,
+    "depends_on": [
+      "pretrain__Mirai__independent_mask__s43"
+    ]
+  },
+  {
+    "id": "fit__Mirai__independent_mask__l0.1__s43",
+    "stage": "fit",
+    "holdout": "Mirai",
+    "method": "independent_mask",
+    "label_fraction": 0.1,
+    "seed": 43,
+    "depends_on": [
+      "pretrain__Mirai__independent_mask__s43"
+    ]
+  },
+  {
+    "id": "fit__Mirai__independent_mask__l1__s43",
+    "stage": "fit",
+    "holdout": "Mirai",
+    "method": "independent_mask",
+    "label_fraction": 1.0,
+    "seed": 43,
+    "depends_on": [
+      "pretrain__Mirai__independent_mask__s43"
+    ]
+  },
+  {
+    "id": "fit__Mirai__grouped_mask__l0.01__s43",
+    "stage": "fit",
+    "holdout": "Mirai",
+    "method": "grouped_mask",
+    "label_fraction": 0.01,
+    "seed": 43,
+    "depends_on": [
+      "pretrain__Mirai__grouped_mask__s43"
+    ]
+  },
+  {
+    "id": "fit__Mirai__grouped_mask__l0.1__s43",
+    "stage": "fit",
+    "holdout": "Mirai",
+    "method": "grouped_mask",
+    "label_fraction": 0.1,
+    "seed": 43,
+    "depends_on": [
+      "pretrain__Mirai__grouped_mask__s43"
+    ]
+  },
+  {
+    "id": "fit__Mirai__grouped_mask__l1__s43",
+    "stage": "fit",
+    "holdout": "Mirai",
+    "method": "grouped_mask",
+    "label_fraction": 1.0,
+    "seed": 43,
+    "depends_on": [
+      "pretrain__Mirai__grouped_mask__s43"
+    ]
+  },
+  {
+    "id": "baseline__Mirai__isolation_forest__s43",
+    "stage": "baseline",
+    "holdout": "Mirai",
+    "method": "isolation_forest",
+    "seed": 43,
+    "depends_on": [],
+    "label_fraction": null,
+    "note": "Fit once; independent of neural label budget"
+  }
+]

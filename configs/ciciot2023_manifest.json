@@ -1,0 +1,2174 @@
+{
+  "repo_id": "bencorn/CIC-IoT-2023",
+  "revision": "dac6afc7c1f6242202abf6059932e4c4d166e662",
+  "prefix": "CSV/CSV/",
+  "source": "https://huggingface.co/datasets/bencorn/CIC-IoT-2023",
+  "role": "third-party mirror; equivalence to original release not established",
+  "file_count": 309,
+  "total_bytes": 8919841668,
+  "files": [
+    {
+      "path": "CSV/CSV/Backdoor_Malware/Backdoor_Malware.pcap.csv",
+      "relative_path": "Backdoor_Malware/Backdoor_Malware.pcap.csv",
+      "bytes": 664577,
+      "sha256": null,
+      "git_blob_oid": "11138b8792c47097eae54b465db964d7e2931830"
+    },
+    {
+      "path": "CSV/CSV/Benign_Final/BenignTraffic.pcap.csv",
+      "relative_path": "Benign_Final/BenignTraffic.pcap.csv",
+      "bytes": 75100977,
+      "sha256": "f0ee40b64ac395ecf3ce7cff7580343718554985a68ec6f07d7276d8f31b9ee6",
+      "git_blob_oid": "7999c074d80dd7cd994be885f4f6f281a89aed96"
+    },
+    {
+      "path": "CSV/CSV/Benign_Final/BenignTraffic1.pcap.csv",
+      "relative_path": "Benign_Final/BenignTraffic1.pcap.csv",
+      "bytes": 61260813,
+      "sha256": "d185c67268fdde5d091c07361001926bdac49e5774824fd5920663721814070e",
+      "git_blob_oid": "56afe556e8fa54c6d64ca0a2e962dd66c83e9230"
+    },
+    {
+      "path": "CSV/CSV/Benign_Final/BenignTraffic2.pcap.csv",
+      "relative_path": "Benign_Final/BenignTraffic2.pcap.csv",
+      "bytes": 64200745,
+      "sha256": "71540cd0e9c65d78560003641a00438f9216693af0b7e6cf2b2e44b7234db6ac",
+      "git_blob_oid": "3b2ea880664e39bde3ad27be066058028053ddc5"
+    },
+    {
+      "path": "CSV/CSV/Benign_Final/BenignTraffic3.pcap.csv",
+      "relative_path": "Benign_Final/BenignTraffic3.pcap.csv",
+      "bytes": 26851364,
+      "sha256": "861063adfc622eed3e3d84b17a2a9e19f89800a56ef575dc26fc0bd7e05a5d8e",
+      "git_blob_oid": "debbfa1da69afe579d4ed9255095f9819a49c6a2"
+    },
+    {
+      "path": "CSV/CSV/BrowserHijacking/BrowserHijacking.pcap.csv",
+      "relative_path": "BrowserHijacking/BrowserHijacking.pcap.csv",
+      "bytes": 1207500,
+      "sha256": null,
+      "git_blob_oid": "3121ba5a2454dfa9aeffbd05cd4b061e1e4ac4d7"
+    },
+    {
+      "path": "CSV/CSV/CommandInjection/CommandInjection.pcap.csv",
+      "relative_path": "CommandInjection/CommandInjection.pcap.csv",
+      "bytes": 1107913,
+      "sha256": null,
+      "git_blob_oid": "dc6e411222b5715fcacddc12d9cfbbc29dc8c5bb"
+    },
+    {
+      "path": "CSV/CSV/DDoS-ACK_Fragmentation/DDoS-ACK_Fragmentation.pcap.csv",
+      "relative_path": "DDoS-ACK_Fragmentation/DDoS-ACK_Fragmentation.pcap.csv",
+      "bytes": 5530254,
+      "sha256": null,
+      "git_blob_oid": "6996a9ac1297932915cb93b86c75fa5003bf2a35"
+    },
+    {
+      "path": "CSV/CSV/DDoS-ACK_Fragmentation/DDoS-ACK_Fragmentation1.pcap.csv",
+      "relative_path": "DDoS-ACK_Fragmentation/DDoS-ACK_Fragmentation1.pcap.csv",
+      "bytes": 4944205,
+      "sha256": null,
+      "git_blob_oid": "62eb97d244f517ee2eebe81c9a13a6e324957c9b"
+    },
+    {
+      "path": "CSV/CSV/DDoS-ACK_Fragmentation/DDoS-ACK_Fragmentation10.pcap.csv",
+      "relative_path": "DDoS-ACK_Fragmentation/DDoS-ACK_Fragmentation10.pcap.csv",
+      "bytes": 5015945,
+      "sha256": null,
+      "git_blob_oid": "dab323891e77d956883042d8a78315cded67628b"
+    },
+    {
+      "path": "CSV/CSV/DDoS-ACK_Fragmentation/DDoS-ACK_Fragmentation11.pcap.csv",
+      "relative_path": "DDoS-ACK_Fragmentation/DDoS-ACK_Fragmentation11.pcap.csv",
+      "bytes": 5008522,
+      "sha256": null,
+      "git_blob_oid": "47f247c5171e9706e6553eb3bd36d5fafb8b81c1"
+    },
+    {
+      "path": "CSV/CSV/DDoS-ACK_Fragmentation/DDoS-ACK_Fragmentation12.pcap.csv",
+      "relative_path": "DDoS-ACK_Fragmentation/DDoS-ACK_Fragmentation12.pcap.csv",
+      "bytes": 2099587,
+      "sha256": null,
+      "git_blob_oid": "6b81ed7e47febfc8639ea345eed2b02af6748281"
+    },
+    {
+      "path": "CSV/CSV/DDoS-ACK_Fragmentation/DDoS-ACK_Fragmentation2.pcap.csv",
+      "relative_path": "DDoS-ACK_Fragmentation/DDoS-ACK_Fragmentation2.pcap.csv",
+      "bytes": 4976425,
+      "sha256": null,
+      "git_blob_oid": "d2138fceeeae4082d1713b71ebd3aa0d58134f44"
+    },
+    {
+      "path": "CSV/CSV/DDoS-ACK_Fragmentation/DDoS-ACK_Fragmentation3.pcap.csv",
+      "relative_path": "DDoS-ACK_Fragmentation/DDoS-ACK_Fragmentation3.pcap.csv",
+      "bytes": 5035034,
+      "sha256": null,
+      "git_blob_oid": "44f63aaf4664716ee8d0cc61b818be7ae7552eee"
+    },
+    {
+      "path": "CSV/CSV/DDoS-ACK_Fragmentation/DDoS-ACK_Fragmentation4.pcap.csv",
+      "relative_path": "DDoS-ACK_Fragmentation/DDoS-ACK_Fragmentation4.pcap.csv",
+      "bytes": 4946356,
+      "sha256": null,
+      "git_blob_oid": "c62081651986e2621259b97d70acc778d539312d"
+    },
+    {
+      "path": "CSV/CSV/DDoS-ACK_Fragmentation/DDoS-ACK_Fragmentation5.pcap.csv",
+      "relative_path": "DDoS-ACK_Fragmentation/DDoS-ACK_Fragmentation5.pcap.csv",
+      "bytes": 4801947,
+      "sha256": null,
+      "git_blob_oid": "729e974251b14cedb0fc7f7714d64ad3855aca6f"
+    },
+    {
+      "path": "CSV/CSV/DDoS-ACK_Fragmentation/DDoS-ACK_Fragmentation6.pcap.csv",
+      "relative_path": "DDoS-ACK_Fragmentation/DDoS-ACK_Fragmentation6.pcap.csv",
+      "bytes": 4852412,
+      "sha256": null,
+      "git_blob_oid": "983f0391d2b68d0a5925b1c853443956768d5fe5"
+    },
+    {
+      "path": "CSV/CSV/DDoS-ACK_Fragmentation/DDoS-ACK_Fragmentation7.pcap.csv",
+      "relative_path": "DDoS-ACK_Fragmentation/DDoS-ACK_Fragmentation7.pcap.csv",
+      "bytes": 4898374,
+      "sha256": null,
+      "git_blob_oid": "009b090947a1f8f4a33569a8b1fc3cf51b3d45e8"
+    },
+    {
+      "path": "CSV/CSV/DDoS-ACK_Fragmentation/DDoS-ACK_Fragmentation8.pcap.csv",
+      "relative_path": "DDoS-ACK_Fragmentation/DDoS-ACK_Fragmentation8.pcap.csv",
+      "bytes": 4933846,
+      "sha256": null,
+      "git_blob_oid": "fcfcfaee77bd3fa5d16907e51450c872225bb7ea"
+    },
+    {
+      "path": "CSV/CSV/DDoS-ACK_Fragmentation/DDoS-ACK_Fragmentation9.pcap.csv",
+      "relative_path": "DDoS-ACK_Fragmentation/DDoS-ACK_Fragmentation9.pcap.csv",
+      "bytes": 5734938,
+      "sha256": null,
+      "git_blob_oid": "127195e3b683c5b463888991154c3e402dc3cd9c"
+    },
+    {
+      "path": "CSV/CSV/DDoS-HTTP_Flood/DDoS-HTTP_Flood-.pcap.csv",
+      "relative_path": "DDoS-HTTP_Flood/DDoS-HTTP_Flood-.pcap.csv",
+      "bytes": 6449785,
+      "sha256": null,
+      "git_blob_oid": "bcdc5262df596ad8c747402fc86d92e73337f82d"
+    },
+    {
+      "path": "CSV/CSV/DDoS-ICMP_Flood/DDoS-ICMP_Flood.pcap.csv",
+      "relative_path": "DDoS-ICMP_Flood/DDoS-ICMP_Flood.pcap.csv",
+      "bytes": 49629237,
+      "sha256": "641a73fa306b129b6b5f5669b84e737bea15243bb3996c37d56248698a4d4cf4",
+      "git_blob_oid": "031f4fa1eb0359431722e79759e1239d5efb8262"
+    },
+    {
+      "path": "CSV/CSV/DDoS-ICMP_Flood/DDoS-ICMP_Flood1.pcap.csv",
+      "relative_path": "DDoS-ICMP_Flood/DDoS-ICMP_Flood1.pcap.csv",
+      "bytes": 49499929,
+      "sha256": "27e9b7616175a48d9dabf534f6f340f0fd780f3d5ab98bba0caf042852fa448e",
+      "git_blob_oid": "dabcfc3059eac02b8e6f1a76e1408e5fde67cf98"
+    },
+    {
+      "path": "CSV/CSV/DDoS-ICMP_Flood/DDoS-ICMP_Flood10.pcap.csv",
+      "relative_path": "DDoS-ICMP_Flood/DDoS-ICMP_Flood10.pcap.csv",
+      "bytes": 49550267,
+      "sha256": "f7a5b4c13a01aec1f09018466024821bfc3c7c1ffa96435a76172118f71d1f30",
+      "git_blob_oid": "61721c8e83438d0227c43e43cccf40422158d619"
+    },
+    {
+      "path": "CSV/CSV/DDoS-ICMP_Flood/DDoS-ICMP_Flood11.pcap.csv",
+      "relative_path": "DDoS-ICMP_Flood/DDoS-ICMP_Flood11.pcap.csv",
+      "bytes": 49550761,
+      "sha256": "39a6f6b48c6846fbc2a5109467484850352060634bec53c238873bd5cbbe6de5",
+      "git_blob_oid": "73ee5ea7ada93f6dbdcf98a60774209747f222b0"
+    },
+    {
+      "path": "CSV/CSV/DDoS-ICMP_Flood/DDoS-ICMP_Flood12.pcap.csv",
+      "relative_path": "DDoS-ICMP_Flood/DDoS-ICMP_Flood12.pcap.csv",
+      "bytes": 49442023,
+      "sha256": "021b63df33abc3ecc05488764be9a7374d459274a92ab062254062b439eff8bd",
+      "git_blob_oid": "93f2cea642bdd1a965028bd1f1fb027218db0dd3"
+    },
+    {
+      "path": "CSV/CSV/DDoS-ICMP_Flood/DDoS-ICMP_Flood13.pcap.csv",
+      "relative_path": "DDoS-ICMP_Flood/DDoS-ICMP_Flood13.pcap.csv",
+      "bytes": 49140896,
+      "sha256": "bb94c9f4d963c3693a36b822d5c2599f497e32cc9e5b12270a3f3366429b4030",
+      "git_blob_oid": "d954bde81f94ab524ffe98097b065f341296593a"
+    },
+    {
+      "path": "CSV/CSV/DDoS-ICMP_Flood/DDoS-ICMP_Flood14.pcap.csv",
+      "relative_path": "DDoS-ICMP_Flood/DDoS-ICMP_Flood14.pcap.csv",
+      "bytes": 49230229,
+      "sha256": "0b8c13f7c16c6399171f9af3761c5235cba0212ef23962810321aaf1af4a599d",
+      "git_blob_oid": "b16b010c7241c028842529435c442a3247112eec"
+    },
+    {
+      "path": "CSV/CSV/DDoS-ICMP_Flood/DDoS-ICMP_Flood15.pcap.csv",
+      "relative_path": "DDoS-ICMP_Flood/DDoS-ICMP_Flood15.pcap.csv",
+      "bytes": 48726461,
+      "sha256": "53a935da714062f280233582a7cbc4049610fb4980b164b1296dfd7e9370ebb0",
+      "git_blob_oid": "e9fbdec87cafc12d412538e99ff828d4325ae920"
+    },
+    {
+      "path": "CSV/CSV/DDoS-ICMP_Flood/DDoS-ICMP_Flood16.pcap.csv",
+      "relative_path": "DDoS-ICMP_Flood/DDoS-ICMP_Flood16.pcap.csv",
+      "bytes": 46172166,
+      "sha256": "ac67c45d92fac387360c66fe50c53887214d120b20ee4c5f9f82f17eb3519084",
+      "git_blob_oid": "fcd7cdc6fd3bc083454e5f0832ca041eb44d4251"
+    },
+    {
+      "path": "CSV/CSV/DDoS-ICMP_Flood/DDoS-ICMP_Flood17.pcap.csv",
+      "relative_path": "DDoS-ICMP_Flood/DDoS-ICMP_Flood17.pcap.csv",
+      "bytes": 49070655,
+      "sha256": "0095ed0e497f199caadc467e324c1a0713e5edd8e1f0c3a5898f64490d6ee4af",
+      "git_blob_oid": "24fe45c89ea2a5da3d2952b57b91148133e43bfa"
+    },
+    {
+      "path": "CSV/CSV/DDoS-ICMP_Flood/DDoS-ICMP_Flood18.pcap.csv",
+      "relative_path": "DDoS-ICMP_Flood/DDoS-ICMP_Flood18.pcap.csv",
+      "bytes": 49173006,
+      "sha256": "d0420e1be47080c50da8e4a0d2114950e331602bfa30aa31007ef488c34737e6",
+      "git_blob_oid": "44d3d131e06002f4f22d5531760280edd0bb8837"
+    },
+    {
+      "path": "CSV/CSV/DDoS-ICMP_Flood/DDoS-ICMP_Flood19.pcap.csv",
+      "relative_path": "DDoS-ICMP_Flood/DDoS-ICMP_Flood19.pcap.csv",
+      "bytes": 49463881,
+      "sha256": "7775ddcb3947df1cef84f463df704ac4da40e2ffc728624aeb56a6010a55dab2",
+      "git_blob_oid": "52d9a082846ce27662e2207532709047dd26f321"
+    },
+    {
+      "path": "CSV/CSV/DDoS-ICMP_Flood/DDoS-ICMP_Flood2.pcap.csv",
+      "relative_path": "DDoS-ICMP_Flood/DDoS-ICMP_Flood2.pcap.csv",
+      "bytes": 48959577,
+      "sha256": "a4b7124eb0bcbbb6df4d3488d81d4cb2849a1232b6c5ebd29200530247d778d7",
+      "git_blob_oid": "c1d23ad10dbc906b9f5f5d699409704ef0533942"
+    },
+    {
+      "path": "CSV/CSV/DDoS-ICMP_Flood/DDoS-ICMP_Flood20.pcap.csv",
+      "relative_path": "DDoS-ICMP_Flood/DDoS-ICMP_Flood20.pcap.csv",
+      "bytes": 48926723,
+      "sha256": "fbc88aae7bd836d18c4df10d57c94d5ca08a8885198fb0c107ae83524c7241e3",
+      "git_blob_oid": "3dd8023f832756571b77c21f093ce4dcfb4e5987"
+    },
+    {
+      "path": "CSV/CSV/DDoS-ICMP_Flood/DDoS-ICMP_Flood21.pcap.csv",
+      "relative_path": "DDoS-ICMP_Flood/DDoS-ICMP_Flood21.pcap.csv",
+      "bytes": 49445804,
+      "sha256": "9525bf4b37c6c859b85a582a60ab1b0b1df48deeaad731b20cf60496b9e782ee",
+      "git_blob_oid": "51644e5193c42110a7526cb939c26dd4ae29a3b6"
+    },
+    {
+      "path": "CSV/CSV/DDoS-ICMP_Flood/DDoS-ICMP_Flood22.pcap.csv",
+      "relative_path": "DDoS-ICMP_Flood/DDoS-ICMP_Flood22.pcap.csv",
+      "bytes": 48942961,
+      "sha256": "d99a8c35f2385c52bbd663c40418a09158519ca1e9ad25a1e99b4a7ead89c5dd",
+      "git_blob_oid": "619b43ad20f67e4c88edc9736813a9b241b43153"
+    },
+    {
+      "path": "CSV/CSV/DDoS-ICMP_Flood/DDoS-ICMP_Flood23.pcap.csv",
+      "relative_path": "DDoS-ICMP_Flood/DDoS-ICMP_Flood23.pcap.csv",
+      "bytes": 49153368,
+      "sha256": "06d4dd575f5a4b38db03756aa90aa77f39950a1e3d4825f70d456af14ccd5b4a",
+      "git_blob_oid": "f86fc81ee7fb1ffe7aad39cba541563b8f876e29"
+    },
+    {
+      "path": "CSV/CSV/DDoS-ICMP_Flood/DDoS-ICMP_Flood24.pcap.csv",
+      "relative_path": "DDoS-ICMP_Flood/DDoS-ICMP_Flood24.pcap.csv",
+      "bytes": 48897469,
+      "sha256": "af4988e3db097ab2e68071e16768e006459b814666eeda34bfed06380f3a73ec",
+      "git_blob_oid": "e4286382b311326ad561cffafcca997bb6582ae9"
+    },
+    {
+      "path": "CSV/CSV/DDoS-ICMP_Flood/DDoS-ICMP_Flood25.pcap.csv",
+      "relative_path": "DDoS-ICMP_Flood/DDoS-ICMP_Flood25.pcap.csv",
+      "bytes": 49439635,
+      "sha256": "8ed10ff3d561ff3320c8d0ac15b5a1b3069b66a8fda53fc10af4a0ac689f013b",
+      "git_blob_oid": "928ef5c8c5d7660bcc0c6881394ba0eb8d4e5805"
+    },
+    {
+      "path": "CSV/CSV/DDoS-ICMP_Flood/DDoS-ICMP_Flood26.pcap.csv",
+      "relative_path": "DDoS-ICMP_Flood/DDoS-ICMP_Flood26.pcap.csv",
+      "bytes": 49230142,
+      "sha256": "9a0e320124e0dcb9e30d06477062c5ab1aef238fc2873e40825c79957f88362b",
+      "git_blob_oid": "adc792bb9d55a0d5ebd8d2bbf1ddc8c2f7cbaab0"
+    },
+    {
+      "path": "CSV/CSV/DDoS-ICMP_Flood/DDoS-ICMP_Flood3.pcap.csv",
+      "relative_path": "DDoS-ICMP_Flood/DDoS-ICMP_Flood3.pcap.csv",
+      "bytes": 48556977,
+      "sha256": "94ceee559415f7fe57b9ec89145a148244b5bf05681793b140046f7db507bd3a",
+      "git_blob_oid": "443e7941f83bdc373128ff015907d83b066be549"
+    },
+    {
+      "path": "CSV/CSV/DDoS-ICMP_Flood/DDoS-ICMP_Flood4.pcap.csv",
+      "relative_path": "DDoS-ICMP_Flood/DDoS-ICMP_Flood4.pcap.csv",
+      "bytes": 49808959,
+      "sha256": "ae381314ef379c58c8128cf972197f83870cab24a367bcccae4c2e31e4a36dca",
+      "git_blob_oid": "b2379eb897e089192170dc97356f514c533124d7"
+    },
+    {
+      "path": "CSV/CSV/DDoS-ICMP_Flood/DDoS-ICMP_Flood5.pcap.csv",
+      "relative_path": "DDoS-ICMP_Flood/DDoS-ICMP_Flood5.pcap.csv",
+      "bytes": 49339745,
+      "sha256": "984ba2afe9e1e592c068e40b0d95f1fce50b6bfabf7a23654ff6532b7aae937b",
+      "git_blob_oid": "344b1e7604047393760befde48982f36383e5c03"
+    },
+    {
+      "path": "CSV/CSV/DDoS-ICMP_Flood/DDoS-ICMP_Flood6.pcap.csv",
+      "relative_path": "DDoS-ICMP_Flood/DDoS-ICMP_Flood6.pcap.csv",
+      "bytes": 49112212,
+      "sha256": "49bb3e6144e27745d5986c477be78c62253233fca4888873b2a0be713a0e5df2",
+      "git_blob_oid": "e6b9c865c0e9714585f9d868a11dcd690b1230c7"
+    },
+    {
+      "path": "CSV/CSV/DDoS-ICMP_Flood/DDoS-ICMP_Flood7.pcap.csv",
+      "relative_path": "DDoS-ICMP_Flood/DDoS-ICMP_Flood7.pcap.csv",
+      "bytes": 48900510,
+      "sha256": "5fe1073441ed04de91df163f89fe49bebfbddbbe9e298e11cf724d990342d06b",
+      "git_blob_oid": "5a49b7a1bcdffc8a7bd4b2c85e0a31ff90ccf5bf"
+    },
+    {
+      "path": "CSV/CSV/DDoS-ICMP_Flood/DDoS-ICMP_Flood8.pcap.csv",
+      "relative_path": "DDoS-ICMP_Flood/DDoS-ICMP_Flood8.pcap.csv",
+      "bytes": 49495438,
+      "sha256": "ec3dc02a0551ce53d887b4f3f21364721fdf9a741241582a8353c84c99b15ca1",
+      "git_blob_oid": "a3a9de66a5e12e0dc7c43e0c1f8917baef131b69"
+    },
+    {
+      "path": "CSV/CSV/DDoS-ICMP_Flood/DDoS-ICMP_Flood9.pcap.csv",
+      "relative_path": "DDoS-ICMP_Flood/DDoS-ICMP_Flood9.pcap.csv",
+      "bytes": 49409485,
+      "sha256": "2545554b6c8e95adc1fa5b270be5f5783d90d90e50e3bd0d80bb313ee6dc14cf",
+      "git_blob_oid": "e9fab66806e17b1444547181bf815e39d997fb8b"
+    },
+    {
+      "path": "CSV/CSV/DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation.pcap.csv",
+      "relative_path": "DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation.pcap.csv",
+      "bytes": 4576351,
+      "sha256": null,
+      "git_blob_oid": "e09da4e6e06c2fbc345fdadf856fc4330940552f"
+    },
+    {
+      "path": "CSV/CSV/DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation1.pcap.csv",
+      "relative_path": "DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation1.pcap.csv",
+      "bytes": 4982951,
+      "sha256": null,
+      "git_blob_oid": "eef7419174f81cacee4594a244aaad0d496477ac"
+    },
+    {
+      "path": "CSV/CSV/DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation10.pcap.csv",
+      "relative_path": "DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation10.pcap.csv",
+      "bytes": 5018987,
+      "sha256": null,
+      "git_blob_oid": "facaff61b1053446495b24b94e86b5b55501d55d"
+    },
+    {
+      "path": "CSV/CSV/DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation11.pcap.csv",
+      "relative_path": "DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation11.pcap.csv",
+      "bytes": 4955238,
+      "sha256": null,
+      "git_blob_oid": "4532dea91fbf1251eee85255a28e1e6fc153ac9f"
+    },
+    {
+      "path": "CSV/CSV/DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation12.pcap.csv",
+      "relative_path": "DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation12.pcap.csv",
+      "bytes": 5065621,
+      "sha256": null,
+      "git_blob_oid": "53e3cc03a9f1ccd78083d3c5925e1655112f9f3c"
+    },
+    {
+      "path": "CSV/CSV/DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation13.pcap.csv",
+      "relative_path": "DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation13.pcap.csv",
+      "bytes": 4969932,
+      "sha256": null,
+      "git_blob_oid": "e2acfb13912df7251509b8bebb22781673ac0075"
+    },
+    {
+      "path": "CSV/CSV/DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation14.pcap.csv",
+      "relative_path": "DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation14.pcap.csv",
+      "bytes": 4997768,
+      "sha256": null,
+      "git_blob_oid": "c80abfda123c7ae36dbf62d0d46b15e8621de565"
+    },
+    {
+      "path": "CSV/CSV/DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation15.pcap.csv",
+      "relative_path": "DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation15.pcap.csv",
+      "bytes": 4858713,
+      "sha256": null,
+      "git_blob_oid": "0791c53190bdef9315fc4694e884245ecd9cd176"
+    },
+    {
+      "path": "CSV/CSV/DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation16.pcap.csv",
+      "relative_path": "DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation16.pcap.csv",
+      "bytes": 5077350,
+      "sha256": null,
+      "git_blob_oid": "bf791f973cb3d110893481ab337553a18998c2f0"
+    },
+    {
+      "path": "CSV/CSV/DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation17.pcap.csv",
+      "relative_path": "DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation17.pcap.csv",
+      "bytes": 5593541,
+      "sha256": null,
+      "git_blob_oid": "a65d6147fb544890a11dfefcf95cdcb0af3edc81"
+    },
+    {
+      "path": "CSV/CSV/DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation18.pcap.csv",
+      "relative_path": "DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation18.pcap.csv",
+      "bytes": 4940788,
+      "sha256": null,
+      "git_blob_oid": "a93e76cfd2c68e235fa9d879e287322c09414c66"
+    },
+    {
+      "path": "CSV/CSV/DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation19.pcap.csv",
+      "relative_path": "DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation19.pcap.csv",
+      "bytes": 4362588,
+      "sha256": null,
+      "git_blob_oid": "0469f3263fa1a914e0017012d65aeb0448fe9562"
+    },
+    {
+      "path": "CSV/CSV/DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation2.pcap.csv",
+      "relative_path": "DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation2.pcap.csv",
+      "bytes": 4982201,
+      "sha256": null,
+      "git_blob_oid": "25edd2dd3c3e8bf842964376fbc7b23806f993dc"
+    },
+    {
+      "path": "CSV/CSV/DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation3.pcap.csv",
+      "relative_path": "DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation3.pcap.csv",
+      "bytes": 5183591,
+      "sha256": null,
+      "git_blob_oid": "e1f91019d7bb91e570054ab89c060da516acb4a7"
+    },
+    {
+      "path": "CSV/CSV/DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation4.pcap.csv",
+      "relative_path": "DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation4.pcap.csv",
+      "bytes": 5233326,
+      "sha256": null,
+      "git_blob_oid": "16a8a065bcd66d24b5f0855605a203059c522a50"
+    },
+    {
+      "path": "CSV/CSV/DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation5.pcap.csv",
+      "relative_path": "DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation5.pcap.csv",
+      "bytes": 4929636,
+      "sha256": null,
+      "git_blob_oid": "e3581834b29942785468f10909b61ca1ef78e354"
+    },
+    {
+      "path": "CSV/CSV/DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation6.pcap.csv",
+      "relative_path": "DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation6.pcap.csv",
+      "bytes": 4897727,
+      "sha256": null,
+      "git_blob_oid": "ac8214b2180875bb3fbf8a0685d15c67214b41c4"
+    },
+    {
+      "path": "CSV/CSV/DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation7.pcap.csv",
+      "relative_path": "DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation7.pcap.csv",
+      "bytes": 4998932,
+      "sha256": null,
+      "git_blob_oid": "c262ddeab0d0776f8bf4a24d5cfb0341df0c91a0"
+    },
+    {
+      "path": "CSV/CSV/DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation8.pcap.csv",
+      "relative_path": "DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation8.pcap.csv",
+      "bytes": 4937216,
+      "sha256": null,
+      "git_blob_oid": "bf6e305801cdc410fcbc8b9d6e446f020f588659"
+    },
+    {
+      "path": "CSV/CSV/DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation9.pcap.csv",
+      "relative_path": "DDoS-ICMP_Fragmentation/DDoS-ICMP_Fragmentation9.pcap.csv",
+      "bytes": 5153022,
+      "sha256": null,
+      "git_blob_oid": "2c4b0847837f6069111d78bc3106d49ba71b97b7"
+    },
+    {
+      "path": "CSV/CSV/DDoS-PSHACK_FLOOD/DDoS-PSHACK_Flood.pcap.csv",
+      "relative_path": "DDoS-PSHACK_FLOOD/DDoS-PSHACK_Flood.pcap.csv",
+      "bytes": 50374556,
+      "sha256": "a4b40c47d42956ccb58d4fd1c59845cdd2a947a88b634770dff10d1d8d970b7f",
+      "git_blob_oid": "06b549ac1f5de2065c5a12a7c23c3eb1b984bf98"
+    },
+    {
+      "path": "CSV/CSV/DDoS-PSHACK_FLOOD/DDoS-PSHACK_Flood1.pcap.csv",
+      "relative_path": "DDoS-PSHACK_FLOOD/DDoS-PSHACK_Flood1.pcap.csv",
+      "bytes": 50173173,
+      "sha256": "8c34f1ec5df13db4eae8d773adb4bdc93b69504a72e82d346ffdb59993a84fd7",
+      "git_blob_oid": "4534ebf531af2c18c083115f4657c85044648508"
+    },
+    {
+      "path": "CSV/CSV/DDoS-PSHACK_FLOOD/DDoS-PSHACK_Flood10.pcap.csv",
+      "relative_path": "DDoS-PSHACK_FLOOD/DDoS-PSHACK_Flood10.pcap.csv",
+      "bytes": 50122091,
+      "sha256": "a62d4175fca20d2e6bf0fcdef1ae45c7202a0f06c76039af0b9b2fc7c98b0117",
+      "git_blob_oid": "bd9d5d07d38750b0fd9a37e3dac730cff08b8c7e"
+    },
+    {
+      "path": "CSV/CSV/DDoS-PSHACK_FLOOD/DDoS-PSHACK_Flood11.pcap.csv",
+      "relative_path": "DDoS-PSHACK_FLOOD/DDoS-PSHACK_Flood11.pcap.csv",
+      "bytes": 50168393,
+      "sha256": "5a6b6c5df12fb4d19e04315a16b1a04b96bc8f3baa1e3b939adf685156dba180",
+      "git_blob_oid": "82d4e2e587ef956bbc957979e177a7d0ac42babe"
+    },
+    {
+      "path": "CSV/CSV/DDoS-PSHACK_FLOOD/DDoS-PSHACK_Flood12.pcap.csv",
+      "relative_path": "DDoS-PSHACK_FLOOD/DDoS-PSHACK_Flood12.pcap.csv",
+      "bytes": 50065205,
+      "sha256": "b8a74d16f72be8abc45c46a4889ab4e4ac601a46cb1bb14fe562b95d52ad4e5e",
+      "git_blob_oid": "f5b287e53bba1e2e242acc4e89df943495d09604"
+    },
+    {
+      "path": "CSV/CSV/DDoS-PSHACK_FLOOD/DDoS-PSHACK_Flood13.pcap.csv",
+      "relative_path": "DDoS-PSHACK_FLOOD/DDoS-PSHACK_Flood13.pcap.csv",
+      "bytes": 50212437,
+      "sha256": "fb2a60cbd4d51b0749e8d16230418342dc19a5d90de40ad268ce03dbf0d5dab8",
+      "git_blob_oid": "97426d4d4fc8d2f355e07fd44adb53a0df95be49"
+    },
+    {
+      "path": "CSV/CSV/DDoS-PSHACK_FLOOD/DDoS-PSHACK_Flood14.pcap.csv",
+      "relative_path": "DDoS-PSHACK_FLOOD/DDoS-PSHACK_Flood14.pcap.csv",
+      "bytes": 50253946,
+      "sha256": "789cb3ad4620b63e2db26d5a524c1cb46799c145d1cd018313c8041d26197f28",
+      "git_blob_oid": "56a47ee34516602e5aaaa958a9eebf2bb0cc7570"
+    },
+    {
+      "path": "CSV/CSV/DDoS-PSHACK_FLOOD/DDoS-PSHACK_Flood15.pcap.csv",
+      "relative_path": "DDoS-PSHACK_FLOOD/DDoS-PSHACK_Flood15.pcap.csv",
+      "bytes": 14866707,
+      "sha256": "95230e930ef14091f97f2f43a198f2036d3d44f2b4f065db8ca007df486862ae",
+      "git_blob_oid": "a1fa5ee5115da9e2d0ca1831399be3c0f48c8360"
+    },
+    {
+      "path": "CSV/CSV/DDoS-PSHACK_FLOOD/DDoS-PSHACK_Flood2.pcap.csv",
+      "relative_path": "DDoS-PSHACK_FLOOD/DDoS-PSHACK_Flood2.pcap.csv",
+      "bytes": 50666840,
+      "sha256": "124b3639e6176d059fa3c4604c28966ca9e30b9328f01950e252f53a0aac6b45",
+      "git_blob_oid": "aa39dae7ee72275388322358f2cc03c3d8435f47"
+    },
+    {
+      "path": "CSV/CSV/DDoS-PSHACK_FLOOD/DDoS-PSHACK_Flood3.pcap.csv",
+      "relative_path": "DDoS-PSHACK_FLOOD/DDoS-PSHACK_Flood3.pcap.csv",
+      "bytes": 50567791,
+      "sha256": "7ea050022fb6ae31cd0df5931c50073702d039745355c070f800836c50ba28c9",
+      "git_blob_oid": "fdf7752422b330948f9d802196a0e8fd498db66e"
+    },
+    {
+      "path": "CSV/CSV/DDoS-PSHACK_FLOOD/DDoS-PSHACK_Flood4.pcap.csv",
+      "relative_path": "DDoS-PSHACK_FLOOD/DDoS-PSHACK_Flood4.pcap.csv",
+      "bytes": 50498677,
+      "sha256": "b5b71cef02fa978b5dd0ffd70431189eae5fcc4b473ecfd3393712f07690c2ea",
+      "git_blob_oid": "fb2e2f3eff4942310d3f19cb041e4efb0addb0dc"
+    },
+    {
+      "path": "CSV/CSV/DDoS-PSHACK_FLOOD/DDoS-PSHACK_Flood5.pcap.csv",
+      "relative_path": "DDoS-PSHACK_FLOOD/DDoS-PSHACK_Flood5.pcap.csv",
+      "bytes": 50544736,
+      "sha256": "956b09d8fc1d69d02d4b2ac4bad636064b9a4047d8b9f9280d8e9c935ccd5fb9",
+      "git_blob_oid": "8eb8d7f3f533be4be8d822e54f45b36b6f39a9a0"
+    },
+    {
+      "path": "CSV/CSV/DDoS-PSHACK_FLOOD/DDoS-PSHACK_Flood6.pcap.csv",
+      "relative_path": "DDoS-PSHACK_FLOOD/DDoS-PSHACK_Flood6.pcap.csv",
+      "bytes": 50555376,
+      "sha256": "4eac1dfad3381bdb9f82586c610d11d96c6e2182ab43ea9182a7ee07feaabac4",
+      "git_blob_oid": "587f42a8235bd74889a0e420e9c5f03e5c0744ad"
+    },
+    {
+      "path": "CSV/CSV/DDoS-PSHACK_FLOOD/DDoS-PSHACK_Flood7.pcap.csv",
+      "relative_path": "DDoS-PSHACK_FLOOD/DDoS-PSHACK_Flood7.pcap.csv",
+      "bytes": 50450917,
+      "sha256": "5bdea5d8c40ffba5a2465c544926ee76be673934f716e98028441142d3e6ad1b",
+      "git_blob_oid": "94f62c16839e1c951689a8a874ae0ca15f5c0c5a"
+    },
+    {
+      "path": "CSV/CSV/DDoS-PSHACK_FLOOD/DDoS-PSHACK_Flood8.pcap.csv",
+      "relative_path": "DDoS-PSHACK_FLOOD/DDoS-PSHACK_Flood8.pcap.csv",
+      "bytes": 50439194,
+      "sha256": "47a0500f5e1a3b2286b3b16eea46671ff479382c8271a8baa324e740a30e4382",
+      "git_blob_oid": "fe49a50adc93cd50a6df0ef0ee8dc20cc31b1639"
+    },
+    {
+      "path": "CSV/CSV/DDoS-PSHACK_FLOOD/DDoS-PSHACK_Flood9.pcap.csv",
+      "relative_path": "DDoS-PSHACK_FLOOD/DDoS-PSHACK_Flood9.pcap.csv",
+      "bytes": 49597219,
+      "sha256": "542fe441738a2d83aed220c7a0346ef6e1fb85ba830c75a02293af5c8c3be0b2",
+      "git_blob_oid": "c8a5e85900e42e523c790b9c4056421e291dc552"
+    },
+    {
+      "path": "CSV/CSV/DDoS-RSTFINFLOOD/DDoS-RSTFINFlood.pcap.csv",
+      "relative_path": "DDoS-RSTFINFLOOD/DDoS-RSTFINFlood.pcap.csv",
+      "bytes": 50843571,
+      "sha256": "760a2d50d3f2ac2e11e8aed6199d69fa2b58e4d5f67852a516131fb3d6bcf0b3",
+      "git_blob_oid": "32dd5df798351088f5348ab363538b3068bda623"
+    },
+    {
+      "path": "CSV/CSV/DDoS-RSTFINFLOOD/DDoS-RSTFINFlood1.pcap.csv",
+      "relative_path": "DDoS-RSTFINFLOOD/DDoS-RSTFINFlood1.pcap.csv",
+      "bytes": 50257848,
+      "sha256": "85bcb978152d575670f998a2f86e5ebbe6dca1fd50e1bc3d924eef3d03637682",
+      "git_blob_oid": "5b6c4661927ed33c667bdc9003aa1c5b029f3916"
+    },
+    {
+      "path": "CSV/CSV/DDoS-RSTFINFLOOD/DDoS-RSTFINFlood10.pcap.csv",
+      "relative_path": "DDoS-RSTFINFLOOD/DDoS-RSTFINFlood10.pcap.csv",
+      "bytes": 50812193,
+      "sha256": "ce2a4404e02e100b8a57c26dd81f347d39b069f46447134c8036f7399e793d1b",
+      "git_blob_oid": "8959a22f005d5226d7b7ed7b443ffbf6421dce9e"
+    },
+    {
+      "path": "CSV/CSV/DDoS-RSTFINFLOOD/DDoS-RSTFINFlood11.pcap.csv",
+      "relative_path": "DDoS-RSTFINFLOOD/DDoS-RSTFINFlood11.pcap.csv",
+      "bytes": 50492558,
+      "sha256": "125a8488ec9cc4d2198ef7c55290193c7a0292372546c536996b8028496ef947",
+      "git_blob_oid": "dc5c96acd5698f5635b1cb7b273e642bec4f6ead"
+    },
+    {
+      "path": "CSV/CSV/DDoS-RSTFINFLOOD/DDoS-RSTFINFlood12.pcap.csv",
+      "relative_path": "DDoS-RSTFINFLOOD/DDoS-RSTFINFlood12.pcap.csv",
+      "bytes": 50536714,
+      "sha256": "2b2f3ae22fe822964469b7a2653a92d4aebd23575a69619104f27cef0002c810",
+      "git_blob_oid": "d62a64c0347461d0e58d24566c4323e4ef3c27d9"
+    },
+    {
+      "path": "CSV/CSV/DDoS-RSTFINFLOOD/DDoS-RSTFINFlood13.pcap.csv",
+      "relative_path": "DDoS-RSTFINFLOOD/DDoS-RSTFINFlood13.pcap.csv",
+      "bytes": 50720180,
+      "sha256": "86685c3c1ced94b875bbac37d5472d928e28b17ba15bf8bba3ce0e50b9316140",
+      "git_blob_oid": "e4bd8f09cb3f88096e9988c0fb9db6e8c3daa80f"
+    },
+    {
+      "path": "CSV/CSV/DDoS-RSTFINFLOOD/DDoS-RSTFINFlood14.pcap.csv",
+      "relative_path": "DDoS-RSTFINFLOOD/DDoS-RSTFINFlood14.pcap.csv",
+      "bytes": 50771519,
+      "sha256": "421d2877509df75e29a756b43963027d86820342285796e89f74d0043364463c",
+      "git_blob_oid": "7fd3570cf3abdadc7cf5a80822ca34daffbb8b73"
+    },
+    {
+      "path": "CSV/CSV/DDoS-RSTFINFLOOD/DDoS-RSTFINFlood15.pcap.csv",
+      "relative_path": "DDoS-RSTFINFLOOD/DDoS-RSTFINFlood15.pcap.csv",
+      "bytes": 11732085,
+      "sha256": "607f3472e65d463fb11e6e7dd3498040ef98117bfde63a248da77e11c5f17192",
+      "git_blob_oid": "16d6250f8c6199c32eda687192d33165e740e598"
+    },
+    {
+      "path": "CSV/CSV/DDoS-RSTFINFLOOD/DDoS-RSTFINFlood2.pcap.csv",
+      "relative_path": "DDoS-RSTFINFLOOD/DDoS-RSTFINFlood2.pcap.csv",
+      "bytes": 50519470,
+      "sha256": "84f31e36eaf1b3e3603c522388406b80ddfe02e460a0c34f8d65961217b7268d",
+      "git_blob_oid": "150a24d948eaea58a0383cc116996a6fbb002c36"
+    },
+    {
+      "path": "CSV/CSV/DDoS-RSTFINFLOOD/DDoS-RSTFINFlood3.pcap.csv",
+      "relative_path": "DDoS-RSTFINFLOOD/DDoS-RSTFINFlood3.pcap.csv",
+      "bytes": 50543359,
+      "sha256": "3fc496c8e3f49f01a81f9860ef5d287caac81d9bb31e16591430b37f3f587e2f",
+      "git_blob_oid": "3cbfa085e9191a630ea1ad1e407e475fe1a8b6ab"
+    },
+    {
+      "path": "CSV/CSV/DDoS-RSTFINFLOOD/DDoS-RSTFINFlood4.pcap.csv",
+      "relative_path": "DDoS-RSTFINFLOOD/DDoS-RSTFINFlood4.pcap.csv",
+      "bytes": 50870304,
+      "sha256": "a307139a33e641478ead47014fbe1fe803f9a1606cf649128acb57be7157ce92",
+      "git_blob_oid": "b9c844ef0effbda983c9d3072a812703b23d3eb4"
+    },
+    {
+      "path": "CSV/CSV/DDoS-RSTFINFLOOD/DDoS-RSTFINFlood5.pcap.csv",
+      "relative_path": "DDoS-RSTFINFLOOD/DDoS-RSTFINFlood5.pcap.csv",
+      "bytes": 50999323,
+      "sha256": "1dfccd8e252b8fddc118670a49811a360bca01f6f58424ffc22d14af5b9ea2a2",
+      "git_blob_oid": "5a925ae5d3b58294aa1fa5e9bd50bec17e518a25"
+    },
+    {
+      "path": "CSV/CSV/DDoS-RSTFINFLOOD/DDoS-RSTFINFlood6.pcap.csv",
+      "relative_path": "DDoS-RSTFINFLOOD/DDoS-RSTFINFlood6.pcap.csv",
+      "bytes": 46125154,
+      "sha256": "2c651c7f0f4d95943be9779058c456196019441963edc02c0421cf1e1e1113fa",
+      "git_blob_oid": "be5477745f8d280b86b5d383e9a535f7804ca53e"
+    },
+    {
+      "path": "CSV/CSV/DDoS-RSTFINFLOOD/DDoS-RSTFINFlood7.pcap.csv",
+      "relative_path": "DDoS-RSTFINFLOOD/DDoS-RSTFINFlood7.pcap.csv",
+      "bytes": 50532403,
+      "sha256": "ac7c162a3907d8348e2c1d0d05206303dd76a7831eb852cebac65e2b0726c912",
+      "git_blob_oid": "2d3a7eec5b84449e84bb17e5b5d26f8c5f565dd8"
+    },
+    {
+      "path": "CSV/CSV/DDoS-RSTFINFLOOD/DDoS-RSTFINFlood8.pcap.csv",
+      "relative_path": "DDoS-RSTFINFLOOD/DDoS-RSTFINFlood8.pcap.csv",
+      "bytes": 50612474,
+      "sha256": "69a89fef5bce99fdcb9b1917b864315f3e78aea73268e459f36ce16710c0ac8f",
+      "git_blob_oid": "ffaddd26eb2a53a44a3472c0af46248bb8dbe411"
+    },
+    {
+      "path": "CSV/CSV/DDoS-RSTFINFLOOD/DDoS-RSTFINFlood9.pcap.csv",
+      "relative_path": "DDoS-RSTFINFLOOD/DDoS-RSTFINFlood9.pcap.csv",
+      "bytes": 50632289,
+      "sha256": "c0ff852940e5944e26933043b74f4bb16ee556e5f117dcd0c44c059034cbc283",
+      "git_blob_oid": "3518993c2b7974d26a70b0f1ddc0c5ca54f7f9a3"
+    },
+    {
+      "path": "CSV/CSV/DDoS-SYN_Flood/DDoS-SYN_Flood.pcap.csv",
+      "relative_path": "DDoS-SYN_Flood/DDoS-SYN_Flood.pcap.csv",
+      "bytes": 51108638,
+      "sha256": "d91942c579cc1a7632ee2d64ae87bab44bfb4eca02467f612763d7a40f3b9ff3",
+      "git_blob_oid": "ef437b1b5e32c79a3cb180a794196eaf6452ed84"
+    },
+    {
+      "path": "CSV/CSV/DDoS-SYN_Flood/DDoS-SYN_Flood1.pcap.csv",
+      "relative_path": "DDoS-SYN_Flood/DDoS-SYN_Flood1.pcap.csv",
+      "bytes": 51023102,
+      "sha256": "0d9d9128bcd2d6a3976408a84f6a89dc38fc772399d9064a164d32cf613a043d",
+      "git_blob_oid": "71121784f93c6b5dd80e251c734543113a8794b6"
+    },
+    {
+      "path": "CSV/CSV/DDoS-SYN_Flood/DDoS-SYN_Flood10.pcap.csv",
+      "relative_path": "DDoS-SYN_Flood/DDoS-SYN_Flood10.pcap.csv",
+      "bytes": 50881658,
+      "sha256": "dfd6b7e2c146b4a427cdd1ea3e85b8a4a10a4499d1c144942398583f70bfcf41",
+      "git_blob_oid": "b873a4aa4ee26d563afe54eb97fbe46dce5d671c"
+    },
+    {
+      "path": "CSV/CSV/DDoS-SYN_Flood/DDoS-SYN_Flood11.pcap.csv",
+      "relative_path": "DDoS-SYN_Flood/DDoS-SYN_Flood11.pcap.csv",
+      "bytes": 50551155,
+      "sha256": "5b9a31b2a325d47c011d77c2a44c9267cce9fc5df412c8dbb9df5e6114677787",
+      "git_blob_oid": "d11fef0227936346ef9ba09edb290cf4b2bd0a0d"
+    },
+    {
+      "path": "CSV/CSV/DDoS-SYN_Flood/DDoS-SYN_Flood12.pcap.csv",
+      "relative_path": "DDoS-SYN_Flood/DDoS-SYN_Flood12.pcap.csv",
+      "bytes": 50926355,
+      "sha256": "bb721c5e71fddef59625d4ef557488a510fdfaa30264ee333e56220988ea9b78",
+      "git_blob_oid": "5b27c2f840c3ae0f14039cbe13aa2322320fb716"
+    },
+    {
+      "path": "CSV/CSV/DDoS-SYN_Flood/DDoS-SYN_Flood13.pcap.csv",
+      "relative_path": "DDoS-SYN_Flood/DDoS-SYN_Flood13.pcap.csv",
+      "bytes": 50869969,
+      "sha256": "c3267155336daa8dc430ccdd30ad7d9e2cb7c01ad94cac21b43fd3152990ff8a",
+      "git_blob_oid": "5ae05e66dc0cec3897b7b8ae1a2560dc733b47cf"
+    },
+    {
+      "path": "CSV/CSV/DDoS-SYN_Flood/DDoS-SYN_Flood14.pcap.csv",
+      "relative_path": "DDoS-SYN_Flood/DDoS-SYN_Flood14.pcap.csv",
+      "bytes": 50380963,
+      "sha256": "03843b2d85d99fba2b577dd86ca39e26f2adddb30722aa0676f2e16ca900eb9d",
+      "git_blob_oid": "5d4356b0f57fb8658e048178f13024b0d3d7857c"
+    },
+    {
+      "path": "CSV/CSV/DDoS-SYN_Flood/DDoS-SYN_Flood15.pcap.csv",
+      "relative_path": "DDoS-SYN_Flood/DDoS-SYN_Flood15.pcap.csv",
+      "bytes": 26009693,
+      "sha256": "9dfa52aa684202286dc352b24bd8f19e1082e6b460484ad958d3f51d4ec0f3e2",
+      "git_blob_oid": "4834b46626910e4e80b4971b80826258b4c1f020"
+    },
+    {
+      "path": "CSV/CSV/DDoS-SYN_Flood/DDoS-SYN_Flood2.pcap.csv",
+      "relative_path": "DDoS-SYN_Flood/DDoS-SYN_Flood2.pcap.csv",
+      "bytes": 50841893,
+      "sha256": "e8a2d9ca9d0c08b868ecd353aad57233780c13acd38b8af016318c7e7971e371",
+      "git_blob_oid": "b53334fcc08593d1b65ff5150c47bd7fd712ea6c"
+    },
+    {
+      "path": "CSV/CSV/DDoS-SYN_Flood/DDoS-SYN_Flood3.pcap.csv",
+      "relative_path": "DDoS-SYN_Flood/DDoS-SYN_Flood3.pcap.csv",
+      "bytes": 50687752,
+      "sha256": "9b9d3a5119e47331ac206fb4747bdcc8721398615640b1012c37c3cdbed07f57",
+      "git_blob_oid": "9b424795f24f4e8d32f8127f31378689856d3f9c"
+    },
+    {
+      "path": "CSV/CSV/DDoS-SYN_Flood/DDoS-SYN_Flood4.pcap.csv",
+      "relative_path": "DDoS-SYN_Flood/DDoS-SYN_Flood4.pcap.csv",
+      "bytes": 38728063,
+      "sha256": "b054d51ddcd59f376e3645c716da84274911f879a4728b1918267403c7b6cd48",
+      "git_blob_oid": "266ac5366f3a7bb7d4a8eff7dde17fb839e97831"
+    },
+    {
+      "path": "CSV/CSV/DDoS-SYN_Flood/DDoS-SYN_Flood5.pcap.csv",
+      "relative_path": "DDoS-SYN_Flood/DDoS-SYN_Flood5.pcap.csv",
+      "bytes": 50530644,
+      "sha256": "465623592c3e8ccf86aabdcba30f57f565f6d309efec5cb0b88299021f1f610b",
+      "git_blob_oid": "194495405ba1476bdee570dfaf7dc5bfa3624e1f"
+    },
+    {
+      "path": "CSV/CSV/DDoS-SYN_Flood/DDoS-SYN_Flood6.pcap.csv",
+      "relative_path": "DDoS-SYN_Flood/DDoS-SYN_Flood6.pcap.csv",
+      "bytes": 50719359,
+      "sha256": "1bd8c3d02367c763e312d7f0fe73a5d9aed1a7551a09cc2ab075f2f0b6305ec3",
+      "git_blob_oid": "8ed817902ff28e9ed59d8e90ab0812dfe2ec7ed3"
+    },
+    {
+      "path": "CSV/CSV/DDoS-SYN_Flood/DDoS-SYN_Flood7.pcap.csv",
+      "relative_path": "DDoS-SYN_Flood/DDoS-SYN_Flood7.pcap.csv",
+      "bytes": 50413362,
+      "sha256": "faf3341e4960c3a7577b902d1063e9da4b3eb4becbb19872d3b10b7b9b7fc2a3",
+      "git_blob_oid": "f5764d169bb943da627056fa2e3e49ab1274b08d"
+    },
+    {
+      "path": "CSV/CSV/DDoS-SYN_Flood/DDoS-SYN_Flood8.pcap.csv",
+      "relative_path": "DDoS-SYN_Flood/DDoS-SYN_Flood8.pcap.csv",
+      "bytes": 50031206,
+      "sha256": "475c0cdfd283c830b3dadff1e9571ad9199981c0f00b4635d94d84dabfcfbee8",
+      "git_blob_oid": "3cec0dfa7a2e78776c17f25c0f7fc3cc3811dc46"
+    },
+    {
+      "path": "CSV/CSV/DDoS-SYN_Flood/DDoS-SYN_Flood9.pcap.csv",
+      "relative_path": "DDoS-SYN_Flood/DDoS-SYN_Flood9.pcap.csv",
+      "bytes": 50601708,
+      "sha256": "ee9ef875cccec18afd461671d65444aa978cbf446000ed5ba19a98a577c8a46d",
+      "git_blob_oid": "923ff1e926081c3b1cb34b84299628e594581ace"
+    },
+    {
+      "path": "CSV/CSV/DDoS-SlowLoris/DDoS-SlowLoris.pcap.csv",
+      "relative_path": "DDoS-SlowLoris/DDoS-SlowLoris.pcap.csv",
+      "bytes": 5224322,
+      "sha256": null,
+      "git_blob_oid": "bcd460852d4944feb3f2a33ae2e9c2158d1f3f74"
+    },
+    {
+      "path": "CSV/CSV/DDoS-SynonymousIP_Flood/DDoS-SynonymousIP_Flood.pcap.csv",
+      "relative_path": "DDoS-SynonymousIP_Flood/DDoS-SynonymousIP_Flood.pcap.csv",
+      "bytes": 50046999,
+      "sha256": "93eed7f3c4c0d2210387ea0a847b271d5d96de51e717da0b6c22b8199a66c402",
+      "git_blob_oid": "e1addd615f976b75830b158f87bbc0b44d04ccc4"
+    },
+    {
+      "path": "CSV/CSV/DDoS-SynonymousIP_Flood/DDoS-SynonymousIP_Flood1.pcap.csv",
+      "relative_path": "DDoS-SynonymousIP_Flood/DDoS-SynonymousIP_Flood1.pcap.csv",
+      "bytes": 50266850,
+      "sha256": "ce41314355f5fafa2d7ba1e3c6b32087ce3f093916eab0f937e883df95bce05e",
+      "git_blob_oid": "93347cc74f81ba16570c58f8c218db93c76779bd"
+    },
+    {
+      "path": "CSV/CSV/DDoS-SynonymousIP_Flood/DDoS-SynonymousIP_Flood10.pcap.csv",
+      "relative_path": "DDoS-SynonymousIP_Flood/DDoS-SynonymousIP_Flood10.pcap.csv",
+      "bytes": 49796886,
+      "sha256": "208b9a92e4b8913708dfd9dfda4002deed86484cd7891437677eaa6b326a83b5",
+      "git_blob_oid": "0d0d27d80b06aa995e1bb64002d927edf2f06353"
+    },
+    {
+      "path": "CSV/CSV/DDoS-SynonymousIP_Flood/DDoS-SynonymousIP_Flood11.pcap.csv",
+      "relative_path": "DDoS-SynonymousIP_Flood/DDoS-SynonymousIP_Flood11.pcap.csv",
+      "bytes": 50313881,
+      "sha256": "9121ce079a13864df93386f47b948977afaadeeb8228b7af60f21654b4958933",
+      "git_blob_oid": "8d592ad97a63a0d41a41cefa04ac8b3993369f72"
+    },
+    {
+      "path": "CSV/CSV/DDoS-SynonymousIP_Flood/DDoS-SynonymousIP_Flood12.pcap.csv",
+      "relative_path": "DDoS-SynonymousIP_Flood/DDoS-SynonymousIP_Flood12.pcap.csv",
+      "bytes": 50266780,
+      "sha256": "2ea5495bd1d08e60193ddc10b002483ebdc5bab949b1b5bd96c7ee67371042ca",
+      "git_blob_oid": "ed69564c50f0f5afb323583e27956de70a30780b"
+    },
+    {
+      "path": "CSV/CSV/DDoS-SynonymousIP_Flood/DDoS-SynonymousIP_Flood13.pcap.csv",
+      "relative_path": "DDoS-SynonymousIP_Flood/DDoS-SynonymousIP_Flood13.pcap.csv",
+      "bytes": 23850442,
+      "sha256": "6b3f62f61c99a32de6a1c7ed19cc67936b512e6268e604ec5f7c0a9cdf017687",
+      "git_blob_oid": "307f68da021ee84d9c0a3aaca1a9ab7e1329e62c"
+    },
+    {
+      "path": "CSV/CSV/DDoS-SynonymousIP_Flood/DDoS-SynonymousIP_Flood2.pcap.csv",
+      "relative_path": "DDoS-SynonymousIP_Flood/DDoS-SynonymousIP_Flood2.pcap.csv",
+      "bytes": 50276958,
+      "sha256": "eca39fe4477245e6708f8afa2fe858a3962634a70781d863dde3dd762ce9d43f",
+      "git_blob_oid": "b194b5f7ba0476d6c979b9603564068fa57a0cb0"
+    },
+    {
+      "path": "CSV/CSV/DDoS-SynonymousIP_Flood/DDoS-SynonymousIP_Flood3.pcap.csv",
+      "relative_path": "DDoS-SynonymousIP_Flood/DDoS-SynonymousIP_Flood3.pcap.csv",
+      "bytes": 50253134,
+      "sha256": "edf890eeafb90f031f6703f8577805c7a2989a3ebfc6a05e786540ffc2731ed5",
+      "git_blob_oid": "db3e937099ce0afba7a19fdc2517982841b286f0"
+    },
+    {
+      "path": "CSV/CSV/DDoS-SynonymousIP_Flood/DDoS-SynonymousIP_Flood4.pcap.csv",
+      "relative_path": "DDoS-SynonymousIP_Flood/DDoS-SynonymousIP_Flood4.pcap.csv",
+      "bytes": 26434048,
+      "sha256": "17c146345aa4e55251e749ebb4a576c7de900004c91a8028b91cd2a38f4213c2",
+      "git_blob_oid": "a3de6bef7a78861dcb2d0f5db3412e6c90a4d373"
+    },
+    {
+      "path": "CSV/CSV/DDoS-SynonymousIP_Flood/DDoS-SynonymousIP_Flood5.pcap.csv",
+      "relative_path": "DDoS-SynonymousIP_Flood/DDoS-SynonymousIP_Flood5.pcap.csv",
+      "bytes": 49573207,
+      "sha256": "70156088f170fd3441dc99ad537490d79f8de47bdc1d5ff7257a9cdc69c730a9",
+      "git_blob_oid": "b288b7c7924afa6f19fac484f2a6602e5145b313"
+    },
+    {
+      "path": "CSV/CSV/DDoS-SynonymousIP_Flood/DDoS-SynonymousIP_Flood6.pcap.csv",
+      "relative_path": "DDoS-SynonymousIP_Flood/DDoS-SynonymousIP_Flood6.pcap.csv",
+      "bytes": 49205678,
+      "sha256": "e94f87ad79dff4ae0dff4463cef7dbc144bb469f7ec8b794d8105ca62b88db4f",
+      "git_blob_oid": "58fd489ccfdda068bbaf9395d8f88d9a135c7b3c"
+    },
+    {
+      "path": "CSV/CSV/DDoS-SynonymousIP_Flood/DDoS-SynonymousIP_Flood7.pcap.csv",
+      "relative_path": "DDoS-SynonymousIP_Flood/DDoS-SynonymousIP_Flood7.pcap.csv",
+      "bytes": 50414449,
+      "sha256": "5026cd1bd57fc30c6883f0cd7d77b71f7720401a8987b338022bc5c44d766897",
+      "git_blob_oid": "95b5a005db74cfc484a46a7c7548c1f59680af3c"
+    },
+    {
+      "path": "CSV/CSV/DDoS-SynonymousIP_Flood/DDoS-SynonymousIP_Flood8.pcap.csv",
+      "relative_path": "DDoS-SynonymousIP_Flood/DDoS-SynonymousIP_Flood8.pcap.csv",
+      "bytes": 50410503,
+      "sha256": "1a9a3932d73bff073e98321a905e8a77833f87bf32a5d585fa67e0bc280feca5",
+      "git_blob_oid": "15a29b03d634a68134993ea25e7ee6cd5b63a75d"
+    },
+    {
+      "path": "CSV/CSV/DDoS-SynonymousIP_Flood/DDoS-SynonymousIP_Flood9.pcap.csv",
+      "relative_path": "DDoS-SynonymousIP_Flood/DDoS-SynonymousIP_Flood9.pcap.csv",
+      "bytes": 49595474,
+      "sha256": "52457f73a924dd116773f3402637a3c7f7c4a0be7f5bf178d708ff581e33ffe4",
+      "git_blob_oid": "9eb0bb9572ca7e841300f4d2f698c2a9e3bba6d8"
+    },
+    {
+      "path": "CSV/CSV/DDoS-TCP_Flood/DDoS-TCP_Flood.pcap.csv",
+      "relative_path": "DDoS-TCP_Flood/DDoS-TCP_Flood.pcap.csv",
+      "bytes": 49564789,
+      "sha256": "b3568dbcfb412e05fc9ff635a3983d7b7901c922ad0894bb3d25d4b6c012ea45",
+      "git_blob_oid": "37c19789bfb752ece2697e2c024a67c6f16e3cce"
+    },
+    {
+      "path": "CSV/CSV/DDoS-TCP_Flood/DDoS-TCP_Flood1.pcap.csv",
+      "relative_path": "DDoS-TCP_Flood/DDoS-TCP_Flood1.pcap.csv",
+      "bytes": 50150587,
+      "sha256": "f5f38a64efc8368d69d95aca0f80570fe44bee850f8ee47ac5d5d795ec0c81a2",
+      "git_blob_oid": "989d243fe32aebe09487f7041aa6a80fbcfb6f08"
+    },
+    {
+      "path": "CSV/CSV/DDoS-TCP_Flood/DDoS-TCP_Flood10.pcap.csv",
+      "relative_path": "DDoS-TCP_Flood/DDoS-TCP_Flood10.pcap.csv",
+      "bytes": 49634604,
+      "sha256": "e692a4c4846d1f9e11a3c682c3f5beb729f3e439583034a6ca0440a9936d89cf",
+      "git_blob_oid": "2e062ccbcb148a23c2202141d1af3a23be103364"
+    },
+    {
+      "path": "CSV/CSV/DDoS-TCP_Flood/DDoS-TCP_Flood11.pcap.csv",
+      "relative_path": "DDoS-TCP_Flood/DDoS-TCP_Flood11.pcap.csv",
+      "bytes": 48625905,
+      "sha256": "64173a9e74fb1aed6cf8a01980ed9e9b0e884f7256c2473aa932d288fcbc28b8",
+      "git_blob_oid": "2156e0d081eae0350493b9076b6a36997fa646a7"
+    },
+    {
+      "path": "CSV/CSV/DDoS-TCP_Flood/DDoS-TCP_Flood12.pcap.csv",
+      "relative_path": "DDoS-TCP_Flood/DDoS-TCP_Flood12.pcap.csv",
+      "bytes": 50205770,
+      "sha256": "a0eb137cf8e3cf00454a5382d5fcbc1847012d712a41a7c0e3d03e72221eb8a4",
+      "git_blob_oid": "f8acc797a7417e028eaf7ba16c5ee261572f96af"
+    },
+    {
+      "path": "CSV/CSV/DDoS-TCP_Flood/DDoS-TCP_Flood13.pcap.csv",
+      "relative_path": "DDoS-TCP_Flood/DDoS-TCP_Flood13.pcap.csv",
+      "bytes": 50190203,
+      "sha256": "16e34b1d6e4dc32488d8f28a67e1bb7575057bf1437529da91af514b18ce0c15",
+      "git_blob_oid": "4e6a56d79b12a64669824c2defbc1f1e0cc99c29"
+    },
+    {
+      "path": "CSV/CSV/DDoS-TCP_Flood/DDoS-TCP_Flood14.pcap.csv",
+      "relative_path": "DDoS-TCP_Flood/DDoS-TCP_Flood14.pcap.csv",
+      "bytes": 49762919,
+      "sha256": "199a61847e1a9bcfd7219c02c741b2bcc1c0866541c249560c6262f766c37c8b",
+      "git_blob_oid": "392d24bd64849bd2199a2b5584dd0d6ca2fb07f0"
+    },
+    {
+      "path": "CSV/CSV/DDoS-TCP_Flood/DDoS-TCP_Flood15.pcap.csv",
+      "relative_path": "DDoS-TCP_Flood/DDoS-TCP_Flood15.pcap.csv",
+      "bytes": 50166316,
+      "sha256": "9d7e6f4744f54df1bdb4113cdb24cd63cd12d823d96732379ba65d66ab3e7944",
+      "git_blob_oid": "cf681cfff7ac770c3b39a099265a8189134efd1c"
+    },
+    {
+      "path": "CSV/CSV/DDoS-TCP_Flood/DDoS-TCP_Flood16.pcap.csv",
+      "relative_path": "DDoS-TCP_Flood/DDoS-TCP_Flood16.pcap.csv",
+      "bytes": 50291457,
+      "sha256": "24bde1d96b809f0cf7935b3d997a86113fa6529addbd567c0d556eb402f3248d",
+      "git_blob_oid": "b9a6e2153dac9e9b86fdb875c016b56cf29ea945"
+    },
+    {
+      "path": "CSV/CSV/DDoS-TCP_Flood/DDoS-TCP_Flood17.pcap.csv",
+      "relative_path": "DDoS-TCP_Flood/DDoS-TCP_Flood17.pcap.csv",
+      "bytes": 17415966,
+      "sha256": "a7359e4696fa8f88400688adf4171e9d030060fe5a3fb129b7529ea990d8548f",
+      "git_blob_oid": "103214a85d1bc2fa98ae2915541fa3935ff4eb94"
+    },
+    {
+      "path": "CSV/CSV/DDoS-TCP_Flood/DDoS-TCP_Flood2.pcap.csv",
+      "relative_path": "DDoS-TCP_Flood/DDoS-TCP_Flood2.pcap.csv",
+      "bytes": 49969827,
+      "sha256": "adf4d7bb3bd357a321dec39f2fb1bca92ed88bbd9aee5ee9fc92ae8935457742",
+      "git_blob_oid": "920499c5f886c37faf235a7a6bbebc09272b8cda"
+    },
+    {
+      "path": "CSV/CSV/DDoS-TCP_Flood/DDoS-TCP_Flood3.pcap.csv",
+      "relative_path": "DDoS-TCP_Flood/DDoS-TCP_Flood3.pcap.csv",
+      "bytes": 50156811,
+      "sha256": "2fd2174524493081a6c51b4e696e07c81cbfa3b57edcbee3e1b6d99108937325",
+      "git_blob_oid": "42d7023259970bf17c921c59a84f715bf632c8d8"
+    },
+    {
+      "path": "CSV/CSV/DDoS-TCP_Flood/DDoS-TCP_Flood4.pcap.csv",
+      "relative_path": "DDoS-TCP_Flood/DDoS-TCP_Flood4.pcap.csv",
+      "bytes": 37236055,
+      "sha256": "5d9f82c1b61baa20942e6246e400d481c2b0a53db0a269277176bdae3339d664",
+      "git_blob_oid": "93c3d6ed01953d18d42a246e8312f3765c30b68e"
+    },
+    {
+      "path": "CSV/CSV/DDoS-TCP_Flood/DDoS-TCP_Flood5.pcap.csv",
+      "relative_path": "DDoS-TCP_Flood/DDoS-TCP_Flood5.pcap.csv",
+      "bytes": 40739425,
+      "sha256": "4197e550fd469b42629f2d6a3a35993933dcb018f4fa5f6675e5f5310991efba",
+      "git_blob_oid": "27c41680b0a0defc090ce6d27ff5a5586432f623"
+    },
+    {
+      "path": "CSV/CSV/DDoS-TCP_Flood/DDoS-TCP_Flood6.pcap.csv",
+      "relative_path": "DDoS-TCP_Flood/DDoS-TCP_Flood6.pcap.csv",
+      "bytes": 49392507,
+      "sha256": "772b7fd50018fdf5bad20f915a33d0f0b517f00a0b3a24d382baaebd92f7b0cc",
+      "git_blob_oid": "1c788124a1a3eb68ab9ee444e6ef708af69d8651"
+    },
+    {
+      "path": "CSV/CSV/DDoS-TCP_Flood/DDoS-TCP_Flood7.pcap.csv",
+      "relative_path": "DDoS-TCP_Flood/DDoS-TCP_Flood7.pcap.csv",
+      "bytes": 50308010,
+      "sha256": "e9d082910865a32530f1aebae83fbea56e1c0e8993715c2935e99196321aafdd",
+      "git_blob_oid": "087ff2ba5bd2eb6ef168cb536f9c033f4f7632f2"
+    },
+    {
+      "path": "CSV/CSV/DDoS-TCP_Flood/DDoS-TCP_Flood8.pcap.csv",
+      "relative_path": "DDoS-TCP_Flood/DDoS-TCP_Flood8.pcap.csv",
+      "bytes": 50166032,
+      "sha256": "e0e30380a138ec35bb3257c3efba1a3a9fa6ad10c79b6ac1691af504fc9fd8bf",
+      "git_blob_oid": "11a77c02b16fcc0aa37147d392d6118f5f794dae"
+    },
+    {
+      "path": "CSV/CSV/DDoS-TCP_Flood/DDoS-TCP_Flood9.pcap.csv",
+      "relative_path": "DDoS-TCP_Flood/DDoS-TCP_Flood9.pcap.csv",
+      "bytes": 49858930,
+      "sha256": "c556dcb7b1f30ada87ba232ee5de9f8c1d231ae60f9dc48f8500c63cc69b1c62",
+      "git_blob_oid": "bd279a7b0dc24716618acadad0d24d51a8223735"
+    },
+    {
+      "path": "CSV/CSV/DDoS-UDP_Flood/DDoS-UDP_Flood.pcap.csv",
+      "relative_path": "DDoS-UDP_Flood/DDoS-UDP_Flood.pcap.csv",
+      "bytes": 50078606,
+      "sha256": "792f50c66708aed502d55eb5cc070567ee8d354c2728ab9922aa2c7ff53cabd3",
+      "git_blob_oid": "66643f5aece8943baa58d17cff44e0e8734fa719"
+    },
+    {
+      "path": "CSV/CSV/DDoS-UDP_Flood/DDoS-UDP_Flood1.pcap.csv",
+      "relative_path": "DDoS-UDP_Flood/DDoS-UDP_Flood1.pcap.csv",
+      "bytes": 50050717,
+      "sha256": "ced53d2b2b8aa1ea359a37cabcf3ce295081ca81847f23e139fb64ccf1d4ba29",
+      "git_blob_oid": "08e7dc3eb53cf2c2ee244a88675b8ce4d5fa6092"
+    },
+    {
+      "path": "CSV/CSV/DDoS-UDP_Flood/DDoS-UDP_Flood10.pcap.csv",
+      "relative_path": "DDoS-UDP_Flood/DDoS-UDP_Flood10.pcap.csv",
+      "bytes": 49931523,
+      "sha256": "a7bec3972c91e662291dd39de3851fe99a00acc4544e4f0a6ea8eb66900ec295",
+      "git_blob_oid": "3e890bb309080368375b2cc28008d3051f593ce4"
+    },
+    {
+      "path": "CSV/CSV/DDoS-UDP_Flood/DDoS-UDP_Flood11.pcap.csv",
+      "relative_path": "DDoS-UDP_Flood/DDoS-UDP_Flood11.pcap.csv",
+      "bytes": 50330292,
+      "sha256": "4e3e06735c922752c1251d58b725bdc073466d470d7931218d0fe05bbb24d025",
+      "git_blob_oid": "aded4b2c5474716db4b7239a0779810a41cdbb09"
+    },
+    {
+      "path": "CSV/CSV/DDoS-UDP_Flood/DDoS-UDP_Flood12.pcap.csv",
+      "relative_path": "DDoS-UDP_Flood/DDoS-UDP_Flood12.pcap.csv",
+      "bytes": 50059443,
+      "sha256": "70aa2a644ddfc952db0c116bb522cb8cfe1143efd565a21675a275883fcb6c0d",
+      "git_blob_oid": "c420d51117cb5e5a756f6e8c57b2fc0c47fe0076"
+    },
+    {
+      "path": "CSV/CSV/DDoS-UDP_Flood/DDoS-UDP_Flood13.pcap.csv",
+      "relative_path": "DDoS-UDP_Flood/DDoS-UDP_Flood13.pcap.csv",
+      "bytes": 50174989,
+      "sha256": "e525b009674f96ef5da8f87137ee1f54dc9a7c150777b0a7bf41905e1e612008",
+      "git_blob_oid": "2428c99676c87eff0d853eceb0282a2028897bea"
+    },
+    {
+      "path": "CSV/CSV/DDoS-UDP_Flood/DDoS-UDP_Flood14.pcap.csv",
+      "relative_path": "DDoS-UDP_Flood/DDoS-UDP_Flood14.pcap.csv",
+      "bytes": 50665381,
+      "sha256": "25eb043575c0ccbc0868895ec57c2e0da0445a49d3f858fc2c3b4c98b8e717d2",
+      "git_blob_oid": "0a6a2bc471c4971edcad504dc45ba9ba35966f4c"
+    },
+    {
+      "path": "CSV/CSV/DDoS-UDP_Flood/DDoS-UDP_Flood15.pcap.csv",
+      "relative_path": "DDoS-UDP_Flood/DDoS-UDP_Flood15.pcap.csv",
+      "bytes": 50126206,
+      "sha256": "7fda12b4bca7941dc4471a138b290ad75193e346eaae786b36a9e2c293f23f97",
+      "git_blob_oid": "0fea95aa5d0a7065091455770584e7fd26948283"
+    },
+    {
+      "path": "CSV/CSV/DDoS-UDP_Flood/DDoS-UDP_Flood16.pcap.csv",
+      "relative_path": "DDoS-UDP_Flood/DDoS-UDP_Flood16.pcap.csv",
+      "bytes": 50246975,
+      "sha256": "36b8e5795bba7ab103ad25015abde2e88335ef889389b67f3add3b6b8c99b51e",
+      "git_blob_oid": "8c1e7e5fef9a63c98b02c225d9954f28b68bea21"
+    },
+    {
+      "path": "CSV/CSV/DDoS-UDP_Flood/DDoS-UDP_Flood17.pcap.csv",
+      "relative_path": "DDoS-UDP_Flood/DDoS-UDP_Flood17.pcap.csv",
+      "bytes": 50005983,
+      "sha256": "81b81202862797d8648dfbde3c8c66cfe7714c19ae0f7ab0ab60cb2768871097",
+      "git_blob_oid": "2c585372bec8cd157d2f65cc11ccf7fa9b2f7ae2"
+    },
+    {
+      "path": "CSV/CSV/DDoS-UDP_Flood/DDoS-UDP_Flood18.pcap.csv",
+      "relative_path": "DDoS-UDP_Flood/DDoS-UDP_Flood18.pcap.csv",
+      "bytes": 50262306,
+      "sha256": "409cfd784095a56fd65bf55c93bc2f841ffa5cf4703e117745e841fffe01922d",
+      "git_blob_oid": "22b83968f858bbc70269f5b625c3e8544a23cb93"
+    },
+    {
+      "path": "CSV/CSV/DDoS-UDP_Flood/DDoS-UDP_Flood19.pcap.csv",
+      "relative_path": "DDoS-UDP_Flood/DDoS-UDP_Flood19.pcap.csv",
+      "bytes": 50157093,
+      "sha256": "41ecb9e5167357fab5acd4d218f300d3efadf7455d5753efb7550d9c673f167a",
+      "git_blob_oid": "c81e63378bb48426fcdc90887ff40391099cdc9e"
+    },
+    {
+      "path": "CSV/CSV/DDoS-UDP_Flood/DDoS-UDP_Flood2.pcap.csv",
+      "relative_path": "DDoS-UDP_Flood/DDoS-UDP_Flood2.pcap.csv",
+      "bytes": 50157205,
+      "sha256": "32fdbd7f89d4d43738ab76915f1c726a3b908abf11752d0bff5cc96e00f0b73d",
+      "git_blob_oid": "1127da24338a9f2a0124a6e4370a3a3e22e4d27e"
+    },
+    {
+      "path": "CSV/CSV/DDoS-UDP_Flood/DDoS-UDP_Flood20.pcap.csv",
+      "relative_path": "DDoS-UDP_Flood/DDoS-UDP_Flood20.pcap.csv",
+      "bytes": 14617665,
+      "sha256": "3f641437c35916410475a49cc9e0f7f2213bd6a459cad0c86ef0d08f16457a57",
+      "git_blob_oid": "867e1514bf45fe7953491124e5adf6fa940bae20"
+    },
+    {
+      "path": "CSV/CSV/DDoS-UDP_Flood/DDoS-UDP_Flood3.pcap.csv",
+      "relative_path": "DDoS-UDP_Flood/DDoS-UDP_Flood3.pcap.csv",
+      "bytes": 50333116,
+      "sha256": "bf1fa798940f710f088abcd2131124f411835928fd5b302505acfcbb73b44481",
+      "git_blob_oid": "ec1b120bf8e0a4fd035c6df9e132a98cbb96591f"
+    },
+    {
+      "path": "CSV/CSV/DDoS-UDP_Flood/DDoS-UDP_Flood4.pcap.csv",
+      "relative_path": "DDoS-UDP_Flood/DDoS-UDP_Flood4.pcap.csv",
+      "bytes": 49939911,
+      "sha256": "94b58897b195bb743c6842f7f9d7977e041ef19a5c5709d0d1036aaec3ce479f",
+      "git_blob_oid": "b8ca8f5a5b319a87f9de9d875574a5c2b66b3c94"
+    },
+    {
+      "path": "CSV/CSV/DDoS-UDP_Flood/DDoS-UDP_Flood5.pcap.csv",
+      "relative_path": "DDoS-UDP_Flood/DDoS-UDP_Flood5.pcap.csv",
+      "bytes": 51930721,
+      "sha256": "5a823dc41bd94d1fc35b64d39846e0c8243b2ab935a746c2b0e0a189ff6e7069",
+      "git_blob_oid": "a47380624f7bdbe33d67187c22f94170f253e907"
+    },
+    {
+      "path": "CSV/CSV/DDoS-UDP_Flood/DDoS-UDP_Flood6.pcap.csv",
+      "relative_path": "DDoS-UDP_Flood/DDoS-UDP_Flood6.pcap.csv",
+      "bytes": 51470254,
+      "sha256": "ca108d85779d2be4e24ab87824779b64c1a27090b78f1457f1b4b61304064a6f",
+      "git_blob_oid": "93a53e5085370644bca80af3052a133d039e6a0e"
+    },
+    {
+      "path": "CSV/CSV/DDoS-UDP_Flood/DDoS-UDP_Flood7.pcap.csv",
+      "relative_path": "DDoS-UDP_Flood/DDoS-UDP_Flood7.pcap.csv",
+      "bytes": 51907641,
+      "sha256": "9bf35e22b496942a95eca57284ce684ae0baf1c5ebb93a2b1f895d3c2c1e42c8",
+      "git_blob_oid": "8c7800ca226c850bd799fcde443d074df1820e93"
+    },
+    {
+      "path": "CSV/CSV/DDoS-UDP_Flood/DDoS-UDP_Flood8.pcap.csv",
+      "relative_path": "DDoS-UDP_Flood/DDoS-UDP_Flood8.pcap.csv",
+      "bytes": 52049756,
+      "sha256": "5ef963accc84ac768261e26a0beb7440d357be05cfecbc889ab361c7b7c6ae75",
+      "git_blob_oid": "4bf2d28f5c8e01a4c4a7972e26f100dcc03ef8fa"
+    },
+    {
+      "path": "CSV/CSV/DDoS-UDP_Flood/DDoS-UDP_Flood9.pcap.csv",
+      "relative_path": "DDoS-UDP_Flood/DDoS-UDP_Flood9.pcap.csv",
+      "bytes": 50495757,
+      "sha256": "08d5ef948b75a6de50f5b3c52276feeb9f8e139eaefaeec0004830b810a4a140",
+      "git_blob_oid": "b6df37b27a6541a98ade3e538761b1b6a9882c8b"
+    },
+    {
+      "path": "CSV/CSV/DDoS-UDP_Fragmentation/DDoS-UDP_Fragmentation.pcap.csv",
+      "relative_path": "DDoS-UDP_Fragmentation/DDoS-UDP_Fragmentation.pcap.csv",
+      "bytes": 4955669,
+      "sha256": null,
+      "git_blob_oid": "cc94a7c3b1b87069765c6c2a8eb12b5c2fc74a67"
+    },
+    {
+      "path": "CSV/CSV/DDoS-UDP_Fragmentation/DDoS-UDP_Fragmentation1.pcap.csv",
+      "relative_path": "DDoS-UDP_Fragmentation/DDoS-UDP_Fragmentation1.pcap.csv",
+      "bytes": 4940834,
+      "sha256": null,
+      "git_blob_oid": "eb2e7ac3b393e539ae1182e199d9ddac2f2c0943"
+    },
+    {
+      "path": "CSV/CSV/DDoS-UDP_Fragmentation/DDoS-UDP_Fragmentation10.pcap.csv",
+      "relative_path": "DDoS-UDP_Fragmentation/DDoS-UDP_Fragmentation10.pcap.csv",
+      "bytes": 4897636,
+      "sha256": null,
+      "git_blob_oid": "2f85664a3e790a419edfbb3643156d582e1be5db"
+    },
+    {
+      "path": "CSV/CSV/DDoS-UDP_Fragmentation/DDoS-UDP_Fragmentation11.pcap.csv",
+      "relative_path": "DDoS-UDP_Fragmentation/DDoS-UDP_Fragmentation11.pcap.csv",
+      "bytes": 5027497,
+      "sha256": null,
+      "git_blob_oid": "f4ca44da17f7e07dd078889c1bd054527b87ed11"
+    },
+    {
+      "path": "CSV/CSV/DDoS-UDP_Fragmentation/DDoS-UDP_Fragmentation12.pcap.csv",
+      "relative_path": "DDoS-UDP_Fragmentation/DDoS-UDP_Fragmentation12.pcap.csv",
+      "bytes": 3422745,
+      "sha256": null,
+      "git_blob_oid": "a65499bda02012b37a4e5af3ba37efd1fcb35427"
+    },
+    {
+      "path": "CSV/CSV/DDoS-UDP_Fragmentation/DDoS-UDP_Fragmentation2.pcap.csv",
+      "relative_path": "DDoS-UDP_Fragmentation/DDoS-UDP_Fragmentation2.pcap.csv",
+      "bytes": 4890806,
+      "sha256": null,
+      "git_blob_oid": "863278c0c7316a6ec6cd84791a447ba8b313a110"
+    },
+    {
+      "path": "CSV/CSV/DDoS-UDP_Fragmentation/DDoS-UDP_Fragmentation3.pcap.csv",
+      "relative_path": "DDoS-UDP_Fragmentation/DDoS-UDP_Fragmentation3.pcap.csv",
+      "bytes": 5115153,
+      "sha256": null,
+      "git_blob_oid": "4f8e914fd44ab5c2c3677082d60ffb48172f3a51"
+    },
+    {
+      "path": "CSV/CSV/DDoS-UDP_Fragmentation/DDoS-UDP_Fragmentation4.pcap.csv",
+      "relative_path": "DDoS-UDP_Fragmentation/DDoS-UDP_Fragmentation4.pcap.csv",
+      "bytes": 4987718,
+      "sha256": null,
+      "git_blob_oid": "cf9b26f7110e393432840eeabb7698fb90b427c0"
+    },
+    {
+      "path": "CSV/CSV/DDoS-UDP_Fragmentation/DDoS-UDP_Fragmentation5.pcap.csv",
+      "relative_path": "DDoS-UDP_Fragmentation/DDoS-UDP_Fragmentation5.pcap.csv",
+      "bytes": 5110522,
+      "sha256": null,
+      "git_blob_oid": "773921337728401564780a0c331832e1c7980055"
+    },
+    {
+      "path": "CSV/CSV/DDoS-UDP_Fragmentation/DDoS-UDP_Fragmentation6.pcap.csv",
+      "relative_path": "DDoS-UDP_Fragmentation/DDoS-UDP_Fragmentation6.pcap.csv",
+      "bytes": 4865869,
+      "sha256": null,
+      "git_blob_oid": "d765c2c81601766da3450d3ff8aae66304e2836d"
+    },
+    {
+      "path": "CSV/CSV/DDoS-UDP_Fragmentation/DDoS-UDP_Fragmentation7.pcap.csv",
+      "relative_path": "DDoS-UDP_Fragmentation/DDoS-UDP_Fragmentation7.pcap.csv",
+      "bytes": 4980427,
+      "sha256": null,
+      "git_blob_oid": "70ee7810065381e6ec73d5efdca4600550068289"
+    },
+    {
+      "path": "CSV/CSV/DDoS-UDP_Fragmentation/DDoS-UDP_Fragmentation8.pcap.csv",
+      "relative_path": "DDoS-UDP_Fragmentation/DDoS-UDP_Fragmentation8.pcap.csv",
+      "bytes": 4963244,
+      "sha256": null,
+      "git_blob_oid": "16059b7aa2a3a9b8d7e7a1424ba75014b49fa658"
+    },
+    {
+      "path": "CSV/CSV/DDoS-UDP_Fragmentation/DDoS-UDP_Fragmentation9.pcap.csv",
+      "relative_path": "DDoS-UDP_Fragmentation/DDoS-UDP_Fragmentation9.pcap.csv",
+      "bytes": 4825124,
+      "sha256": null,
+      "git_blob_oid": "2d4e7bae6ca16f4fc158260016ff8616d82c7378"
+    },
+    {
+      "path": "CSV/CSV/DNS_Spoofing/DNS_Spoofing.pcap.csv",
+      "relative_path": "DNS_Spoofing/DNS_Spoofing.pcap.csv",
+      "bytes": 36833637,
+      "sha256": "8658a5914d9fe79754c67547657950db1fc31e8677719b1449726072d3281cc0",
+      "git_blob_oid": "5c5b84408ce8d64d4d883e1eeb606cef769da433"
+    },
+    {
+      "path": "CSV/CSV/DictionaryBruteForce/DictionaryBruteForce.pcap.csv",
+      "relative_path": "DictionaryBruteForce/DictionaryBruteForce.pcap.csv",
+      "bytes": 2704325,
+      "sha256": null,
+      "git_blob_oid": "eac409edff9eea1fcf0ab900f30f4be8bed42dcc"
+    },
+    {
+      "path": "CSV/CSV/DoS-HTTP_Flood/DoS-HTTP_Flood.pcap.csv",
+      "relative_path": "DoS-HTTP_Flood/DoS-HTTP_Flood.pcap.csv",
+      "bytes": 9039877,
+      "sha256": null,
+      "git_blob_oid": "4ce918f7dae796068b5728b6481b6669c9e30eed"
+    },
+    {
+      "path": "CSV/CSV/DoS-HTTP_Flood/DoS-HTTP_Flood1.pcap.csv",
+      "relative_path": "DoS-HTTP_Flood/DoS-HTTP_Flood1.pcap.csv",
+      "bytes": 6883853,
+      "sha256": null,
+      "git_blob_oid": "faf9141fc39d2b2605ec131d3518228cb666dcfa"
+    },
+    {
+      "path": "CSV/CSV/DoS-SYN_Flood/DoS-SYN_Flood.pcap.csv",
+      "relative_path": "DoS-SYN_Flood/DoS-SYN_Flood.pcap.csv",
+      "bytes": 50831729,
+      "sha256": "0ed60033461a559118213251624749cbc3155f6edb0177e63e7755bd08558f76",
+      "git_blob_oid": "fbb871b3ec357e1d45f043f91bff1e1009242b1b"
+    },
+    {
+      "path": "CSV/CSV/DoS-SYN_Flood/DoS-SYN_Flood1.pcap.csv",
+      "relative_path": "DoS-SYN_Flood/DoS-SYN_Flood1.pcap.csv",
+      "bytes": 50601684,
+      "sha256": "292ec6f0548e99a31e7b00daec2f2fe3f8c2f6415a775e38ad4b2c2addd95b6c",
+      "git_blob_oid": "4143dfc29e5ab08f914188c05d3fec6f40c6c464"
+    },
+    {
+      "path": "CSV/CSV/DoS-SYN_Flood/DoS-SYN_Flood2.pcap.csv",
+      "relative_path": "DoS-SYN_Flood/DoS-SYN_Flood2.pcap.csv",
+      "bytes": 48877980,
+      "sha256": "d7bdd3eb025da451b16b234d1673b9a8473ae5691472b7f4972168fdee5a4258",
+      "git_blob_oid": "48213bb8cbac9b0da60dd0e003d99fe6c3c9172d"
+    },
+    {
+      "path": "CSV/CSV/DoS-SYN_Flood/DoS-SYN_Flood3.pcap.csv",
+      "relative_path": "DoS-SYN_Flood/DoS-SYN_Flood3.pcap.csv",
+      "bytes": 49424756,
+      "sha256": "c73eb82d1beb25b352a3239e75f33c26fd305cb8440fd16063d990b81621616c",
+      "git_blob_oid": "fe03c992e4636a51a682d18226a2f5b1337afa86"
+    },
+    {
+      "path": "CSV/CSV/DoS-SYN_Flood/DoS-SYN_Flood4.pcap.csv",
+      "relative_path": "DoS-SYN_Flood/DoS-SYN_Flood4.pcap.csv",
+      "bytes": 49736589,
+      "sha256": "1e852b0d92628484e87d1e552fc4465df94283449816d3eb3df526004df18d80",
+      "git_blob_oid": "284ec77c2943856a3d943ca3ffde0ad020dc79b9"
+    },
+    {
+      "path": "CSV/CSV/DoS-SYN_Flood/DoS-SYN_Flood5.pcap.csv",
+      "relative_path": "DoS-SYN_Flood/DoS-SYN_Flood5.pcap.csv",
+      "bytes": 50831938,
+      "sha256": "cfb38cce6c64b8578f11c38e2a1713ca4d7910b957fa194d96657f05faf9fd71",
+      "git_blob_oid": "0061846d8d03485b52c167ae6d60c242d5669e52"
+    },
+    {
+      "path": "CSV/CSV/DoS-SYN_Flood/DoS-SYN_Flood6.pcap.csv",
+      "relative_path": "DoS-SYN_Flood/DoS-SYN_Flood6.pcap.csv",
+      "bytes": 50423128,
+      "sha256": "f5dbd9fb35274081b3e80c8756d6d2be67869a5208a58f93f2cee7befeb5c5d6",
+      "git_blob_oid": "7b401bcb46fe898cb90775538ceb2a32d27edf04"
+    },
+    {
+      "path": "CSV/CSV/DoS-SYN_Flood/DoS-SYN_Flood7.pcap.csv",
+      "relative_path": "DoS-SYN_Flood/DoS-SYN_Flood7.pcap.csv",
+      "bytes": 39878075,
+      "sha256": "2babbc8d3a9789bf12fd296751cf80df5675d40f83add9555dd8f1245cb5a741",
+      "git_blob_oid": "d99b3fbb2685222178b3dadc3e0f2d2f9588c6fd"
+    },
+    {
+      "path": "CSV/CSV/DoS-TCP_Flood/DoS-TCP_Flood.pcap.csv",
+      "relative_path": "DoS-TCP_Flood/DoS-TCP_Flood.pcap.csv",
+      "bytes": 48955460,
+      "sha256": "507c85bcec74b34cfaebeaec2beb60380612a815b0cfd7a2d0e5989550cb863a",
+      "git_blob_oid": "fd3eed9d24fb6a79cc4b3b7a07e1157dd09aa3ce"
+    },
+    {
+      "path": "CSV/CSV/DoS-TCP_Flood/DoS-TCP_Flood1.pcap.csv",
+      "relative_path": "DoS-TCP_Flood/DoS-TCP_Flood1.pcap.csv",
+      "bytes": 47424362,
+      "sha256": "3326af88d0efe10730f048f4bf4f67ee93bc32f59dc51e1a71c6c3e2a28002ec",
+      "git_blob_oid": "027366537885cacb4fd6dd3d6856222f8d8c40e0"
+    },
+    {
+      "path": "CSV/CSV/DoS-TCP_Flood/DoS-TCP_Flood10.pcap.csv",
+      "relative_path": "DoS-TCP_Flood/DoS-TCP_Flood10.pcap.csv",
+      "bytes": 15663327,
+      "sha256": "e49d6fab8b43ed55d9c77d000a55ca784e1cd5849e27bef5fd69b3a086d69c19",
+      "git_blob_oid": "c9a526caa67a6c5f0c5502a5362ad57db7f465e1"
+    },
+    {
+      "path": "CSV/CSV/DoS-TCP_Flood/DoS-TCP_Flood2.pcap.csv",
+      "relative_path": "DoS-TCP_Flood/DoS-TCP_Flood2.pcap.csv",
+      "bytes": 50081317,
+      "sha256": "bc2fe7563b0eb90c119df1dd67a9079957f7cc45b1f6c2bd5c5b0b433e97c937",
+      "git_blob_oid": "0c7e6939b180fb9c73d3d4167ac00f95919a09bf"
+    },
+    {
+      "path": "CSV/CSV/DoS-TCP_Flood/DoS-TCP_Flood3.pcap.csv",
+      "relative_path": "DoS-TCP_Flood/DoS-TCP_Flood3.pcap.csv",
+      "bytes": 50617348,
+      "sha256": "9e04499b0f5b2782332ab7d5621c1f32c929a94738bf680aeac17f289d53840b",
+      "git_blob_oid": "a1129725442398aca4f2594d5d28f83777273235"
+    },
+    {
+      "path": "CSV/CSV/DoS-TCP_Flood/DoS-TCP_Flood4.pcap.csv",
+      "relative_path": "DoS-TCP_Flood/DoS-TCP_Flood4.pcap.csv",
+      "bytes": 50279393,
+      "sha256": "e1faad8f2a09cf724f5cda37522ad515d2e0b20c0bde743c37399f68bdb263f0",
+      "git_blob_oid": "7a43b28245eea5f9746554e75ca62d447e7b1706"
+    },
+    {
+      "path": "CSV/CSV/DoS-TCP_Flood/DoS-TCP_Flood5.pcap.csv",
+      "relative_path": "DoS-TCP_Flood/DoS-TCP_Flood5.pcap.csv",
+      "bytes": 50147553,
+      "sha256": "d52c38d781233bca53b31bb5aeb92cf482a61e8c114fba92d02b0e8d7013a444",
+      "git_blob_oid": "1249322744a5b50db10a8e83948be915204e4d89"
+    },
+    {
+      "path": "CSV/CSV/DoS-TCP_Flood/DoS-TCP_Flood6.pcap.csv",
+      "relative_path": "DoS-TCP_Flood/DoS-TCP_Flood6.pcap.csv",
+      "bytes": 49340641,
+      "sha256": "c755183c22e2e092895edfd175afbafaa7dd26b322eb08b0c40ab65af447ca0f",
+      "git_blob_oid": "d36b42cb06f75b4721e7c94a75b0f63c45ff3642"
+    },
+    {
+      "path": "CSV/CSV/DoS-TCP_Flood/DoS-TCP_Flood7.pcap.csv",
+      "relative_path": "DoS-TCP_Flood/DoS-TCP_Flood7.pcap.csv",
+      "bytes": 49816215,
+      "sha256": "d31a91ff1d4622961af5b2dfb81392983e9f303d67be72a893a17c09689d4ff4",
+      "git_blob_oid": "b6659dbe45fa1f05b6c5366207caf4b5896404ed"
+    },
+    {
+      "path": "CSV/CSV/DoS-TCP_Flood/DoS-TCP_Flood8.pcap.csv",
+      "relative_path": "DoS-TCP_Flood/DoS-TCP_Flood8.pcap.csv",
+      "bytes": 48951443,
+      "sha256": "a08c181639953612db1e20366979c82dc2ea87bd901fa21fa32a91f5a320d88e",
+      "git_blob_oid": "a404c715a50fe692645ad60eb6b693d9ccea13ea"
+    },
+    {
+      "path": "CSV/CSV/DoS-TCP_Flood/DoS-TCP_Flood9.pcap.csv",
+      "relative_path": "DoS-TCP_Flood/DoS-TCP_Flood9.pcap.csv",
+      "bytes": 44070211,
+      "sha256": "650065537d9b1b68d791e33e24b8ccbd4dae18a2f97e6f0a14011d597dc66d53",
+      "git_blob_oid": "b273b6890c24c94ee26c5914c5bd26ee450ee235"
+    },
+    {
+      "path": "CSV/CSV/DoS-UDP_Flood/DoS-UDP_Flood.pcap.csv",
+      "relative_path": "DoS-UDP_Flood/DoS-UDP_Flood.pcap.csv",
+      "bytes": 32359559,
+      "sha256": "745639a035a53c31c13886fd31dc02f56ae2fad5ee971f5b04e66674e9421857",
+      "git_blob_oid": "fbcdc9a7abc84d8a00c2e7bbcb09da66a2715d78"
+    },
+    {
+      "path": "CSV/CSV/DoS-UDP_Flood/DoS-UDP_Flood1.pcap.csv",
+      "relative_path": "DoS-UDP_Flood/DoS-UDP_Flood1.pcap.csv",
+      "bytes": 27576686,
+      "sha256": "f381e0b140869ff0baf089f79d711c10541f7da021b6e6b5f821115c6f09957b",
+      "git_blob_oid": "2993ac779aab60776125af0bb9b3310234317d80"
+    },
+    {
+      "path": "CSV/CSV/DoS-UDP_Flood/DoS-UDP_Flood10.pcap.csv",
+      "relative_path": "DoS-UDP_Flood/DoS-UDP_Flood10.pcap.csv",
+      "bytes": 51347895,
+      "sha256": "5af03f40295365fdcb6a02c939d2f17e09f267efabbfefedb9e5ac6f17933670",
+      "git_blob_oid": "540602802a038b1659bb81ddc305e1eb2dd65f70"
+    },
+    {
+      "path": "CSV/CSV/DoS-UDP_Flood/DoS-UDP_Flood11.pcap.csv",
+      "relative_path": "DoS-UDP_Flood/DoS-UDP_Flood11.pcap.csv",
+      "bytes": 50201726,
+      "sha256": "3a4de6e39c7f12d572fa35ee8d957cdce01a58919e9907a774efe11bfd679e5a",
+      "git_blob_oid": "4445ca1ff2318a874356468e157eb87398c7c616"
+    },
+    {
+      "path": "CSV/CSV/DoS-UDP_Flood/DoS-UDP_Flood12.pcap.csv",
+      "relative_path": "DoS-UDP_Flood/DoS-UDP_Flood12.pcap.csv",
+      "bytes": 48098197,
+      "sha256": "f4afbfcbc7368dd88ea7ae8fb68b806af23969fc1c5008d528bd5c7f9f9b4141",
+      "git_blob_oid": "a56adfd5756c01694ee183680eab5eea3b3282de"
+    },
+    {
+      "path": "CSV/CSV/DoS-UDP_Flood/DoS-UDP_Flood13.pcap.csv",
+      "relative_path": "DoS-UDP_Flood/DoS-UDP_Flood13.pcap.csv",
+      "bytes": 51656437,
+      "sha256": "762458701a4ed7569ca6c6c06db3c2e773e2b18604f7b3600d86efa7b8405e95",
+      "git_blob_oid": "6887022685e9f6d8f23958c4f7bde0fb6c372034"
+    },
+    {
+      "path": "CSV/CSV/DoS-UDP_Flood/DoS-UDP_Flood14.pcap.csv",
+      "relative_path": "DoS-UDP_Flood/DoS-UDP_Flood14.pcap.csv",
+      "bytes": 49019219,
+      "sha256": "07f7101c8bb766a94dd5ebba707a4d3e05ad94f4af4b7346477f75a0f5ab0b75",
+      "git_blob_oid": "8078c128dcc9427d239bfdab4c17ba4903928ed2"
+    },
+    {
+      "path": "CSV/CSV/DoS-UDP_Flood/DoS-UDP_Flood15.pcap.csv",
+      "relative_path": "DoS-UDP_Flood/DoS-UDP_Flood15.pcap.csv",
+      "bytes": 52351131,
+      "sha256": "e6d4e8d075883109b8fa2642bdf270138d47639217a5dbbdbcd7a6147f216c0b",
+      "git_blob_oid": "27cc672104cba8f8e37a035ef75905db8d42180f"
+    },
+    {
+      "path": "CSV/CSV/DoS-UDP_Flood/DoS-UDP_Flood16.pcap.csv",
+      "relative_path": "DoS-UDP_Flood/DoS-UDP_Flood16.pcap.csv",
+      "bytes": 34512977,
+      "sha256": "696978ba5f4dcee0aba24cfdc09d069ff2269c7970d831dd585cc5b185df20e0",
+      "git_blob_oid": "888b935ceadb10f86e8a2400cd64a1e0d6e69f71"
+    },
+    {
+      "path": "CSV/CSV/DoS-UDP_Flood/DoS-UDP_Flood2.pcap.csv",
+      "relative_path": "DoS-UDP_Flood/DoS-UDP_Flood2.pcap.csv",
+      "bytes": 20474692,
+      "sha256": "c6abcdfb90e49bfb4e3b0bc05a5138eac897cdc21a40ef2a4c793da02fd33d73",
+      "git_blob_oid": "0b1667905e06898915f3c8d51b79f0a3ef1025b9"
+    },
+    {
+      "path": "CSV/CSV/DoS-UDP_Flood/DoS-UDP_Flood3.pcap.csv",
+      "relative_path": "DoS-UDP_Flood/DoS-UDP_Flood3.pcap.csv",
+      "bytes": 21532413,
+      "sha256": "4a123bda51ba1a919d67b27916392859dc9a2a6d5fdf65a6c08ad1db78145c50",
+      "git_blob_oid": "df0bb6f709dc9cdcf3945512aba15654076ad373"
+    },
+    {
+      "path": "CSV/CSV/DoS-UDP_Flood/DoS-UDP_Flood4.pcap.csv",
+      "relative_path": "DoS-UDP_Flood/DoS-UDP_Flood4.pcap.csv",
+      "bytes": 26190903,
+      "sha256": "bf0f311f9e0388c96e11e1faf7451c92ea0d7fe6cdc3f7700bf093853e63ddbb",
+      "git_blob_oid": "4c64ab55eeb98be5f3cf48ec9af9e53ddd8b3b8f"
+    },
+    {
+      "path": "CSV/CSV/DoS-UDP_Flood/DoS-UDP_Flood5.pcap.csv",
+      "relative_path": "DoS-UDP_Flood/DoS-UDP_Flood5.pcap.csv",
+      "bytes": 22634035,
+      "sha256": "21b7a9cb58c0906f2945050385eae4ac64e296a897b9a28263c051b15c2cc8dc",
+      "git_blob_oid": "d16b1e448cdc2a2e89151c35a6681ca0da30bb39"
+    },
+    {
+      "path": "CSV/CSV/DoS-UDP_Flood/DoS-UDP_Flood6.pcap.csv",
+      "relative_path": "DoS-UDP_Flood/DoS-UDP_Flood6.pcap.csv",
+      "bytes": 23871639,
+      "sha256": "dbcd7d91e4ef43be17e65fb724ab3f7e852e82f7338148e73fdde1db3e979509",
+      "git_blob_oid": "8aacaaf9a11ae6f117482956c20567bb80924bc1"
+    },
+    {
+      "path": "CSV/CSV/DoS-UDP_Flood/DoS-UDP_Flood7.pcap.csv",
+      "relative_path": "DoS-UDP_Flood/DoS-UDP_Flood7.pcap.csv",
+      "bytes": 35696059,
+      "sha256": "a7a073e44053713b18938cfad4a8bf762be774a1f5331dad1c0e7bba7e8628bd",
+      "git_blob_oid": "a0fa0c634d2eeddf6c405d6045a242a8ce1f4048"
+    },
+    {
+      "path": "CSV/CSV/DoS-UDP_Flood/DoS-UDP_Flood8.pcap.csv",
+      "relative_path": "DoS-UDP_Flood/DoS-UDP_Flood8.pcap.csv",
+      "bytes": 32624109,
+      "sha256": "8e24fee423564aa9622c12f6380570cb2c14331d3fcd703d9dfca102b3e7f7e1",
+      "git_blob_oid": "e8e393a8ca8fb26c0d2419ea32d5aefcc30fff19"
+    },
+    {
+      "path": "CSV/CSV/DoS-UDP_Flood/DoS-UDP_Flood9.pcap.csv",
+      "relative_path": "DoS-UDP_Flood/DoS-UDP_Flood9.pcap.csv",
+      "bytes": 25251429,
+      "sha256": "eefba41ed734d8829e07a32e7189d77a11427f47b1b9653f94b1263cfbd42638",
+      "git_blob_oid": "3d69ee7e9e45b7d4f731183fe55f1dc990afe5b5"
+    },
+    {
+      "path": "CSV/CSV/MITM-ArpSpoofing/MITM-ArpSpoofing.pcap.csv",
+      "relative_path": "MITM-ArpSpoofing/MITM-ArpSpoofing.pcap.csv",
+      "bytes": 50593720,
+      "sha256": "2637276fe7afe49833082c0a7342ca107bc4c190141ce383b7322e2f3fc37894",
+      "git_blob_oid": "31701b9bcb675245588c58018c6112b194f26654"
+    },
+    {
+      "path": "CSV/CSV/MITM-ArpSpoofing/MITM-ArpSpoofing1.pcap.csv",
+      "relative_path": "MITM-ArpSpoofing/MITM-ArpSpoofing1.pcap.csv",
+      "bytes": 12312129,
+      "sha256": "6d2c6d15b157e9349d638bd9baf54bca243af49f755eee916a295d55f8dad955",
+      "git_blob_oid": "2a1bbcaf8bf94409ed98211c477e99d16a073e36"
+    },
+    {
+      "path": "CSV/CSV/Mirai-greeth_flood/Mirai-greeth_flood.pcap.csv",
+      "relative_path": "Mirai-greeth_flood/Mirai-greeth_flood.pcap.csv",
+      "bytes": 6743677,
+      "sha256": null,
+      "git_blob_oid": "1cfdaa644a45bce2c6066d3d6c1b9666ab53b762"
+    },
+    {
+      "path": "CSV/CSV/Mirai-greeth_flood/Mirai-greeth_flood1.pcap.csv",
+      "relative_path": "Mirai-greeth_flood/Mirai-greeth_flood1.pcap.csv",
+      "bytes": 6899287,
+      "sha256": null,
+      "git_blob_oid": "df437b386de98ba4c88b9c9e3519349d1b26d6fa"
+    },
+    {
+      "path": "CSV/CSV/Mirai-greeth_flood/Mirai-greeth_flood10.pcap.csv",
+      "relative_path": "Mirai-greeth_flood/Mirai-greeth_flood10.pcap.csv",
+      "bytes": 7106174,
+      "sha256": null,
+      "git_blob_oid": "1ae8b7055921ede44e92641ea472ec73eeeb5bed"
+    },
+    {
+      "path": "CSV/CSV/Mirai-greeth_flood/Mirai-greeth_flood11.pcap.csv",
+      "relative_path": "Mirai-greeth_flood/Mirai-greeth_flood11.pcap.csv",
+      "bytes": 7097244,
+      "sha256": null,
+      "git_blob_oid": "5098f6795aae3c8de2429bd4d3950367a7ddd349"
+    },
+    {
+      "path": "CSV/CSV/Mirai-greeth_flood/Mirai-greeth_flood12.pcap.csv",
+      "relative_path": "Mirai-greeth_flood/Mirai-greeth_flood12.pcap.csv",
+      "bytes": 7039185,
+      "sha256": null,
+      "git_blob_oid": "9aaa253ff431c75d7ffa9ab42f3401d6d093bf3c"
+    },
+    {
+      "path": "CSV/CSV/Mirai-greeth_flood/Mirai-greeth_flood13.pcap.csv",
+      "relative_path": "Mirai-greeth_flood/Mirai-greeth_flood13.pcap.csv",
+      "bytes": 7138032,
+      "sha256": null,
+      "git_blob_oid": "ab67816a5890618fd33321f44b8d84b53a9191ed"
+    },
+    {
+      "path": "CSV/CSV/Mirai-greeth_flood/Mirai-greeth_flood14.pcap.csv",
+      "relative_path": "Mirai-greeth_flood/Mirai-greeth_flood14.pcap.csv",
+      "bytes": 6772502,
+      "sha256": null,
+      "git_blob_oid": "db01ab1861e2d9246010543563bd7022e18d4424"
+    },
+    {
+      "path": "CSV/CSV/Mirai-greeth_flood/Mirai-greeth_flood15.pcap.csv",
+      "relative_path": "Mirai-greeth_flood/Mirai-greeth_flood15.pcap.csv",
+      "bytes": 6899264,
+      "sha256": null,
+      "git_blob_oid": "8c4a198354a623c20caa1d6524afb70c6a8c27da"
+    },
+    {
+      "path": "CSV/CSV/Mirai-greeth_flood/Mirai-greeth_flood16.pcap.csv",
+      "relative_path": "Mirai-greeth_flood/Mirai-greeth_flood16.pcap.csv",
+      "bytes": 6861619,
+      "sha256": null,
+      "git_blob_oid": "a6cf935c8bb182cc41ecadeaf67f073313a6d707"
+    },
+    {
+      "path": "CSV/CSV/Mirai-greeth_flood/Mirai-greeth_flood17.pcap.csv",
+      "relative_path": "Mirai-greeth_flood/Mirai-greeth_flood17.pcap.csv",
+      "bytes": 6796981,
+      "sha256": null,
+      "git_blob_oid": "78a7c1cb4d52239b8c3f6a0c42126026ab29cd66"
+    },
+    {
+      "path": "CSV/CSV/Mirai-greeth_flood/Mirai-greeth_flood18.pcap.csv",
+      "relative_path": "Mirai-greeth_flood/Mirai-greeth_flood18.pcap.csv",
+      "bytes": 6801605,
+      "sha256": null,
+      "git_blob_oid": "c8a4130b396f23f3edbb64128d33cd1bda5df7c5"
+    },
+    {
+      "path": "CSV/CSV/Mirai-greeth_flood/Mirai-greeth_flood19.pcap.csv",
+      "relative_path": "Mirai-greeth_flood/Mirai-greeth_flood19.pcap.csv",
+      "bytes": 6909182,
+      "sha256": null,
+      "git_blob_oid": "638a06e1b2d09301f8df5f30fce812c3d4fd2855"
+    },
+    {
+      "path": "CSV/CSV/Mirai-greeth_flood/Mirai-greeth_flood2.pcap.csv",
+      "relative_path": "Mirai-greeth_flood/Mirai-greeth_flood2.pcap.csv",
+      "bytes": 6808690,
+      "sha256": null,
+      "git_blob_oid": "78174f67d3de7fffa04b8b52c6109f9c310d38b0"
+    },
+    {
+      "path": "CSV/CSV/Mirai-greeth_flood/Mirai-greeth_flood20.pcap.csv",
+      "relative_path": "Mirai-greeth_flood/Mirai-greeth_flood20.pcap.csv",
+      "bytes": 6953239,
+      "sha256": null,
+      "git_blob_oid": "64b5a9214ebcab9a554f7a71db47fc358914b352"
+    },
+    {
+      "path": "CSV/CSV/Mirai-greeth_flood/Mirai-greeth_flood21.pcap.csv",
+      "relative_path": "Mirai-greeth_flood/Mirai-greeth_flood21.pcap.csv",
+      "bytes": 7086127,
+      "sha256": null,
+      "git_blob_oid": "df86c5a5a652891072d2d1cb90926b249e6ae76a"
+    },
+    {
+      "path": "CSV/CSV/Mirai-greeth_flood/Mirai-greeth_flood22.pcap.csv",
+      "relative_path": "Mirai-greeth_flood/Mirai-greeth_flood22.pcap.csv",
+      "bytes": 6991213,
+      "sha256": null,
+      "git_blob_oid": "29f074757b24e75afa30942c6b07ae85697de684"
+    },
+    {
+      "path": "CSV/CSV/Mirai-greeth_flood/Mirai-greeth_flood23.pcap.csv",
+      "relative_path": "Mirai-greeth_flood/Mirai-greeth_flood23.pcap.csv",
+      "bytes": 6952155,
+      "sha256": null,
+      "git_blob_oid": "ef159dedd17da376d97e504010e9f8e1a1901b26"
+    },
+    {
+      "path": "CSV/CSV/Mirai-greeth_flood/Mirai-greeth_flood24.pcap.csv",
+      "relative_path": "Mirai-greeth_flood/Mirai-greeth_flood24.pcap.csv",
+      "bytes": 6753823,
+      "sha256": null,
+      "git_blob_oid": "16527904a9283081970a26ca72bdaafa52e0e2c5"
+    },
+    {
+      "path": "CSV/CSV/Mirai-greeth_flood/Mirai-greeth_flood25.pcap.csv",
+      "relative_path": "Mirai-greeth_flood/Mirai-greeth_flood25.pcap.csv",
+      "bytes": 6800333,
+      "sha256": null,
+      "git_blob_oid": "6ee61ea00c5868be518a7af23c699ab31a4cfa3e"
+    },
+    {
+      "path": "CSV/CSV/Mirai-greeth_flood/Mirai-greeth_flood26.pcap.csv",
+      "relative_path": "Mirai-greeth_flood/Mirai-greeth_flood26.pcap.csv",
+      "bytes": 7018295,
+      "sha256": null,
+      "git_blob_oid": "321b963a530782734bd984eabd92cd9b600ab8b5"
+    },
+    {
+      "path": "CSV/CSV/Mirai-greeth_flood/Mirai-greeth_flood27.pcap.csv",
+      "relative_path": "Mirai-greeth_flood/Mirai-greeth_flood27.pcap.csv",
+      "bytes": 6942289,
+      "sha256": null,
+      "git_blob_oid": "3e5ea528e599267581ce2c934a51ae9e43a1196f"
+    },
+    {
+      "path": "CSV/CSV/Mirai-greeth_flood/Mirai-greeth_flood28.pcap.csv",
+      "relative_path": "Mirai-greeth_flood/Mirai-greeth_flood28.pcap.csv",
+      "bytes": 6916207,
+      "sha256": null,
+      "git_blob_oid": "980c999365cf0044a57b9e896930cea24f64e5fc"
+    },
+    {
+      "path": "CSV/CSV/Mirai-greeth_flood/Mirai-greeth_flood3.pcap.csv",
+      "relative_path": "Mirai-greeth_flood/Mirai-greeth_flood3.pcap.csv",
+      "bytes": 6804724,
+      "sha256": null,
+      "git_blob_oid": "2294fc16e63bf78a7dad4cf5dc912aeaa46024db"
+    },
+    {
+      "path": "CSV/CSV/Mirai-greeth_flood/Mirai-greeth_flood4.pcap.csv",
+      "relative_path": "Mirai-greeth_flood/Mirai-greeth_flood4.pcap.csv",
+      "bytes": 6851691,
+      "sha256": null,
+      "git_blob_oid": "9422d1a22c6322bc2b88939138e3ec1e5b6b7ab8"
+    },
+    {
+      "path": "CSV/CSV/Mirai-greeth_flood/Mirai-greeth_flood5.pcap.csv",
+      "relative_path": "Mirai-greeth_flood/Mirai-greeth_flood5.pcap.csv",
+      "bytes": 6817261,
+      "sha256": null,
+      "git_blob_oid": "ff628c5a225329f3b222e000dae13ca19d7fdacd"
+    },
+    {
+      "path": "CSV/CSV/Mirai-greeth_flood/Mirai-greeth_flood6.pcap.csv",
+      "relative_path": "Mirai-greeth_flood/Mirai-greeth_flood6.pcap.csv",
+      "bytes": 6888069,
+      "sha256": null,
+      "git_blob_oid": "ec15737784add50276e1de4eb52f9c608a26db45"
+    },
+    {
+      "path": "CSV/CSV/Mirai-greeth_flood/Mirai-greeth_flood7.pcap.csv",
+      "relative_path": "Mirai-greeth_flood/Mirai-greeth_flood7.pcap.csv",
+      "bytes": 6889051,
+      "sha256": null,
+      "git_blob_oid": "9f7d0e267ea55fe1ada52e633f702ed29f29a163"
+    },
+    {
+      "path": "CSV/CSV/Mirai-greeth_flood/Mirai-greeth_flood8.pcap.csv",
+      "relative_path": "Mirai-greeth_flood/Mirai-greeth_flood8.pcap.csv",
+      "bytes": 6865224,
+      "sha256": null,
+      "git_blob_oid": "ef1556c18b9ff03561e7b8e094cf65094aae46c3"
+    },
+    {
+      "path": "CSV/CSV/Mirai-greeth_flood/Mirai-greeth_flood9.pcap.csv",
+      "relative_path": "Mirai-greeth_flood/Mirai-greeth_flood9.pcap.csv",
+      "bytes": 7251251,
+      "sha256": null,
+      "git_blob_oid": "674282902ec8178f54ce6e43bfedc5e8b3d80474"
+    },
+    {
+      "path": "CSV/CSV/Mirai-greip_flood/Mirai-greip_flood.pcap.csv",
+      "relative_path": "Mirai-greip_flood/Mirai-greip_flood.pcap.csv",
+      "bytes": 7247302,
+      "sha256": null,
+      "git_blob_oid": "cf4d85b4c05c2105d798f01a09c67b3201a78340"
+    },
+    {
+      "path": "CSV/CSV/Mirai-greip_flood/Mirai-greip_flood1.pcap.csv",
+      "relative_path": "Mirai-greip_flood/Mirai-greip_flood1.pcap.csv",
+      "bytes": 7176408,
+      "sha256": null,
+      "git_blob_oid": "f6cd5208ef6c500936a8540d13878fd1406e2f05"
+    },
+    {
+      "path": "CSV/CSV/Mirai-greip_flood/Mirai-greip_flood10.pcap.csv",
+      "relative_path": "Mirai-greip_flood/Mirai-greip_flood10.pcap.csv",
+      "bytes": 7135338,
+      "sha256": null,
+      "git_blob_oid": "a473fd6503455d66d9282cc44f7e3f42f84b2c87"
+    },
+    {
+      "path": "CSV/CSV/Mirai-greip_flood/Mirai-greip_flood11.pcap.csv",
+      "relative_path": "Mirai-greip_flood/Mirai-greip_flood11.pcap.csv",
+      "bytes": 7012998,
+      "sha256": null,
+      "git_blob_oid": "8ff0e73b44415132b3990756d3472d145d221a1c"
+    },
+    {
+      "path": "CSV/CSV/Mirai-greip_flood/Mirai-greip_flood12.pcap.csv",
+      "relative_path": "Mirai-greip_flood/Mirai-greip_flood12.pcap.csv",
+      "bytes": 7134535,
+      "sha256": null,
+      "git_blob_oid": "89f9f26416b8032edd562634c3995a8a8169f0d2"
+    },
+    {
+      "path": "CSV/CSV/Mirai-greip_flood/Mirai-greip_flood13.pcap.csv",
+      "relative_path": "Mirai-greip_flood/Mirai-greip_flood13.pcap.csv",
+      "bytes": 7122045,
+      "sha256": null,
+      "git_blob_oid": "eb973ad91cb254d7d26d6381696a7d16864c16ce"
+    },
+    {
+      "path": "CSV/CSV/Mirai-greip_flood/Mirai-greip_flood14.pcap.csv",
+      "relative_path": "Mirai-greip_flood/Mirai-greip_flood14.pcap.csv",
+      "bytes": 7213409,
+      "sha256": null,
+      "git_blob_oid": "aec8de751fd30369901521f2b83d56e05b9f7982"
+    },
+    {
+      "path": "CSV/CSV/Mirai-greip_flood/Mirai-greip_flood15.pcap.csv",
+      "relative_path": "Mirai-greip_flood/Mirai-greip_flood15.pcap.csv",
+      "bytes": 7138745,
+      "sha256": null,
+      "git_blob_oid": "c2ae35d2bf61095feede933d3918444aeea8f551"
+    },
+    {
+      "path": "CSV/CSV/Mirai-greip_flood/Mirai-greip_flood16.pcap.csv",
+      "relative_path": "Mirai-greip_flood/Mirai-greip_flood16.pcap.csv",
+      "bytes": 6908251,
+      "sha256": null,
+      "git_blob_oid": "6692465ad949bd1a1f11b0f4dfcb76fb640a79e7"
+    },
+    {
+      "path": "CSV/CSV/Mirai-greip_flood/Mirai-greip_flood17.pcap.csv",
+      "relative_path": "Mirai-greip_flood/Mirai-greip_flood17.pcap.csv",
+      "bytes": 7416420,
+      "sha256": null,
+      "git_blob_oid": "96ffe69da320c1e147cda0415737d925bf3dd67d"
+    },
+    {
+      "path": "CSV/CSV/Mirai-greip_flood/Mirai-greip_flood18.pcap.csv",
+      "relative_path": "Mirai-greip_flood/Mirai-greip_flood18.pcap.csv",
+      "bytes": 7045526,
+      "sha256": null,
+      "git_blob_oid": "242806d28f7776910265001ad2af21f9b587f92f"
+    },
+    {
+      "path": "CSV/CSV/Mirai-greip_flood/Mirai-greip_flood19.pcap.csv",
+      "relative_path": "Mirai-greip_flood/Mirai-greip_flood19.pcap.csv",
+      "bytes": 7154894,
+      "sha256": null,
+      "git_blob_oid": "86f9a7b476da7abf31c0c413447103368f6ac576"
+    },
+    {
+      "path": "CSV/CSV/Mirai-greip_flood/Mirai-greip_flood2.pcap.csv",
+      "relative_path": "Mirai-greip_flood/Mirai-greip_flood2.pcap.csv",
+      "bytes": 6985338,
+      "sha256": null,
+      "git_blob_oid": "d35d4d0f45a2c0bd15f8facb49e19e6e5cca8c7d"
+    },
+    {
+      "path": "CSV/CSV/Mirai-greip_flood/Mirai-greip_flood20.pcap.csv",
+      "relative_path": "Mirai-greip_flood/Mirai-greip_flood20.pcap.csv",
+      "bytes": 7186283,
+      "sha256": null,
+      "git_blob_oid": "750b840a5d4106934a0da81c4a33b5b3d4c4472b"
+    },
+    {
+      "path": "CSV/CSV/Mirai-greip_flood/Mirai-greip_flood21.pcap.csv",
+      "relative_path": "Mirai-greip_flood/Mirai-greip_flood21.pcap.csv",
+      "bytes": 2422081,
+      "sha256": null,
+      "git_blob_oid": "88d10398e3cd6dd705e70cc647f86eb4588ddc90"
+    },
+    {
+      "path": "CSV/CSV/Mirai-greip_flood/Mirai-greip_flood3.pcap.csv",
+      "relative_path": "Mirai-greip_flood/Mirai-greip_flood3.pcap.csv",
+      "bytes": 7183446,
+      "sha256": null,
+      "git_blob_oid": "d83dc799db3c120ff9f4049bb3734ccd315f5d43"
+    },
+    {
+      "path": "CSV/CSV/Mirai-greip_flood/Mirai-greip_flood4.pcap.csv",
+      "relative_path": "Mirai-greip_flood/Mirai-greip_flood4.pcap.csv",
+      "bytes": 7392607,
+      "sha256": null,
+      "git_blob_oid": "f893f8165032946800aae2e7d0854bf1b8d11a17"
+    },
+    {
+      "path": "CSV/CSV/Mirai-greip_flood/Mirai-greip_flood5.pcap.csv",
+      "relative_path": "Mirai-greip_flood/Mirai-greip_flood5.pcap.csv",
+      "bytes": 7312382,
+      "sha256": null,
+      "git_blob_oid": "90efaa4b791eb51e0b345dfc39e9c3c62206f038"
+    },
+    {
+      "path": "CSV/CSV/Mirai-greip_flood/Mirai-greip_flood6.pcap.csv",
+      "relative_path": "Mirai-greip_flood/Mirai-greip_flood6.pcap.csv",
+      "bytes": 7539798,
+      "sha256": null,
+      "git_blob_oid": "a1b0de2c1ad7caa2628b607757942d48e78f33b8"
+    },
+    {
+      "path": "CSV/CSV/Mirai-greip_flood/Mirai-greip_flood7.pcap.csv",
+      "relative_path": "Mirai-greip_flood/Mirai-greip_flood7.pcap.csv",
+      "bytes": 7369571,
+      "sha256": null,
+      "git_blob_oid": "130fd3db15c29bd45f9a720603262cd5b5365497"
+    },
+    {
+      "path": "CSV/CSV/Mirai-greip_flood/Mirai-greip_flood8.pcap.csv",
+      "relative_path": "Mirai-greip_flood/Mirai-greip_flood8.pcap.csv",
+      "bytes": 7430602,
+      "sha256": null,
+      "git_blob_oid": "6a4af7c1df60cb1d85d93b5252ad00a7b642f063"
+    },
+    {
+      "path": "CSV/CSV/Mirai-greip_flood/Mirai-greip_flood9.pcap.csv",
+      "relative_path": "Mirai-greip_flood/Mirai-greip_flood9.pcap.csv",
+      "bytes": 7131083,
+      "sha256": null,
+      "git_blob_oid": "3fd4dada8fa32fad10135219d69fb7a5ea456577"
+    },
+    {
+      "path": "CSV/CSV/Mirai-udpplain/Mirai-udpplain.pcap.csv",
+      "relative_path": "Mirai-udpplain/Mirai-udpplain.pcap.csv",
+      "bytes": 7371385,
+      "sha256": null,
+      "git_blob_oid": "d525f15e3d5c6df63d5cc6bb9c9f0c0da914e299"
+    },
+    {
+      "path": "CSV/CSV/Mirai-udpplain/Mirai-udpplain1.pcap.csv",
+      "relative_path": "Mirai-udpplain/Mirai-udpplain1.pcap.csv",
+      "bytes": 7393619,
+      "sha256": null,
+      "git_blob_oid": "adfdf21cf28d0549b31469109e8cbe4ddb6a8231"
+    },
+    {
+      "path": "CSV/CSV/Mirai-udpplain/Mirai-udpplain10.pcap.csv",
+      "relative_path": "Mirai-udpplain/Mirai-udpplain10.pcap.csv",
+      "bytes": 7389468,
+      "sha256": null,
+      "git_blob_oid": "76c6d2fb8e00ddf5d41a096f274eacc604e08c78"
+    },
+    {
+      "path": "CSV/CSV/Mirai-udpplain/Mirai-udpplain11.pcap.csv",
+      "relative_path": "Mirai-udpplain/Mirai-udpplain11.pcap.csv",
+      "bytes": 7135480,
+      "sha256": null,
+      "git_blob_oid": "b9f66a5eed25ac47f489aa4143b7f2bfe5cf79aa"
+    },
+    {
+      "path": "CSV/CSV/Mirai-udpplain/Mirai-udpplain12.pcap.csv",
+      "relative_path": "Mirai-udpplain/Mirai-udpplain12.pcap.csv",
+      "bytes": 7164413,
+      "sha256": null,
+      "git_blob_oid": "0bb85fb1c87be76b0ffa78761a202805030c4401"
+    },
+    {
+      "path": "CSV/CSV/Mirai-udpplain/Mirai-udpplain13.pcap.csv",
+      "relative_path": "Mirai-udpplain/Mirai-udpplain13.pcap.csv",
+      "bytes": 7281461,
+      "sha256": null,
+      "git_blob_oid": "5c0385712980c86e4e9c9d711328ce068e2f4cf0"
+    },
+    {
+      "path": "CSV/CSV/Mirai-udpplain/Mirai-udpplain14.pcap.csv",
+      "relative_path": "Mirai-udpplain/Mirai-udpplain14.pcap.csv",
+      "bytes": 7290682,
+      "sha256": null,
+      "git_blob_oid": "244d3b7111d7ba2f33632cfc5316739a6cd4d62c"
+    },
+    {
+      "path": "CSV/CSV/Mirai-udpplain/Mirai-udpplain15.pcap.csv",
+      "relative_path": "Mirai-udpplain/Mirai-udpplain15.pcap.csv",
+      "bytes": 7232466,
+      "sha256": null,
+      "git_blob_oid": "e392b0f8a311e1f717d1aef6ea317c2867c04be3"
+    },
+    {
+      "path": "CSV/CSV/Mirai-udpplain/Mirai-udpplain16.pcap.csv",
+      "relative_path": "Mirai-udpplain/Mirai-udpplain16.pcap.csv",
+      "bytes": 7246882,
+      "sha256": null,
+      "git_blob_oid": "180057b616d0ca04314c2d5f0dabf095e56be441"
+    },
+    {
+      "path": "CSV/CSV/Mirai-udpplain/Mirai-udpplain17.pcap.csv",
+      "relative_path": "Mirai-udpplain/Mirai-udpplain17.pcap.csv",
+      "bytes": 7320218,
+      "sha256": null,
+      "git_blob_oid": "59b5a8749c281e60a0801d034a9d48dcaa36aefd"
+    },
+    {
+      "path": "CSV/CSV/Mirai-udpplain/Mirai-udpplain18.pcap.csv",
+      "relative_path": "Mirai-udpplain/Mirai-udpplain18.pcap.csv",
+      "bytes": 7235592,
+      "sha256": null,
+      "git_blob_oid": "fa4f3a037eb13d115985008af32e2aa77b7d95a7"
+    },
+    {
+      "path": "CSV/CSV/Mirai-udpplain/Mirai-udpplain19.pcap.csv",
+      "relative_path": "Mirai-udpplain/Mirai-udpplain19.pcap.csv",
+      "bytes": 7280257,
+      "sha256": null,
+      "git_blob_oid": "f51a44c31dba56ef937c09c926eee8a065e56861"
+    },
+    {
+      "path": "CSV/CSV/Mirai-udpplain/Mirai-udpplain2.pcap.csv",
+      "relative_path": "Mirai-udpplain/Mirai-udpplain2.pcap.csv",
+      "bytes": 7284688,
+      "sha256": null,
+      "git_blob_oid": "0fa40debb1f6b25ea01cf3ddf4fb1804dabb58cd"
+    },
+    {
+      "path": "CSV/CSV/Mirai-udpplain/Mirai-udpplain20.pcap.csv",
+      "relative_path": "Mirai-udpplain/Mirai-udpplain20.pcap.csv",
+      "bytes": 7316309,
+      "sha256": null,
+      "git_blob_oid": "4138fa31651cd79e6b4435a5636b2f3e1192cadc"
+    },
+    {
+      "path": "CSV/CSV/Mirai-udpplain/Mirai-udpplain21.pcap.csv",
+      "relative_path": "Mirai-udpplain/Mirai-udpplain21.pcap.csv",
+      "bytes": 7357220,
+      "sha256": null,
+      "git_blob_oid": "04c78ee1d54dbe82fb38f9e50b8ab96dccb86fb5"
+    },
+    {
+      "path": "CSV/CSV/Mirai-udpplain/Mirai-udpplain22.pcap.csv",
+      "relative_path": "Mirai-udpplain/Mirai-udpplain22.pcap.csv",
+      "bytes": 7433323,
+      "sha256": null,
+      "git_blob_oid": "c552ae3b64e10c1a4892c6769e55061287f842c0"
+    },
+    {
+      "path": "CSV/CSV/Mirai-udpplain/Mirai-udpplain23.pcap.csv",
+      "relative_path": "Mirai-udpplain/Mirai-udpplain23.pcap.csv",
+      "bytes": 7326904,
+      "sha256": null,
+      "git_blob_oid": "0b29553abd822534f831464f260d222a17b9cae6"
+    },
+    {
+      "path": "CSV/CSV/Mirai-udpplain/Mirai-udpplain24.pcap.csv",
+      "relative_path": "Mirai-udpplain/Mirai-udpplain24.pcap.csv",
+      "bytes": 2976645,
+      "sha256": null,
+      "git_blob_oid": "faa7b0817f3669a44af1c3595f71f9ad8a76bacb"
+    },
+    {
+      "path": "CSV/CSV/Mirai-udpplain/Mirai-udpplain3.pcap.csv",
+      "relative_path": "Mirai-udpplain/Mirai-udpplain3.pcap.csv",
+      "bytes": 7450169,
+      "sha256": null,
+      "git_blob_oid": "66e970ddf09197126657657e1b752de6e1506e43"
+    },
+    {
+      "path": "CSV/CSV/Mirai-udpplain/Mirai-udpplain4.pcap.csv",
+      "relative_path": "Mirai-udpplain/Mirai-udpplain4.pcap.csv",
+      "bytes": 7247149,
+      "sha256": null,
+      "git_blob_oid": "c805322b79621aa08952637b654451b8a21f5788"
+    },
+    {
+      "path": "CSV/CSV/Mirai-udpplain/Mirai-udpplain5.pcap.csv",
+      "relative_path": "Mirai-udpplain/Mirai-udpplain5.pcap.csv",
+      "bytes": 7421005,
+      "sha256": null,
+      "git_blob_oid": "573eb946a361fa13df9ae91e3e2247c16b45ddc2"
+    },
+    {
+      "path": "CSV/CSV/Mirai-udpplain/Mirai-udpplain6.pcap.csv",
+      "relative_path": "Mirai-udpplain/Mirai-udpplain6.pcap.csv",
+      "bytes": 7383877,
+      "sha256": null,
+      "git_blob_oid": "721107adc64e8a714b58378f6a26c2762885c35d"
+    },
+    {
+      "path": "CSV/CSV/Mirai-udpplain/Mirai-udpplain7.pcap.csv",
+      "relative_path": "Mirai-udpplain/Mirai-udpplain7.pcap.csv",
+      "bytes": 7466803,
+      "sha256": null,
+      "git_blob_oid": "db92ea7fc21a53fc65156f2d56e953dc4e43365a"
+    },
+    {
+      "path": "CSV/CSV/Mirai-udpplain/Mirai-udpplain8.pcap.csv",
+      "relative_path": "Mirai-udpplain/Mirai-udpplain8.pcap.csv",
+      "bytes": 7490189,
+      "sha256": null,
+      "git_blob_oid": "349f20dd7da396b01c1e3dddbf275dd7ad0f31ee"
+    },
+    {
+      "path": "CSV/CSV/Mirai-udpplain/Mirai-udpplain9.pcap.csv",
+      "relative_path": "Mirai-udpplain/Mirai-udpplain9.pcap.csv",
+      "bytes": 7602368,
+      "sha256": null,
+      "git_blob_oid": "9836a7edf16366c96ba2de4ce2cc6be86cc6c8e8"
+    },
+    {
+      "path": "CSV/CSV/Recon-HostDiscovery/Recon-HostDiscovery.pcap.csv",
+      "relative_path": "Recon-HostDiscovery/Recon-HostDiscovery.pcap.csv",
+      "bytes": 26360058,
+      "sha256": "50f8cc3832dcc171b05472b5f768485817796cb7c9bcffdc4747d95b06359990",
+      "git_blob_oid": "df35698bc409039cd02fbfa7fc60c636ea247cbb"
+    },
+    {
+      "path": "CSV/CSV/Recon-OSScan/Recon-OSScan.pcap.csv",
+      "relative_path": "Recon-OSScan/Recon-OSScan.pcap.csv",
+      "bytes": 19880307,
+      "sha256": "830b0bf24e542cfff04db1c42338df9bcc3b862f0fcdda8ea192f4fbb064c37c",
+      "git_blob_oid": "e40b068a059912d51e936a462e9ee0bb807efd0d"
+    },
+    {
+      "path": "CSV/CSV/Recon-PingSweep/Recon-PingSweep.pcap.csv",
+      "relative_path": "Recon-PingSweep/Recon-PingSweep.pcap.csv",
+      "bytes": 466700,
+      "sha256": null,
+      "git_blob_oid": "aeaefd717ae5681a03732174c31ac9dd96f7ee39"
+    },
+    {
+      "path": "CSV/CSV/Recon-PortScan/Recon-PortScan.pcap.csv",
+      "relative_path": "Recon-PortScan/Recon-PortScan.pcap.csv",
+      "bytes": 16412654,
+      "sha256": "7416087ada9515c67b17a59a7e386008b1710b9d2ea4d450e4b4cffafb13cf53",
+      "git_blob_oid": "1d832147bd426b435dc0dd7d68443f79e7a89b2d"
+    },
+    {
+      "path": "CSV/CSV/SqlInjection/SqlInjection.pcap.csv",
+      "relative_path": "SqlInjection/SqlInjection.pcap.csv",
+      "bytes": 1087316,
+      "sha256": null,
+      "git_blob_oid": "bf43262a82f4f5d612dcf036185aac22d4f7620e"
+    },
+    {
+      "path": "CSV/CSV/Uploading_Attack/Uploading_Attack.pcap.csv",
+      "relative_path": "Uploading_Attack/Uploading_Attack.pcap.csv",
+      "bytes": 260216,
+      "sha256": null,
+      "git_blob_oid": "5cdc8c19f86c8d60a2c344d8491d94790672b6b9"
+    },
+    {
+      "path": "CSV/CSV/VulnerabilityScan/VulnerabilityScan.pcap.csv",
+      "relative_path": "VulnerabilityScan/VulnerabilityScan.pcap.csv",
+      "bytes": 77235466,
+      "sha256": "1991dc6c1d0989101639cf537c4e335a0af6c13af64c6efcc6a4b8845b791f5a",
+      "git_blob_oid": "f96189680b0904946a584fca0fbe9a6e2eedec9c"
+    },
+    {
+      "path": "CSV/CSV/XSS/XSS.pcap.csv",
+      "relative_path": "XSS/XSS.pcap.csv",
+      "bytes": 796883,
+      "sha256": null,
+      "git_blob_oid": "a8cac4551844610851b749045ae03fac095d435a"
+    }
+  ]
+}

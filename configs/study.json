@@ -1,0 +1,31 @@
+{
+  "title": "Detecting Unseen IoT Cyberattacks through Group-Masked Self-Supervised Learning",
+  "dataset": "CICIoT2023 CSV, pinned bencorn mirror",
+  "prediction_target": "broad family including Benign",
+  "held_out_families": ["Recon", "Web", "Mirai"],
+  "label_fractions": [0.01, 0.1, 1.0],
+  "seeds": [17, 29, 43],
+  "neural_methods": ["supervised_mlp", "independent_mask", "grouped_mask"],
+  "pretraining_methods": ["independent_mask", "grouped_mask"],
+  "non_neural_methods": ["isolation_forest"],
+  "hidden_dimensions": [256, 128],
+  "embedding_dimension": 64,
+  "initial_mask_fraction": 0.3,
+  "target_benign_calibration_rejection": 0.01,
+  "initial_training_record_cap": 2000000,
+  "training_record_cap_note": "Initial pilot-to-main scale, increase after memory/throughput measurements; report actual sampled counts",
+  "prototype_counts_ablation": [1, 3],
+  "mask_fractions_ablation": [0.15, 0.3, 0.5],
+  "ablation_holdout": "Recon",
+  "ablation_label_fraction": 0.1,
+  "data_rules": {
+    "exclude_unknown_from_all_training": true,
+    "fit_preprocessing_on_train_only": true,
+    "keep_pretraining_pool_fixed_across_label_budgets": true,
+    "nested_labeled_subsets": true,
+    "known_only_calibration": true,
+    "deduplicate_before_split": true,
+    "source_provenance_as_metadata_only": true,
+    "exclude_suspect_columns_if_present": ["IAT", "Number", "Weight"]
+  }
+}

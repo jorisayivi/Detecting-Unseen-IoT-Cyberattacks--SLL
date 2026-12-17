@@ -1,0 +1,74 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=1.65cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setlength{\emergencystretch}{1.5em}
+
+\begin{document}
+\begin{center}
+{\Large\bfseries Detecting Unseen IoT Cyberattacks through\\[2pt]
+Group-Masked Self-Supervised Learning}\par
+\vspace{5pt}
+{\normalsize Abid Ahmed Reda, Joris Ayivi Togbassa and Julian Saiani}\par
+\vspace{2pt}
+{\small Deep Learning Group Project Proposal}
+\end{center}
+\vspace{-4pt}
+
+\textbf{Idea, motivation, and problem.}
+Connected devices generate substantial network traffic, while reliable attack labels are costly to obtain. A classifier trained on familiar attacks can assign an unfamiliar attack to a known class or mistake it for benign traffic. We aim to develop a compact neural detector that learns from unlabeled traffic, identifies known attack families, and flags unfamiliar patterns for review. Here, \emph{unseen} means an attack family excluded from all training, including self-supervised pretraining; it does not imply detection of every real-world zero-day attack.
+
+\textbf{Research question and intended contribution.}
+Can reconstructing groups of masked traffic features improve detection of held-out attack families when labeled data are scarce? We propose a type-aware masked autoencoder with a known-class prediction head and an embedding-based novelty score. Masking related features together, such as traffic-rate statistics or TCP flags, should prevent reconstruction through trivial copies of correlated inputs. We will test this hypothesis against independent feature masking and supervised training from scratch. Building on earlier self-supervised detectors~[2], we will study the masking design under a strict family-holdout protocol.
+
+\textbf{Dataset and preparation.}
+CICIoT2023~[1] contains benign traffic and 33 attack types grouped into seven families, collected in a network of 105 IoT devices. We will use its released CSV packet-window statistics, starting with a manageable subset and scaling toward several million records on university GPUs. We will audit labels, missing values, duplicate feature vectors, and severe class imbalance. Duplicate groups will remain within a single partition, and preprocessing statistics will be fitted on training data only. Capture-disjoint evaluation will be used where reliable capture identifiers can be recovered; CSV provenance limitations will be reported.
+
+\textbf{Envisioned methodology.}
+We will first pretrain a small multilayer-perceptron encoder and decoder to reconstruct hidden feature groups, using separate losses for continuous, binary, and categorical features. The encoder and classifier will then be fine-tuned using 1\%, 10\%, and 100\% of the available training labels, with class-balanced sampling or loss weighting. Distances from embeddings to known-class prototypes will provide a novelty score. Thresholds will be selected using known-class validation data only.
+
+We will compare grouped masking with random masking, a supervised MLP, and an Isolation Forest baseline. Each experiment will hold out an entire attack family from pretraining, fitting, and tuning.
+
+\vspace{2pt}
+\begin{minipage}{\textwidth}
+\centering
+\small
+\setlength{\unitlength}{1mm}
+\begin{picture}(174,25)
+\put(0,20){\makebox(27,0)[l]{\textbf{Training}}}
+\put(30,15){\framebox(63,10){\shortstack{Reconstruct masked\\feature groups}}}
+\put(94,20){\makebox(9,0){$\longrightarrow$}}
+\put(104,15){\framebox(70,10){\shortstack{Fine-tune the encoder\\with training labels}}}
+\put(139,12){\line(0,1){3}}
+\put(90,12){\line(1,0){49}}
+\put(90,11){\makebox(0,0){$\downarrow$}}
+\put(0,5){\makebox(27,0)[l]{\textbf{Detection}}}
+\put(30,0){\framebox(31,10){New traffic}}
+\put(62,5){\makebox(8,0){$\longrightarrow$}}
+\put(71,0){\framebox(39,10){Trained encoder}}
+\put(111,5){\makebox(8,0){$\longrightarrow$}}
+\put(120,0){\framebox(54,10){\shortstack{Classifier and\\novelty score}}}
+\end{picture}\par
+\vspace{3pt}
+{\footnotesize Output: benign traffic, a known attack family, or an unfamiliar pattern.}
+\end{minipage}
+\vspace{2pt}
+
+\textbf{Evaluation and expected outcome.}
+The primary metric will be held-out attack recall at a 1\% benign false-positive rate, with thresholds calibrated on validation traffic and the achieved test false-positive rate reported. We will also report unknown-versus-known AUROC, known-class macro-F1, and results across three random seeds. Ablations will isolate the effects of pretraining, masking policy, and label budget. Deliverables are a reproducible PyTorch pipeline, a trained detector, and an analysis of when the proposed representation improves unfamiliar-attack detection. Performance on live networks remains outside the validated scope.
+
+\vspace{2pt}
+{\footnotesize
+\textbf{References.}
+[1] E.~C.~P. Neto et al., ``CICIoT2023,'' \emph{Sensors}, 23(13), 5941, 2023.
+\href{https://doi.org/10.3390/s23135941}{doi:10.3390/s23135941}.
+\href{https://www.unb.ca/cic/datasets/iotdataset-2023.html}{Dataset and access instructions}.
+[2] E.~Li et al., ``SAFE: Self-Supervised Anomaly Detection Framework for Intrusion Detection,'' 2025.
+\href{https://arxiv.org/abs/2502.07119}{arXiv:2502.07119}.
+}
+\end{document}

@@ -1,0 +1,777 @@
+{
+  "gpu": [
+    {
+      "id": "Recon_independent_mask_s17_m30",
+      "holdout": "Recon",
+      "method": "independent_mask",
+      "seed": 17,
+      "mask_fraction": 0.3,
+      "label_fractions": [
+        0.01,
+        0.1,
+        1.0
+      ],
+      "study": "main"
+    },
+    {
+      "id": "Recon_grouped_mask_s17_m30",
+      "holdout": "Recon",
+      "method": "grouped_mask",
+      "seed": 17,
+      "mask_fraction": 0.3,
+      "label_fractions": [
+        0.01,
+        0.1,
+        1.0
+      ],
+      "study": "main"
+    },
+    {
+      "id": "Recon_supervised_mlp_s17_b001",
+      "holdout": "Recon",
+      "method": "supervised_mlp",
+      "seed": 17,
+      "mask_fraction": 0.3,
+      "label_fractions": [
+        0.01
+      ],
+      "study": "main"
+    },
+    {
+      "id": "Recon_supervised_mlp_s17_b010",
+      "holdout": "Recon",
+      "method": "supervised_mlp",
+      "seed": 17,
+      "mask_fraction": 0.3,
+      "label_fractions": [
+        0.1
+      ],
+      "study": "main"
+    },
+    {
+      "id": "Recon_supervised_mlp_s17_b100",
+      "holdout": "Recon",
+      "method": "supervised_mlp",
+      "seed": 17,
+      "mask_fraction": 0.3,
+      "label_fractions": [
+        1.0
+      ],
+      "study": "main"
+    },
+    {
+      "id": "Recon_independent_mask_s29_m30",
+      "holdout": "Recon",
+      "method": "independent_mask",
+      "seed": 29,
+      "mask_fraction": 0.3,
+      "label_fractions": [
+        0.01,
+        0.1,
+        1.0
+      ],
+      "study": "main"
+    },
+    {
+      "id": "Recon_grouped_mask_s29_m30",
+      "holdout": "Recon",
+      "method": "grouped_mask",
+      "seed": 29,
+      "mask_fraction": 0.3,
+      "label_fractions": [
+        0.01,
+        0.1,
+        1.0
+      ],
+      "study": "main"
+    },
+    {
+      "id": "Recon_supervised_mlp_s29_b001",
+      "holdout": "Recon",
+      "method": "supervised_mlp",
+      "seed": 29,
+      "mask_fraction": 0.3,
+      "label_fractions": [
+        0.01
+      ],
+      "study": "main"
+    },
+    {
+      "id": "Recon_supervised_mlp_s29_b010",
+      "holdout": "Recon",
+      "method": "supervised_mlp",
+      "seed": 29,
+      "mask_fraction": 0.3,
+      "label_fractions": [
+        0.1
+      ],
+      "study": "main"
+    },
+    {
+      "id": "Recon_supervised_mlp_s29_b100",
+      "holdout": "Recon",
+      "method": "supervised_mlp",
+      "seed": 29,
+      "mask_fraction": 0.3,
+      "label_fractions": [
+        1.0
+      ],
+      "study": "main"
+    },
+    {
+      "id": "Recon_independent_mask_s43_m30",
+      "holdout": "Recon",
+      "method": "independent_mask",
+      "seed": 43,
+      "mask_fraction": 0.3,
+      "label_fractions": [
+        0.01,
+        0.1,
+        1.0
+      ],
+      "study": "main"
+    },
+    {
+      "id": "Recon_grouped_mask_s43_m30",
+      "holdout": "Recon",
+      "method": "grouped_mask",
+      "seed": 43,
+      "mask_fraction": 0.3,
+      "label_fractions": [
+        0.01,
+        0.1,
+        1.0
+      ],
+      "study": "main"
+    },
+    {
+      "id": "Recon_supervised_mlp_s43_b001",
+      "holdout": "Recon",
+      "method": "supervised_mlp",
+      "seed": 43,
+      "mask_fraction": 0.3,
+      "label_fractions": [
+        0.01
+      ],
+      "study": "main"
+    },
+    {
+      "id": "Recon_supervised_mlp_s43_b010",
+      "holdout": "Recon",
+      "method": "supervised_mlp",
+      "seed": 43,
+      "mask_fraction": 0.3,
+      "label_fractions": [
+        0.1
+      ],
+      "study": "main"
+    },
+    {
+      "id": "Recon_supervised_mlp_s43_b100",
+      "holdout": "Recon",
+      "method": "supervised_mlp",
+      "seed": 43,
+      "mask_fraction": 0.3,
+      "label_fractions": [
+        1.0
+      ],
+      "study": "main"
+    },
+    {
+      "id": "Web_independent_mask_s17_m30",
+      "holdout": "Web",
+      "method": "independent_mask",
+      "seed": 17,
+      "mask_fraction": 0.3,
+      "label_fractions": [
+        0.01,
+        0.1,
+        1.0
+      ],
+      "study": "main"
+    },
+    {
+      "id": "Web_grouped_mask_s17_m30",
+      "holdout": "Web",
+      "method": "grouped_mask",
+      "seed": 17,
+      "mask_fraction": 0.3,
+      "label_fractions": [
+        0.01,
+        0.1,
+        1.0
+      ],
+      "study": "main"
+    },
+    {
+      "id": "Web_supervised_mlp_s17_b001",
+      "holdout": "Web",
+      "method": "supervised_mlp",
+      "seed": 17,
+      "mask_fraction": 0.3,
+      "label_fractions": [
+        0.01
+      ],
+      "study": "main"
+    },
+    {
+      "id": "Web_supervised_mlp_s17_b010",
+      "holdout": "Web",
+      "method": "supervised_mlp",
+      "seed": 17,
+      "mask_fraction": 0.3,
+      "label_fractions": [
+        0.1
+      ],
+      "study": "main"
+    },
+    {
+      "id": "Web_supervised_mlp_s17_b100",
+      "holdout": "Web",
+      "method": "supervised_mlp",
+      "seed": 17,
+      "mask_fraction": 0.3,
+      "label_fractions": [
+        1.0
+      ],
+      "study": "main"
+    },
+    {
+      "id": "Web_independent_mask_s29_m30",
+      "holdout": "Web",
+      "method": "independent_mask",
+      "seed": 29,
+      "mask_fraction": 0.3,
+      "label_fractions": [
+        0.01,
+        0.1,
+        1.0
+      ],
+      "study": "main"
+    },
+    {
+      "id": "Web_grouped_mask_s29_m30",
+      "holdout": "Web",
+      "method": "grouped_mask",
+      "seed": 29,
+      "mask_fraction": 0.3,
+      "label_fractions": [
+        0.01,
+        0.1,
+        1.0
+      ],
+      "study": "main"
+    },
+    {
+      "id": "Web_supervised_mlp_s29_b001",
+      "holdout": "Web",
+      "method": "supervised_mlp",
+      "seed": 29,
+      "mask_fraction": 0.3,
+      "label_fractions": [
+        0.01
+      ],
+      "study": "main"
+    },
+    {
+      "id": "Web_supervised_mlp_s29_b010",
+      "holdout": "Web",
+      "method": "supervised_mlp",
+      "seed": 29,
+      "mask_fraction": 0.3,
+      "label_fractions": [
+        0.1
+      ],
+      "study": "main"
+    },
+    {
+      "id": "Web_supervised_mlp_s29_b100",
+      "holdout": "Web",
+      "method": "supervised_mlp",
+      "seed": 29,
+      "mask_fraction": 0.3,
+      "label_fractions": [
+        1.0
+      ],
+      "study": "main"
+    },
+    {
+      "id": "Web_independent_mask_s43_m30",
+      "holdout": "Web",
+      "method": "independent_mask",
+      "seed": 43,
+      "mask_fraction": 0.3,
+      "label_fractions": [
+        0.01,
+        0.1,
+        1.0
+      ],
+      "study": "main"
+    },
+    {
+      "id": "Web_grouped_mask_s43_m30",
+      "holdout": "Web",
+      "method": "grouped_mask",
+      "seed": 43,
+      "mask_fraction": 0.3,
+      "label_fractions": [
+        0.01,
+        0.1,
+        1.0
+      ],
+      "study": "main"
+    },
+    {
+      "id": "Web_supervised_mlp_s43_b001",
+      "holdout": "Web",
+      "method": "supervised_mlp",
+      "seed": 43,
+      "mask_fraction": 0.3,
+      "label_fractions": [
+        0.01
+      ],
+      "study": "main"
+    },
+    {
+      "id": "Web_supervised_mlp_s43_b010",
+      "holdout": "Web",
+      "method": "supervised_mlp",
+      "seed": 43,
+      "mask_fraction": 0.3,
+      "label_fractions": [
+        0.1
+      ],
+      "study": "main"
+    },
+    {
+      "id": "Web_supervised_mlp_s43_b100",
+      "holdout": "Web",
+      "method": "supervised_mlp",
+      "seed": 43,
+      "mask_fraction": 0.3,
+      "label_fractions": [
+        1.0
+      ],
+      "study": "main"
+    },
+    {
+      "id": "Mirai_independent_mask_s17_m30",
+      "holdout": "Mirai",
+      "method": "independent_mask",
+      "seed": 17,
+      "mask_fraction": 0.3,
+      "label_fractions": [
+        0.01,
+        0.1,
+        1.0
+      ],
+      "study": "main"
+    },
+    {
+      "id": "Mirai_grouped_mask_s17_m30",
+      "holdout": "Mirai",
+      "method": "grouped_mask",
+      "seed": 17,
+      "mask_fraction": 0.3,
+      "label_fractions": [
+        0.01,
+        0.1,
+        1.0
+      ],
+      "study": "main"
+    },
+    {
+      "id": "Mirai_supervised_mlp_s17_b001",
+      "holdout": "Mirai",
+      "method": "supervised_mlp",
+      "seed": 17,
+      "mask_fraction": 0.3,
+      "label_fractions": [
+        0.01
+      ],
+      "study": "main"
+    },
+    {
+      "id": "Mirai_supervised_mlp_s17_b010",
+      "holdout": "Mirai",
+      "method": "supervised_mlp",
+      "seed": 17,
+      "mask_fraction": 0.3,
+      "label_fractions": [
+        0.1
+      ],
+      "study": "main"
+    },
+    {
+      "id": "Mirai_supervised_mlp_s17_b100",
+      "holdout": "Mirai",
+      "method": "supervised_mlp",
+      "seed": 17,
+      "mask_fraction": 0.3,
+      "label_fractions": [
+        1.0
+      ],
+      "study": "main"
+    },
+    {
+      "id": "Mirai_independent_mask_s29_m30",
+      "holdout": "Mirai",
+      "method": "independent_mask",
+      "seed": 29,
+      "mask_fraction": 0.3,
+      "label_fractions": [
+        0.01,
+        0.1,
+        1.0
+      ],
+      "study": "main"
+    },
+    {
+      "id": "Mirai_grouped_mask_s29_m30",
+      "holdout": "Mirai",
+      "method": "grouped_mask",
+      "seed": 29,
+      "mask_fraction": 0.3,
+      "label_fractions": [
+        0.01,
+        0.1,
+        1.0
+      ],
+      "study": "main"
+    },
+    {
+      "id": "Mirai_supervised_mlp_s29_b001",
+      "holdout": "Mirai",
+      "method": "supervised_mlp",
+      "seed": 29,
+      "mask_fraction": 0.3,
+      "label_fractions": [
+        0.01
+      ],
+      "study": "main"
+    },
+    {
+      "id": "Mirai_supervised_mlp_s29_b010",
+      "holdout": "Mirai",
+      "method": "supervised_mlp",
+      "seed": 29,
+      "mask_fraction": 0.3,
+      "label_fractions": [
+        0.1
+      ],
+      "study": "main"
+    },
+    {
+      "id": "Mirai_supervised_mlp_s29_b100",
+      "holdout": "Mirai",
+      "method": "supervised_mlp",
+      "seed": 29,
+      "mask_fraction": 0.3,
+      "label_fractions": [
+        1.0
+      ],
+      "study": "main"
+    },
+    {
+      "id": "Mirai_independent_mask_s43_m30",
+      "holdout": "Mirai",
+      "method": "independent_mask",
+      "seed": 43,
+      "mask_fraction": 0.3,
+      "label_fractions": [
+        0.01,
+        0.1,
+        1.0
+      ],
+      "study": "main"
+    },
+    {
+      "id": "Mirai_grouped_mask_s43_m30",
+      "holdout": "Mirai",
+      "method": "grouped_mask",
+      "seed": 43,
+      "mask_fraction": 0.3,
+      "label_fractions": [
+        0.01,
+        0.1,
+        1.0
+      ],
+      "study": "main"
+    },
+    {
+      "id": "Mirai_supervised_mlp_s43_b001",
+      "holdout": "Mirai",
+      "method": "supervised_mlp",
+      "seed": 43,
+      "mask_fraction": 0.3,
+      "label_fractions": [
+        0.01
+      ],
+      "study": "main"
+    },
+    {
+      "id": "Mirai_supervised_mlp_s43_b010",
+      "holdout": "Mirai",
+      "method": "supervised_mlp",
+      "seed": 43,
+      "mask_fraction": 0.3,
+      "label_fractions": [
+        0.1
+      ],
+      "study": "main"
+    },
+    {
+      "id": "Mirai_supervised_mlp_s43_b100",
+      "holdout": "Mirai",
+      "method": "supervised_mlp",
+      "seed": 43,
+      "mask_fraction": 0.3,
+      "label_fractions": [
+        1.0
+      ],
+      "study": "main"
+    },
+    {
+      "id": "Recon_independent_mask_s17_m15",
+      "holdout": "Recon",
+      "method": "independent_mask",
+      "seed": 17,
+      "mask_fraction": 0.15,
+      "label_fractions": [
+        0.1
+      ],
+      "study": "mask_rate"
+    },
+    {
+      "id": "Recon_independent_mask_s17_m50",
+      "holdout": "Recon",
+      "method": "independent_mask",
+      "seed": 17,
+      "mask_fraction": 0.5,
+      "label_fractions": [
+        0.1
+      ],
+      "study": "mask_rate"
+    },
+    {
+      "id": "Recon_grouped_mask_s17_m15",
+      "holdout": "Recon",
+      "method": "grouped_mask",
+      "seed": 17,
+      "mask_fraction": 0.15,
+      "label_fractions": [
+        0.1
+      ],
+      "study": "mask_rate"
+    },
+    {
+      "id": "Recon_grouped_mask_s17_m50",
+      "holdout": "Recon",
+      "method": "grouped_mask",
+      "seed": 17,
+      "mask_fraction": 0.5,
+      "label_fractions": [
+        0.1
+      ],
+      "study": "mask_rate"
+    },
+    {
+      "id": "Recon_shuffled_groups_s17_m30",
+      "holdout": "Recon",
+      "method": "shuffled_groups",
+      "seed": 17,
+      "mask_fraction": 0.3,
+      "label_fractions": [
+        0.1
+      ],
+      "study": "group_semantics"
+    },
+    {
+      "id": "Recon_independent_mask_s29_m15",
+      "holdout": "Recon",
+      "method": "independent_mask",
+      "seed": 29,
+      "mask_fraction": 0.15,
+      "label_fractions": [
+        0.1
+      ],
+      "study": "mask_rate"
+    },
+    {
+      "id": "Recon_independent_mask_s29_m50",
+      "holdout": "Recon",
+      "method": "independent_mask",
+      "seed": 29,
+      "mask_fraction": 0.5,
+      "label_fractions": [
+        0.1
+      ],
+      "study": "mask_rate"
+    },
+    {
+      "id": "Recon_grouped_mask_s29_m15",
+      "holdout": "Recon",
+      "method": "grouped_mask",
+      "seed": 29,
+      "mask_fraction": 0.15,
+      "label_fractions": [
+        0.1
+      ],
+      "study": "mask_rate"
+    },
+    {
+      "id": "Recon_grouped_mask_s29_m50",
+      "holdout": "Recon",
+      "method": "grouped_mask",
+      "seed": 29,
+      "mask_fraction": 0.5,
+      "label_fractions": [
+        0.1
+      ],
+      "study": "mask_rate"
+    },
+    {
+      "id": "Recon_shuffled_groups_s29_m30",
+      "holdout": "Recon",
+      "method": "shuffled_groups",
+      "seed": 29,
+      "mask_fraction": 0.3,
+      "label_fractions": [
+        0.1
+      ],
+      "study": "group_semantics"
+    },
+    {
+      "id": "Recon_independent_mask_s43_m15",
+      "holdout": "Recon",
+      "method": "independent_mask",
+      "seed": 43,
+      "mask_fraction": 0.15,
+      "label_fractions": [
+        0.1
+      ],
+      "study": "mask_rate"
+    },
+    {
+      "id": "Recon_independent_mask_s43_m50",
+      "holdout": "Recon",
+      "method": "independent_mask",
+      "seed": 43,
+      "mask_fraction": 0.5,
+      "label_fractions": [
+        0.1
+      ],
+      "study": "mask_rate"
+    },
+    {
+      "id": "Recon_grouped_mask_s43_m15",
+      "holdout": "Recon",
+      "method": "grouped_mask",
+      "seed": 43,
+      "mask_fraction": 0.15,
+      "label_fractions": [
+        0.1
+      ],
+      "study": "mask_rate"
+    },
+    {
+      "id": "Recon_grouped_mask_s43_m50",
+      "holdout": "Recon",
+      "method": "grouped_mask",
+      "seed": 43,
+      "mask_fraction": 0.5,
+      "label_fractions": [
+        0.1
+      ],
+      "study": "mask_rate"
+    },
+    {
+      "id": "Recon_shuffled_groups_s43_m30",
+      "holdout": "Recon",
+      "method": "shuffled_groups",
+      "seed": 43,
+      "mask_fraction": 0.3,
+      "label_fractions": [
+        0.1
+      ],
+      "study": "group_semantics"
+    }
+  ],
+  "cpu": [
+    {
+      "id": "Recon_isolation_forest_s17",
+      "holdout": "Recon",
+      "seed": 17,
+      "method": "isolation_forest",
+      "study": "main"
+    },
+    {
+      "id": "Recon_isolation_forest_s29",
+      "holdout": "Recon",
+      "seed": 29,
+      "method": "isolation_forest",
+      "study": "main"
+    },
+    {
+      "id": "Recon_isolation_forest_s43",
+      "holdout": "Recon",
+      "seed": 43,
+      "method": "isolation_forest",
+      "study": "main"
+    },
+    {
+      "id": "Web_isolation_forest_s17",
+      "holdout": "Web",
+      "seed": 17,
+      "method": "isolation_forest",
+      "study": "main"
+    },
+    {
+      "id": "Web_isolation_forest_s29",
+      "holdout": "Web",
+      "seed": 29,
+      "method": "isolation_forest",
+      "study": "main"
+    },
+    {
+      "id": "Web_isolation_forest_s43",
+      "holdout": "Web",
+      "seed": 43,
+      "method": "isolation_forest",
+      "study": "main"
+    },
+    {
+      "id": "Mirai_isolation_forest_s17",
+      "holdout": "Mirai",
+      "seed": 17,
+      "method": "isolation_forest",
+      "study": "main"
+    },
+    {
+      "id": "Mirai_isolation_forest_s29",
+      "holdout": "Mirai",
+      "seed": 29,
+      "method": "isolation_forest",
+      "study": "main"
+    },
+    {
+      "id": "Mirai_isolation_forest_s43",
+      "holdout": "Mirai",
+      "seed": 43,
+      "method": "isolation_forest",
+      "study": "main"
+    }
+  ],
+  "accounting": {
+    "gpu_pipelines": 60,
+    "cpu_fits": 9,
+    "pretraining_checkpoints": 33,
+    "neural_fits": 96,
+    "studies": {
+      "main": 45,
+      "mask_rate": 12,
+      "group_semantics": 3
+    },
+    "note": "Single/three prototypes, softmax and energy reuse each fit; no test-based selection."
+  }
+}

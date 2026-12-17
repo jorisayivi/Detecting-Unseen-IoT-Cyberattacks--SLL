@@ -1,0 +1,257 @@
+\documentclass[12pt]{article}
+\usepackage[paperwidth=29.7cm,paperheight=19cm,margin=1.15cm,bottom=1.4cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{xcolor,graphicx,array}
+\usepackage[hidelinks]{hyperref}
+\definecolor{ink}{HTML}{18344C}
+\definecolor{teal}{HTML}{16887F}
+\definecolor{muted}{HTML}{627282}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{7pt}
+\setlength{\emergencystretch}{3em}
+\pagestyle{plain}
+\newcommand{\slide}[1]{\clearpage{\small\color{muted} Unseen IoT attack detection \hfill Implementation guide / 17 December 2026}\par\vspace{3pt}{\LARGE\bfseries\color{ink}#1}\par\vspace{3pt}\hrule\vspace{5pt}}
+\newcommand{\fig}[2]{\begin{center}\includegraphics[width=#2\textwidth]{figures/#1.pdf}\end{center}}
+\newcommand{\key}[1]{{\color{teal}\bfseries #1}}
+\newcommand{\cols}[2]{\par\noindent\begin{minipage}[t]{.475\textwidth}\raggedright #1\end{minipage}\hfill\begin{minipage}[t]{.475\textwidth}\raggedright #2\end{minipage}\par}
+\begin{document}
+\fontsize{14}{17}\selectfont
+{\small\color{muted} Deep Learning course project / Visual working guide}\par\vspace{8pt}
+{\huge\bfseries\color{ink} Detecting Unseen IoT Cyberattacks}\par
+{\Large Group-masked self-supervised learning}\par
+Abid Ahmed Reda \quad Joris Ayivi Togbassa \quad Julian Saiani
+\fig{journey}{.97}
+\key{The central question}\par
+Can learning to reconstruct meaningful groups of traffic features improve rejection of attack families that the model has never trained on, especially with few labeled training records?
+
+\textbf{How to read this guide.} Diagrams explain the implemented pipeline. Synthetic illustrations are marked. At build time, ingestion was running on Ruche; real model training and benchmark performance were still pending. This is an internal explanation, not the final five-page CVPR report.
+
+\slide{1. What problem are we actually solving?}
+\cols{\key{A closed classifier always chooses a familiar label.}\par
+A conventional monitor may label an unfamiliar behavior as a familiar attack or even benign traffic. High test accuracy on familiar attacks does not answer whether it can recognize unfamiliar ones.
+\par Our task combines two decisions: classify familiar traffic, then decide whether the record fits the familiar traffic representation.
+}{\key{Our three output types}\par
+\fbox{\parbox{.94\linewidth}{\textbf{Benign}\par Fits known traffic and receives the benign class.\par\textbf{Known attack family}\par Fits known traffic and receives a familiar attack class.\par\textbf{Unknown suspicious pattern}\par Exceeds the novelty threshold; request investigation.}}
+}
+\vspace{12pt}
+\textbf{Security meaning.} We evaluate attack families deliberately hidden from training. We do not establish discovery of a previously undisclosed exploit. An unfamiliar sensor, device or benign distribution shift could also trigger rejection.
+\par\textbf{Example.} Reserve all Recon traffic. Train on benign, DDoS, DoS, Mirai, Spoofing, Web and BruteForce. Ask whether the resulting representation rejects Recon while retaining useful known-family classification.
+
+\slide{2. The data: many rows, only 37 retained inputs}
+\fig{features}{.79}
+\textbf{Actual release.} A pinned public mirror provides 309 CSVs, about 8.92 GB. Its 39 numeric columns differ from common 46-feature copies. Folder names supply labels. We exclude \texttt{IAT} and \texttt{Number}; \texttt{Weight} is absent. The resulting five groups cover 37 columns exactly once.
+\par\textbf{Scope of evidence.} The first 2,000 rows of every file passed the schema audit. Job 3108713's initial scan allocated capacity for 46,649,056 rows; final validated and deduplicated counts are not available yet.
+\par\textbf{Important semantics.} Aggregated flags and protocol indicators can be fractions, such as 0.5. IP header TTL is not elapsed time. We use typed losses rather than pretending every column is a continuous measurement.
+
+\slide{3. Preparation protects the experiment before learning}
+\cols{\key{Raw CSV to a clean record population}\par
+1. Read every row and check numeric schema.\par
+2. Canonicalize non-finite values and signed zero.\par
+3. Compute a 128-bit hash of retained float64 features.\par
+4. Collapse repeated vectors within a family.\par
+5. Quarantine vectors shared by conflicting families.\par
+6. Assign fixed partitions from the feature hash.
+}{\key{What is kept as evidence?}\par
+Source file and row, original folder, family, duplicate multiplicity, fine-type ambiguity, retained feature hash and partition.\par
+\textbf{No model fitting occurs here.} Scalers, imputations and categorical vocabularies are fitted later on the eligible known training pool only.\par
+The raw CSVs remain available; prepared outputs are separate files.
+}
+\vspace{10pt}
+\textbf{What this achieves.} Identical retained vectors cannot cross partitions. Evaluation counts one representative per retained family-consistent feature hash, rather than repeatedly counting identical traffic.
+\par\textbf{What remains uncertain.} File chunks do not prove independent captures. Hash-disjoint evaluation does not remove every correlation between devices, sessions or attack-generation tools. The report must describe this limit.
+
+\slide{4. How we keep the reserved attack family unseen}
+\fig{splits}{.94}
+\textbf{Known data:} training fits preprocessing and models; development chooses checkpoints; benign calibration sets rejection thresholds; test estimates final performance. Approximate ratios are 60/10/10/20.
+\par\textbf{Reserved data:} only its 20\% test-hash partition is evaluated. Its other rows are unused by models, including SSL. There is no transductive pretraining on the reserved family.
+\par\textbf{Separate repetitions:} withhold Recon, Web and Mirai in three different experiments. These represent different kinds of attack behavior, not three independent datasets. Global integrity checks can use labels to remove conflicting duplicate vectors; learned statistics cannot use reserved-family records.
+
+\slide{5. Why grouped masking might help}
+\fig{masking}{.96}
+\cols{\key{Random individual features}\par
+Hide a random subset of columns. A correlated visible column might reveal a hidden value almost directly. Reconstruction can succeed without learning broader relationships.
+}{\key{Meaningful traffic groups}\par
+Hide an entire group, such as size statistics or TCP flags/counts. The model must infer it from other groups. This may encourage relationships useful for unfamiliar traffic, or it may make reconstruction too hard.
+}
+\par\textbf{Fair control.} The two policies use the same per-example hidden-feature count draws. The random control samples a uniform individual-feature subset of that size. Despite the internal name \texttt{independent\_mask}, this is not independent Bernoulli masking.
+
+\slide{6. A subtle control: equal counts do not mean equal exposure}
+\fig{mask_rates}{.91}
+\textbf{These bars are calculated mask-policy probabilities, not trained-model results.} Large groups are harder to include at a low mean mask fraction; at 30\%, individual features can therefore have different hiding frequencies across policies.
+\par\textbf{Why the 50\% ablation matters.} At 50\%, group subsets are symmetric: each feature is hidden with probability 0.5 in expectation. Random masking has the same marginal rate. This helps separate grouping from differing feature exposure.
+\par\textbf{Shuffled groups.} Reassign columns to groups of the same sizes using one fixed permutation. This tests sensitivity to domain grouping. At 30\%, it also changes some columns' hiding rates, so it is a diagnostic rather than a perfectly isolated semantic test. Realized per-column rates are saved.
+
+\slide{7. What the neural network learns during pretraining}
+\fig{architecture}{.94}
+\cols{\key{Input and encoder}\par
+Use transformed numeric values, one-hot categorical protocol values, a mask indicator and a missingness indicator. Hidden values are zeroed. MLP widths: 256, then 128, then a 64-value embedding. Layer normalization and dropout support training.
+}{\key{Decoder and target}\par
+Reconstruct only hidden values that were actually observed. Continuous targets use squared error; bounded indicators use binary cross-entropy with fractional targets; categorical protocol values use cross-entropy. Average within each active type, then across types.
+}
+\par\textbf{What is not provided to the pretext loss?} Attack labels. Labels are used to define the controlled benchmark population and holdouts, not as decoder targets. No reserved-family traffic enters this phase.
+
+\slide{8. Preprocessing is part of the learned system}
+\cols{\key{Continuous measurements}\par
+Apply signed \texttt{log1p} to reduce large scales. Fit medians, means and standard deviations on eligible known training rows. Impute missing values and standardize; clip standardized values to a fixed range of $[-20,20]$.
+\par\key{Bounded indicators}\par
+Keep values in $[0,1]$ when the known training range supports that interpretation. Retain fractions, instead of rounding every indicator to zero or one.
+}{\key{Protocol category}\par
+When training values are integer-like with a small vocabulary, use one-hot encoding. Fit the vocabulary on training records only. Unseen or missing categories map to an unknown bucket.
+\par\key{Missing targets}\par
+Keep a separate missingness mask. An absent measurement cannot be a reconstruction target. The detector does not refit transformations when it encounters an unfamiliar test value.
+}
+\vspace{10pt}
+\textbf{Why this belongs in a DL report.} A model can appear successful by learning recording artifacts, misinterpreting features or using test-derived normalization. A clear preprocessing boundary is essential evidence for the learning claim.
+
+\slide{9. Fine-tuning asks whether SSL reduces label needs}
+\fig{budgets}{.96}
+\textbf{Same starting point.} For each SSL method/holdout/seed, pretrain once. Start the 1\%, 10\% and 100\% fits separately from that encoder. Never initialize 10\% from a model already trained with 100\% labels.
+\par\textbf{Controlled subsets.} Use class-stratified nested prefixes: the 1\% subset lies inside 10\%, which lies inside 100\%. All methods receive the same subset for a seed. Fine-tune the encoder and a linear known-family classifier with weighted cross-entropy.
+\par\textbf{Budget interpretation.} Percentages apply to a fixed training pool capped at two million records. Benchmark labels retain rare families and create development/calibration sets. This measures label efficiency for classifier fitting, not the total annotation cost of an operational system.
+
+\slide{10. Novelty is distance from all familiar prototypes}
+\fig{embedding}{.67}
+\textbf{Fit after checkpoint selection.} Encode only the labeled training subset. Estimate global embedding scales from those embeddings, then place a mean prototype for each known family. The novelty score is the smallest standardized squared distance to any known prototype.
+\par\textbf{Interpretation.} A high score means the record fits none of the familiar prototype regions well. A nearby familiar class is analyst context. We do not assign a previously unseen attack an invented name.
+\par\textbf{Detector ablation.} Replace one center per family with up to three training-only K-means centers per family. This tests whether a single center is too restrictive. No test examples choose centers or the number of centers.
+
+\slide{11. The threshold: what the 1\% target means}
+\cols{\key{Calibration}\par
+1. Score benign records from the calibration partition.\par
+2. Take the conservative empirical 99th percentile.\par
+3. Reject only scores strictly above it; ties stay known.\par
+4. Freeze this threshold before scoring the test set.
+\par Each detector has its own calibrated threshold. No held-out attack scores tune it.
+}{\key{Report both benign error rates}\par
+\textbf{Novelty rejection FPR:} fraction of benign test records rejected as unfamiliar.\par
+\textbf{Total alert FPR:} fraction of benign test records either classified as a known attack or rejected as unfamiliar.\par
+The 1\% calibration target controls neither future distribution shift nor classifier mistakes. Test rates may differ.
+}
+\vspace{10pt}
+\textbf{Do not hide known-attack rejection.} A threshold that rejects every known attack can still have a small benign rejection rate. We therefore record rejection by known class and known macro-F1 before and after rejection.
+\par\textbf{Family similarity versus novelty.} Classification selects a familiar label; distance decides whether that familiar-label explanation is credible. They answer different questions.
+
+\slide{12. What makes our experiment original?}
+\begin{center}
+\begin{tabular}{p{.23\textwidth}p{.30\textwidth}p{.34\textwidth}}
+\textbf{Comparison} & \textbf{What changes?} & \textbf{What it tests}\\[7pt]
+Supervised vs SSL & Representation pretraining & Is unlabeled reconstruction useful?\\[7pt]
+Random vs traffic groups & Structure of hidden columns & Are cross-group relationships useful?\\[7pt]
+Traffic vs shuffled groups & Membership, same group sizes & Is performance sensitive to meaningful grouping?\\[7pt]
+Masks 15/30/50\% & Reconstruction difficulty & Is the result robust to corruption strength?\\[7pt]
+One vs three prototypes & Detector geometry & Is gain due to representation or a restrictive detector?\\
+\end{tabular}
+\end{center}
+\textbf{Contribution we can defend.} A domain-specific adaptation with matched-count controls, label-scarcity experiments, group diagnostics and leakage-aware unseen-family evaluation. Masked tabular learning and prototype rejection already exist; we do not claim to have invented them.
+\par\textbf{Predeclared question, not a promised result.} Group masking may help, hurt, or help only in some settings. Any conclusion must follow the held-out-family results and their controls.
+
+\slide{13. All the runs being prepared for tonight}
+\fig{jobs}{.79}
+\cols{\key{Main study}\par
+Three holdouts, three seeds, three labeled fractions.\par
+18 pretraining checkpoints support 54 SSL fits.\par
+27 supervised fits complete the 81 neural fits.\par
+9 Isolation Forest fits provide a non-neural control.
+}{\key{Extensions}\par
+Mask rates 15/50\%: 12 pretrains and 12 fits.\par
+Shuffled groups: 3 pretrains and 3 fits.\par
+Totals: \textbf{33 pretrains, 96 neural fits, 9 CPU fits}.\par
+One/three prototypes, softmax and energy reuse each neural fit.
+}
+\par\textbf{Execution is not guaranteed overnight.} Four GPUs run concurrently by default. A pilot checks the GPU path first. Queues, actual throughput and early stopping determine when all 60 GPU pipelines finish; the collector explicitly lists missing fits.
+
+\slide{14. What would make this a successful project?}
+\cols{\key{Scientific evidence}\par
+\textbf{H1:} SSL improves label efficiency relative to the same supervised encoder. Compare 1/10/100\% curves.\par
+\textbf{H2:} traffic group masking improves unseen-family detection relative to matched-count random masks. Check all holdouts and seeds.\par
+\textbf{H3:} grouping sensitivity persists under corruption and detector controls. Inspect shuffled groups, 50\% masks and three prototypes.
+}{\key{Evidence to show}\par
+Unknown-family AUROC and average precision; disclose unknown prevalence.\par
+Unknown recall at the benign-calibrated threshold.\par
+Known-family macro-F1 before/after rejection.\par
+Actual benign rejection and total alert rates.\par
+Per-family rejection, confusion matrices, mean and sample SD across three seeds, runtime and actual data counts.
+}
+\vspace{10pt}
+\textbf{A positive result:} a consistent, useful improvement without an unacceptable known-class or benign-alert cost. No arbitrary high accuracy target is assumed.\par
+\textbf{A negative result:} still useful if we explain where the representation or detector fails, show the right controls and avoid claiming an improvement the evidence does not support.
+
+\slide{15. What has actually been done so far?}
+\cols{\key{Completed and checked}\par
+Dataset metadata pinned; all 309 downloads reported complete on Ruche.\par
+All-file bounded schema audit passed.\par
+V100 32 GB diagnostic passed a CUDA matrix operation.\par
+Preparation, caches, models, training, calibration, evaluation, collection and scheduler scripts implemented.\par
+12 local tests passed, including synthetic training of all five paths. Mock scheduler checks passed.
+}{\key{Still awaiting real evidence}\par
+Full preparation is running as job 3108713. Final class counts, duplicates and conflicts are pending.\par
+The real-data GPU pilot and main training have not run at guide build time.\par
+No benchmark AUROC, F1 or superiority claim is available.\par
+The final five-page report and video must use the real results collected after the jobs run.
+}
+\vspace{10pt}
+\textbf{Why the distinction matters.} A unit test can prove that the pipeline excludes the reserved family and saves a checkpoint. It cannot prove that the learned representation detects an unseen attack.
+
+\slide{16. The files that let us audit every conclusion}
+\begin{center}
+\begin{tabular}{p{.29\textwidth}p{.59\textwidth}}
+\textbf{Artifact} & \textbf{Purpose}\\[6pt]
+Prepared metadata / cache metadata & Actual counts, source revision, group definitions, train-only transform, selected record indices.\\[6pt]
+Identity / package versions / snapshot & Freeze model settings, code hash, GPU environment and method.\\[6pt]
+History / best checkpoint & Show learning, stopping criterion and the selected known-development epoch.\\[6pt]
+Labeled indices / prototypes & Prove which labels and embedding centers were used.\\[6pt]
+Calibration scores / test predictions & Recompute frozen-threshold performance and investigate errors.\\[6pt]
+Embedding samples / mask coverage & Build explanatory plots; diagnose representation and exposure.\\[6pt]
+Completion JSON / aggregate CSV & Distinguish missing runs from results; show seed variation.\\
+\end{tabular}
+\end{center}
+\par\textbf{The main detector stays fixed.} One prototype per class is the declared main result. Three prototypes, softmax and energy are controls. We do not select a winner using test data and then present that selection as an untouched test evaluation.
+
+\slide{17. How the three of us can turn runs into a report}
+\cols{\key{Suggested ownership}\par
+\textbf{Abid:} Ruche execution, data audit, masks/encoder, compute logs. Explain how reserved data stays excluded.\par
+\textbf{Joris:} baselines, detector checks, calibration, metrics and confusion matrices. Explain benign error tradeoffs.\par
+\textbf{Julian:} group/mask/prototype ablations, figures and video assembly. Explain what the controls say about the hypothesis.
+}{\key{Five-page CVPR report allocation}\par
+Page 1: problem, motivation, related work, contribution.\par
+Page 2: dataset, split protocol and audit.\par
+Page 3: encoder, losses, masks and detector.\par
+Page 4: main results and label-efficiency curves.\par
+Page 5: ablations, failure analysis, limits and conclusion.\par
+References do not count toward the five-page body.
+}
+\vspace{10pt}
+\textbf{Shared review.} Each person should explain both the model and the evaluation. Verify counts, thresholds, complete seeds and failed jobs together before writing conclusions. Use the provided lecture concepts: backpropagation, autoencoders, representations, regularization and generalization.
+
+\slide{18. A clear video story, without invented results}
+\begin{center}
+\begin{tabular}{p{.14\textwidth}p{.72\textwidth}}
+\textbf{0:00--0:45} & A known-label classifier can force unfamiliar attacks into familiar classes. Show three output types.\\[7pt]
+\textbf{0:45--1:30} & Introduce the CSV data, retained features and the reserved-family boundary. Show the split diagram.\\[7pt]
+\textbf{1:30--2:45} & Explain the mask squares, reconstruction, 64-value embedding and label budgets.\\[7pt]
+\textbf{2:45--3:30} & Show prototypes and the benign-calibrated threshold. Distinguish novelty from attack attribution.\\[7pt]
+\textbf{3:30--5:00} & Insert actual main curves and ablations. State what improved, what failed and variation across seeds.\\[7pt]
+\textbf{5:00--6:00} & End with the evidence-supported contribution, limitations and next experiment.\\
+\end{tabular}
+\end{center}
+\textbf{Suggested narration for the central idea:} ``Instead of reconstructing isolated missing values, we hide related traffic statistics together. We test whether this forces the model to learn relationships that still help when a whole attack family is absent from training.''\par
+The six-minute structure is a working suggestion; follow the instructor's actual video-duration requirement if one is provided.
+
+\slide{19. Reading map and final interpretation limits}
+\cols{\key{Foundations to cite}\par
+\href{https://www.unb.ca/cic/datasets/iotdataset-2023.html}{CICIoT2023 producer dataset page}: data setting and labels.\par
+\href{https://proceedings.neurips.cc/paper_files/paper/2020/file/7d97667a3e056acab9aaf653807b4a03-Paper.pdf}{VIME (2020)}: tabular self-supervision through corruption and reconstruction.\par
+\href{https://proceedings.neurips.cc/paper/2021/hash/9c8661befae6dbcd08304dbf4dcaf0db-Abstract.html}{SubTab (2021)}: representations from feature subsets.\par
+\href{https://arxiv.org/abs/2502.07119}{SAFE (2025)}: relevant masked-learning intrusion-detection work; do not claim our setting is unprecedented.\par
+\href{https://papers.neurips.cc/paper/2020/hash/f5496252609c43eb8a3d147ab9b9c006-Abstract.html}{Energy-based OOD detection (2020)}: post-hoc energy control; we use fixed $T=1$.
+}{\key{Limits the final report must retain}\par
+Original benchmark labels and exact-duplicate handling do not establish perfect labels.\par
+Hash-disjoint splits are not independent-device or independent-capture validation.\par
+Benign-only calibration does not guarantee operational false-alarm rates under drift.\par
+Limited classifier labels do not imply annotation-free dataset construction.\par
+Three seeds describe variation; they do not establish universal significance or generalization to another dataset.
+}
+\vspace{10pt}
+Full literature matrix, BibTeX and lecture mapping are in \texttt{literature\_review/}. Exact commands, scheduler settings and result locations are in \texttt{project/OVERNIGHT.md}. All model-performance claims remain pending actual completed experiments.
+\end{document}
