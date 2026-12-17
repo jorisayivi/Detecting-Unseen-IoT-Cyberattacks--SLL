@@ -1,6 +1,6 @@
 # Experiment ownership and research handoff
 
-The latest team direction gives Joris Ayivi Togbassa (`jorisayivi`) and Julian Saiani a separate contrastive-learning research extension. Both have their own Kaggle GPU access; Julian's username is pending. Use [CONTRASTIVE_RESEARCH_HANDOFF.md](CONTRASTIVE_RESEARCH_HANDOFF.md) for their current task. The older core-only allocation below remains a scheduling reference rather than a final assignment. No collaborator has been contacted, invited or had jobs submitted automatically.
+The latest team direction gives Joris Ayivi Togbassa (`jorisayivi`) and Julian Saiani a complementary discovery-and-feedback component: group unfamiliar alerts, select examples for analyst review, and learn a confirmed new family from a few labels. Both have their own Kaggle GPU access; Julian's username is pending. Use [DISCOVERY_AND_ADAPTATION_HANDOFF.md](DISCOVERY_AND_ADAPTATION_HANDOFF.md) for their current task. It supersedes the alternative contrastive-training assignment. The older core-only allocation below remains a scheduling reference rather than a final assignment. No collaborator has been contacted, invited or had jobs submitted automatically.
 
 ## What is running
 

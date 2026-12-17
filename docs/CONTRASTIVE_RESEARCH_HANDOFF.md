@@ -1,5 +1,7 @@
 # Parallel research task: group-aware contrastive pretraining
 
+Status: retained as an optional alternative. The team's subsequent request for a complementary system component is addressed by [DISCOVERY_AND_ADAPTATION_HANDOFF.md](DISCOVERY_AND_ADAPTATION_HANDOFF.md); use that newer assignment for Joris and Julian.
+
 Owners: Joris Ayivi Togbassa (`jorisayivi`) and Julian Saiani (Kaggle username pending). Abid maintains the core reconstruction-based study. This document specifies a separate extension for the colleagues to implement. The extension is not implemented or submitted by the existing Kaggle launcher.
 
 ## Question and motivation
