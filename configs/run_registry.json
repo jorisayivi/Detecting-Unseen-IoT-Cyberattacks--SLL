@@ -220,5 +220,13 @@
     "selection_cap": 100000,
     "iforest_cap": 200000,
     "iforest_trees": 300
+  },
+  "postprocessing": {
+    "reference": "redaabid/iot-final-results/1",
+    "last_status": "RUNNING",
+    "source_pin": "4ccea1d50aa5020e0a91bfcab860608541ae549e",
+    "gpu": false,
+    "updated_utc": "2026-12-17T21:32:13.540601+00:00",
+    "scope": "Collection of saved predictions and final plots only; no fitting"
   }
 }

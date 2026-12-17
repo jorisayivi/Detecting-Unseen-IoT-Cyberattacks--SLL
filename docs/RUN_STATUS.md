@@ -34,6 +34,8 @@ The Mirai CPU and neural transforms differ only in mean/median/scale roundoff, w
 
 ## Final plotting collector
 
+The CPU-only plotting job `redaabid/iot-final-results/1` has been submitted. Last checked status: **RUNNING** at 2026-12-17T21:32:13.540601+00:00. It does not add any trained fit; all 105 core fits are already verified. Its prediction-based curve outputs require their own completion check.
+
 Compact metrics, conventional scores, three-seed aggregates and main/ablation PDFs are already available locally and in the repository. A CPU collection notebook can additionally read the saved prediction archives for ROC/precision-recall curves. Its five pinned inputs are:
 
 ```text
