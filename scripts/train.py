@@ -368,7 +368,7 @@ def iforest(cache, directory, pipeline, meta, config):
             pieces.append(np.eye(size, dtype=np.float32)[xx[:,j].astype(int)])
         return np.concatenate(pieces, axis=1)
     model = IsolationForest(n_estimators=config['iforest_trees'], max_samples=min(1024,len(selected)),
-        random_state=pipeline['seed'], n_jobs=int(os.environ.get('SLURM_CPUS_PER_TASK', '4')))
+        random_state=pipeline['seed'], n_jobs=int(os.environ.get('IOTIDS_NUM_THREADS', '4')))
     model.fit(expanded(np.asarray(x[selected]), np.asarray(missing[selected])))
     import pickle
     with (directory/'model.pkl').open('wb') as handle:
@@ -432,7 +432,7 @@ if __name__ == '__main__':
     parser.add_argument('--finetune-epochs', type=int, default=60)
     parser.add_argument('--batch-size', type=int, default=4096)
     args = parser.parse_args()
-    torch.set_num_threads(min(8, int(os.environ.get('SLURM_CPUS_PER_TASK','4'))))
+    torch.set_num_threads(min(8, int(os.environ.get('IOTIDS_NUM_THREADS','4'))))
     config = defaults()
     config.update(pretrain_epochs=args.pretrain_epochs, finetune_epochs=args.finetune_epochs, batch_size=args.batch_size)
     device = torch.device('cpu' if args.kind == 'cpu' else args.device)

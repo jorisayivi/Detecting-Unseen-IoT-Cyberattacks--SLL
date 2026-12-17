@@ -1,4 +1,4 @@
-"""Verify the project environment on a Slurm-allocated GPU; save the evidence."""
+"""Verify a local or Kaggle GPU environment and save its diagnostics."""
 import argparse
 import importlib.metadata
 import json
@@ -15,7 +15,7 @@ args = parser.parse_args()
 import torch
 result = {'host': socket.gethostname(), 'python': platform.python_version(), 'torch': torch.__version__,
           'torch_cuda_build': torch.version.cuda, 'cuda_available': torch.cuda.is_available(),
-          'visible_gpu_count': torch.cuda.device_count(), 'slurm_job_id': os.environ.get('SLURM_JOB_ID'),
+          'visible_gpu_count': torch.cuda.device_count(),
           'packages': {x: importlib.metadata.version(x) for x in ['numpy', 'pandas', 'scikit-learn', 'pyarrow', 'requests']}}
 if torch.cuda.is_available():
     props = torch.cuda.get_device_properties(0)

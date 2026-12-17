@@ -1,56 +1,51 @@
-# Run Kaggle jobs from a local terminal
+# Submit and inspect Kaggle jobs from your own terminal
 
-The official `kaggle` package can submit the existing notebooks, check saved output files, stream logs and retrieve results. Source editing stays local; training runs on Kaggle. This uses queued, versioned jobs rather than an interactive SSH shell. Quotas and runtime limits still apply.
+Install and authenticate following [SETUP.md](SETUP.md). Each member uses their own account and job IDs. The owner's Share dialog grants access to private prepared/model inputs once; the official CLI handles code submission, status, logs and saved outputs.
 
-Install the CLI in a separate environment, then sign in using `kaggle auth login`. The browser login is a one-time step; do not put API tokens into notebooks or the repository. On Windows, from the repository root:
-
-```powershell
-python -m venv .tools/kaggle-cli
-& .\.tools\kaggle-cli\Scripts\python.exe -m pip install -r requirements-kaggle-cli.txt
-& .\.tools\kaggle-cli\Scripts\kaggle.exe auth login
-```
-
-For the remaining examples, use that executable's full path if `kaggle` is not on PATH. The explicit `six` dependency fixes an undeclared dependency in the current CLI's upload helper when installed in a fresh environment.
-
-Before training, inspect the already prepared output:
+## Check existing work first
 
 ```powershell
-kaggle kernels status redaabid/iot-prepare-ciciot2023-full
-kaggle kernels files redaabid/iot-prepare-ciciot2023-full --page-size 200
-```
-
-Only use that source if the saved output includes the completed `prepared_v1` arrays and `_SUCCESS`. The CLI cannot recover unsaved files from an existing browser draft. If the saved output is empty, preserve the active draft and save its output through the browser; otherwise a fresh CPU preparation job can rebuild it.
-
-Generate the full experiment matrix without submitting jobs:
-
-```powershell
-python tools/build_kaggle_jobs.py --username redaabid --prepared-source redaabid/iot-prepare-ciciot2023-full
-```
-
-The generator creates 17 private job folders: one optional CPU preparation, nine main GPU chunks, three ablation GPU chunks, three CPU baseline jobs and a final collector. It keeps the original methods, seeds, label budgets and training/test population caps. The main chunks each contain nine neural fits; the whole study still contains 105 evaluated fits.
-
-Submit the first main chunk only after confirming its prepared input exists:
-
-```powershell
-kaggle kernels push -p artifacts/kaggle_jobs/iot-main-recon-s17 --accelerator NvidiaTeslaT4 --timeout 39600
 kaggle kernels status redaabid/iot-main-recon-s17
-kaggle kernels logs redaabid/iot-main-recon-s17
+kaggle kernels status redaabid/iot-baseline-recon
+kaggle kernels files redaabid/iot-prepare-cli/1 --page-size 200
 ```
 
-Inspect actual allocation and first-run timings before launching more GPU jobs. Metadata requests GPU T4 x2; the notebook checks the actual devices. The final collector needs the final saved outputs from the training jobs before submission. Separate folders keep code and metadata for each run together; pushing a folder launches its run.
+The prepared version is complete and verified. Core jobs are already submitted; inspect status before duplicating them. A private input must be accessible from the submitting account. The CLI does not expose a collaborator-invitation command.
 
-For an automatic handoff from an already submitted CPU preparation to the first GPU chunk:
+## Generate your local job folders without launching anything
 
 ```powershell
-& .\.tools\kaggle-cli\Scripts\python.exe tools/continue_kaggle_pipeline.py --prepared redaabid/iot-prepare-cli/1 --job artifacts/kaggle_jobs/iot-main-recon-s17 --state artifacts/kaggle_control/pipeline_state.json
+python tools/build_kaggle_jobs.py --username YOUR_KAGGLE_USERNAME --prepared-source redaabid/iot-prepare-cli/1
 ```
 
-This verifies all required saved arrays through small HTTP range requests, including the feature matrix's full byte length, without downloading the multi-gigabyte dataset to the laptop. It stops on incomplete data and records the GPU submission. Keep the local controller running with internet access until submission; after that the remote GPU job runs independently. Its state file and sanitized receipts contain no authentication tokens or signed download URLs.
+This writes 17 private folders under `artifacts/kaggle_jobs`: optional preparation, nine main GPU chunks, three ablation GPU chunks, three CPU baseline chunks and final collection. `kernel-metadata.json` contains your account ID and pinned inputs. Do not submit the preparation folder or every generated job by default. Agree on ownership from the [team handoff](TEAM_HANDOFF.md).
 
-Download only compact summaries initially, rather than the multi-gigabyte prepared dataset or prediction arrays:
+For an agreed main chunk, for example Recon seed 29:
 
 ```powershell
-kaggle kernels output redaabid/iot-main-recon-s17 -p artifacts/kaggle_downloads/recon-s17 --file-pattern '.*(session_summary|completion)\.json$'
+kaggle kernels push -p artifacts/kaggle_jobs/iot-main-recon-s29 --accelerator NvidiaTeslaT4 --timeout 39600
+kaggle kernels status YOUR_KAGGLE_USERNAME/iot-main-recon-s29
+kaggle kernels logs YOUR_KAGGLE_USERNAME/iot-main-recon-s29
 ```
 
-Official references: [installation and login](https://github.com/Kaggle/kaggle-cli/blob/main/docs/README.md), [job commands](https://github.com/Kaggle/kaggle-cli/blob/main/docs/kernels.md), [input and GPU metadata](https://github.com/Kaggle/kaggle-cli/blob/main/docs/kernels_metadata.md).
+The requested NvidiaTeslaT4 shape is T4 x2; verify actual allocation from notebook diagnostics. The app uses two independent GPU workers. It schedules for up to nine hours, with eleven hours requested for the remote run to leave startup/collection headroom. A time limit may produce partial results, not a guaranteed complete chunk.
+
+CPU baseline folders omit GPU requests. Each runs seeds 17/29/43 for one holdout, with a 2.5-hour scheduler budget per seed. The final collector should be submitted only after its selected input outputs exist. Change its source owners if different members ran the jobs.
+
+## Download compact results initially
+
+```powershell
+kaggle kernels output redaabid/iot-main-recon-s17 -p artifacts/kaggle_downloads/recon-s17 --file-pattern '.*(session_summary|completion|metrics|history)\.json$'
+```
+
+`session_summary.json` should have `status: complete` and nine completed fits for a main chunk; baseline/ablation counts differ. Check failed exits, missing fits and pilot status. A global completion file still expects the entire 105-fit study; missing other chunks is normal for one job.
+
+The API may not expose useful in-progress logs immediately. Status RUNNING is not proof that an epoch or a fit has finished. Use measured epoch/pipeline timings once available, rather than claiming an exact ETA from the requested hardware.
+
+## Resume and source identity
+
+The current two jobs embed commit `cb37cb5eb35d7e55b2773637eebeeb7be37d1387`. To continue an interrupted existing run, pull its original notebook and metadata, keep its embedded pin/settings, attach its saved `runs/` output and set `RESUME_RUNS`. Changed source or configuration requires a fresh namespace; do not weaken identity checks.
+
+The prepared-to-first-GPU controller has finished its handoff. Neither submitted remote job requires the laptop to remain awake. The rest of the study needs explicit submissions; no background agent is scheduling every experiment.
+
+Official references: [CLI installation/login](https://github.com/Kaggle/kaggle-cli/blob/main/docs/README.md), [job commands](https://github.com/Kaggle/kaggle-cli/blob/main/docs/kernels.md), [input/GPU metadata](https://github.com/Kaggle/kaggle-cli/blob/main/docs/kernels_metadata.md).

@@ -111,8 +111,7 @@ def run_queue(jobs,runs,logdir,cache_root,args,devices,deadline):
                 logfile=logdir/(job['pipeline']['id']+'.log')
                 handle=logfile.open('a',encoding='utf-8')
                 env=os.environ.copy()
-                # train.py also uses this existing variable for its CPU thread budget.
-                env.update(SLURM_CPUS_PER_TASK=str(args.threads_per_worker),
+                env.update(IOTIDS_NUM_THREADS=str(args.threads_per_worker),
                            OMP_NUM_THREADS=str(args.threads_per_worker),
                            OPENBLAS_NUM_THREADS=str(args.threads_per_worker),PYTHONUNBUFFERED='1',
                            MPLBACKEND='Agg')
@@ -205,7 +204,7 @@ def main(args):
         pilot_cache=cache_root/'pilot_Recon'
         if not (pilot_cache/'_SUCCESS').exists():
             cache_holdout(args.prepared,pilot_cache,'Recon',50000,2000)
-        env=os.environ.copy();env.update(CUDA_VISIBLE_DEVICES=devices[0],SLURM_CPUS_PER_TASK=str(args.threads_per_worker),PYTHONUNBUFFERED='1')
+        env=os.environ.copy();env.update(CUDA_VISIBLE_DEVICES=devices[0],IOTIDS_NUM_THREADS=str(args.threads_per_worker),PYTHONUNBUFFERED='1')
         with (logdir/'pilot.log').open('a') as log:
             try:
                 status=subprocess.run([sys.executable,str(ROOT/'scripts/train.py'),'--kind','pilot',

@@ -1,0 +1,46 @@
+{
+  "snapshot_utc": "2026-12-17T15:53:05.462322+00:00",
+  "benchmark_results_verified": true,
+  "prepared": {
+    "reference": "redaabid/iot-prepare-cli/1",
+    "status": "COMPLETE",
+    "source_records": 46649056,
+    "retained_unique_records": 14830486,
+    "features": 37,
+    "arrays_verified": 8,
+    "metadata_sha256": "1bc926d25898dc75205369dda202ef0724da49a08eca5194a45b6568752a63a3"
+  },
+  "jobs": [
+    {
+      "reference": "redaabid/iot-main-recon-s17",
+      "version": 1,
+      "last_status": "COMPLETE",
+      "expected_fits": 9,
+      "source_pin": "cb37cb5eb35d7e55b2773637eebeeb7be37d1387",
+      "scheduler_hours": 9,
+      "remote_timeout_hours": 11,
+      "completed_fits": 9
+    },
+    {
+      "reference": "redaabid/iot-baseline-recon",
+      "version": 1,
+      "last_status": "COMPLETE",
+      "expected_fits": 3,
+      "source_pin": "cb37cb5eb35d7e55b2773637eebeeb7be37d1387",
+      "per_seed_scheduler_hours": 2.5,
+      "remote_timeout_hours": 11,
+      "completed_fits": 3
+    }
+  ],
+  "full_study_expected_fits": 105,
+  "remaining_jobs_automatically_submitted": false,
+  "verified_completed_fits": 12,
+  "remaining_study_fits": 93,
+  "result_scope": "Recon; neural seed 17 only, CPU seeds 17/29/43",
+  "runtime_evidence": {
+    "gpu_notebook_last_log_seconds": 681.136738901,
+    "gpu_launcher_seconds": 580.0078390449999,
+    "cpu_notebook_last_log_seconds": 372.63069699,
+    "cpu_session_sum_seconds": 319.998997689
+  }
+}

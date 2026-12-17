@@ -4,7 +4,7 @@
 **Review date:** 16 December 2026
 **Implementation update:** 17 December 2026; full proposal scope retained.
 
-**Implemented protocol, 17 December:** the runnable source of truth is [the overnight guide](../OVERNIGHT.md), with a [20-page visual explanation](../visuals/project_walkthrough.pdf). The study adds a size-preserving shuffled-group diagnostic and mask-rate controls: 33 pretraining checkpoints, 96 neural fits and nine Isolation Forest fits. The random-feature control matches each example's hidden-feature count; it is not Bernoulli masking. At 30% masking, columnwise exposure may differ; the 50% ablation also matches marginal exposure in expectation. The actual groups are size statistics, protocol indicators, TCP flags/counts, traffic rate and IP header TTL. Maximum epochs are 30/60 with patience seven; the real-data GPU pilot remains pending. Earlier configuration suggestions below are planning context, not the final settings. No measured model-performance claim is available yet.
+**Implemented protocol, 17 December:** the runnable source of truth is [the experiment plan](../OVERNIGHT.md), with a [20-page visual explanation](../visuals/project_walkthrough.pdf). The study adds a size-preserving shuffled-group diagnostic and mask-rate controls: 33 pretraining checkpoints, 96 neural fits and nine Isolation Forest fits. The random-feature control matches each example's hidden-feature count; it is not Bernoulli masking. At 30% masking, columnwise exposure may differ; the 50% ablation also matches marginal exposure in expectation. The actual groups are size statistics, protocol indicators, TCP flags/counts, traffic rate and IP header TTL. Maximum epochs are 30/60 with patience seven; the first GPU pilot and Recon chunk have completed; see [preliminary evidence](../evidence/README.md). Earlier configuration suggestions below are planning context, not the final settings. The first measured results are preliminary and do not establish superiority across seeds or held-out families.
 **Submission:** 18 December 2026; exact submission time and permitted video duration remain to be confirmed.
 **Status:** Research and proposed experiments. No training results have been produced or inferred in this review.
 
@@ -34,7 +34,7 @@ Held-out historical families are a reproducible proxy for unfamiliar attacks. Th
 
 ## 3. What the literature establishes
 
-The search covered primary papers, proceedings, author repositories, producer dataset pages, and current Ruche documentation. Queries combined open-set/unknown attack detection, masked/contrastive tabular learning, CICIoT2023, leakage, and dataset provenance. Coverage spans foundational work through 16 December 2026. This is a targeted, extensive first review, not an exhaustive systematic review with formal screening counts.
+The search covered primary papers, proceedings, author repositories, producer dataset pages, and official compute-platform documentation. Queries combined open-set/unknown attack detection, masked/contrastive tabular learning, CICIoT2023, leakage, and dataset provenance. Coverage spans foundational work through 16 December 2026. This is a targeted, extensive first review, not an exhaustive systematic review with formal screening counts.
 
 ### Closest work and implications
 
@@ -222,38 +222,13 @@ A positive result would show a practically useful paired gain in held-out recall
 
 A mixed or negative result is still useful if it establishes that a simple supervised/tree method remains competitive, grouping hurts particular traffic, or apparent gains disappear after auditing features. Do not fabricate an improvement to justify the proposal.
 
-## 9. Team of three and the 48-hour schedule
+## 9. Implementation and collaboration context
 
-Assignments below are provisional because individual expertise is unknown. Every person owns implementation and evidence; writing is shared.
+The current implementation, verified data counts and source pins are in [project context](../PROJECT_CONTEXT.md). Use the [team handoff](../TEAM_HANDOFF.md) to choose an optional contribution, the [CLI guide](../KAGGLE_CLI.md) for execution and [next steps](../NEXT_STEPS.md) for the results-to-report sequence. Earlier ownership tables and initial infrastructure-discovery instructions have been replaced by those current documents.
 
-| Person | Primary ownership | Concrete deliverables | Review partner |
-|---|---|---|---|
-| **Abid Ahmed Reda** | Data/protocol and HPC orchestration | Acquisition manifest, schema/family audit, preprocessing, split/leakage checks, Isolation Forest baseline, Ruche job launch/monitoring. | Julian verifies exclusions and metric populations. |
-| **Joris Ayivi Togbassa** | Neural methods | Supervised MLP, independent/grouped masking, decoder losses, fine-tuning, checkpoints and model configurations. | Abid checks loader compatibility and feature groups. |
-| **Julian Saiani** | Evaluation and evidence | Prototype/softmax/energy scoring, calibration, per-family metrics, result tables/plots, report integration and video assembly. | Joris verifies model outputs and inference settings. |
+## 10. Compute strategy
 
-Shared first hour: agree on the label map, score direction, split names, feature schema, run IDs and the exact model-output interface. Data owner exports a tiny fixture immediately so neural/evaluation development can proceed before the large download. Each person should understand the other two components well enough to explain them in the video.
-
-| Elapsed time | Abid | Joris | Julian | Shared acceptance gate |
-|---|---|---|---|---|
-| 0–2 h | Inspect Ruche/access; fetch small CSV sample; verify source/schema. | Build MLP and masked-AE skeleton against fixture. | Define calibration/metrics and draft report structure. | Original CICIoT2023 CSV route confirmed; shared schema and interfaces fixed. |
-| 2–6 h | Deduplicate; freeze family map and split manifest; prepare capped data. | Train pilot; demonstrate loss decreases and inference saves outputs. | Implement score fitting, threshold and output tables on pilot predictions. | Full data→training→calibration→test smoke run; no unknown exposure. |
-| 6–12 h | Run Isolation Forest; record provenance/counts and job timing. | Run B1/B2/B3 on first holdout; resolve numerical issues. | Review known-validation behavior, cost and leakage checks; prepare plotting. | Compute measured runtime estimate; freeze core configurations. |
-| 12–24 h | Launch/monitor paired independent jobs; keep logs. | Complete holdouts, all label budgets and seeds. | Maintain tables from completed runs; write methods/related work. | Main matrix completed or remaining jobs scheduled using measured throughput. |
-| 24–32 h | Verify manifests/hashes and rerun failed jobs. | Run redundancy/mask-rate ablations and finish missing main runs. | Produce final per-family curves, detector ablations, error analysis, macro-F1 and FPR tables. | Freeze completed results; document any actual missing evidence. |
-| 32–40 h | Write data/protocol and reproducibility instructions. | Write model/loss/ablation discussion and inspect code package. | Integrate five-page CVPR report and video slides. | Every claim traces to a logged run; references compile. |
-| 40–46 h | Reproduce one representative result from documented commands. | Cross-review report, labels, score direction and checkpoints. | Record/edit video using actual plots; all three contribute. | PDF page count, video playback and clean code archive checked. |
-| Final buffer | Shared fixes and submission verification. | Shared fixes and submission verification. | Shared fixes and submission verification. | Leave time for upload errors and the actual cutoff. |
-
-This is an allocation of elapsed work windows, not a recommendation to work continuously without rest. Adjust it to the real submission hour. Use the first 24 hours to secure a complete core result so the final day is not consumed by training.
-
-## 10. Ruche compute strategy
-
-The [official overview](https://mesocentre.pages.centralesupelec.fr/user_doc/ruche/01_cluster_overview/) currently lists V100 32 GB and A100 40 GB nodes, among others. This is cluster inventory, not proof of your account's allocation or current availability. The [job documentation](https://mesocentre.pages.centralesupelec.fr/user_doc/ruche/06_slurm_jobs_management/) uses Slurm and a `gpu` partition in examples. Run discovery commands in `RUCHE_START.md` before launching jobs.
-
-Use **one GPU per compact neural run** and parallelize independent seeds/holdouts with a small array concurrency cap. Distributed training across many GPUs is unnecessary initially. Let Slurm assign devices; preserve its `CUDA_VISIBLE_DEVICES`. CSV parsing, deduplication and data loading may dominate, so preprocess once, store compact arrays/Parquet, and avoid each job reparsing the entire CSV collection. Pick a modest CPU/memory request after measuring the pilot. Do not promise a training duration before the pilot.
-
-The login node is for light inspection and submission. Allocate a compute job for training or GPU checks. Use the provided existing environment if it works; choose installed module versions after `module avail`, rather than spending the project migrating CUDA. The commands in the companion file have not been executed against your account. No SSH login or remote job submission was performed during this review.
+Use the verified Kaggle preparation once, then independent holdout/seed chunks. Two GPU workers run separate neural pipelines; CPU baseline jobs use their own sessions. Measure the first real chunk before allocating the remaining matrix. Preserve saved outputs, frozen source pins and actual device/package evidence. A configured runtime budget is not a measured ETA.
 
 ## 11. Five-page report and video plan
 
@@ -272,12 +247,6 @@ Suggested primary result table: model, held-out family, unknown flag recall, ach
 
 For the eventual video, use an **assumed 6–8 minute** structure until the permitted duration is known: problem and unseen example; evidence from literature; data/split; architecture and group mask; main results; ablation/failure analysis; limitations and conclusion. All three members should explain their contribution. The companion `subject_briefing.tex` is a short subject briefing, not a presentation of results that do not yet exist.
 
-## 12. First actions
+## 12. Current next actions
 
-1. Run the Ruche discovery block and check the exact submission hour/video duration in the course portal.
-2. Obtain a small original CSV sample and inspect schema, label spelling, provenance and suspect features.
-3. Freeze initial feature groups and three contrasting main holdouts; use one holdout for the end-to-end pilot before the full matrix.
-4. Complete one end-to-end supervised MLP run before pretraining; use its output to verify calibration and metric definitions.
-5. Start matched B2/B3 pilots, measure time, then launch the locked experiment matrix.
-
-Supporting files: `references.bib` contains selected citation entries; `reading_matrix.csv` tracks methodological priority; `lecture_notes/` contains page-indexed local extracts; `source_metadata/` holds the small public metadata files actually retrieved. The older one-page proposal remains a proposal and should be reconciled with any experimentally justified scope change before final submission.
+Inspect the already submitted first neural and CPU baseline jobs. Verify their actual completion, populations, losses and metrics. Schedule remaining paired experiments using measured throughput, then produce tables/plots and the five-page report. The supporting references and reading matrix remain available in this directory. The submitted proposal stays unchanged; optional extensions are reported separately from its core benchmark.

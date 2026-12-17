@@ -1,4 +1,4 @@
-"""Expand the accepted study into reproducible stage IDs and dependencies."""
+"""Expand main-study stage dependencies; make_overnight_plan.py includes ablations."""
 import argparse
 from collections import Counter
 import itertools

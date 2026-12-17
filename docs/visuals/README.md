@@ -1,9 +1,7 @@
-# Visual guide
+# Visual working guide
 
-[project_walkthrough.pdf](project_walkthrough.pdf) explains the project in 20 pages with nine vector figures. It covers the data, unseen-family boundary, masks, encoder, reconstruction losses, fine-tuning, prototypes, thresholds, experiments and video story.
+[project_walkthrough.pdf](project_walkthrough.pdf) explains the problem, feature groups, strict unseen-family boundary, masked MLP, label budgets, prototype detection and experiment evidence. It is a working explanation, not the final five-page report.
 
-The guide was built during initial Ruche setup. See [current run status](../RUN_STATUS.md) for the subsequent job submission. No benchmark performance is shown. The embedding illustration is synthetic; mask-rate bars are calculated policy probabilities.
+The guide is updated for the current Kaggle workflow. Read [run status](../RUN_STATUS.md) for the latest dated evidence. Synthetic embedding illustrations are labeled; mask-rate bars show policy probabilities. No unverified benchmark score is plotted.
 
-The guide's original local workspace used a `project/` subdirectory. In this repository, code directories such as `scripts/`, `iotids/` and `hpc/` live at the root, and setup commands are in [SETUP.md](../SETUP.md) and [OVERNIGHT.md](../OVERNIGHT.md).
-
-The editable LaTeX source and vector figures are included. With Tectonic installed, run `tectonic project_walkthrough.tex` from this directory to rebuild it. The final five-page CVPR report will be written after experiments have produced verified results.
+The LaTeX and vector figures are included. Use `tools/build_visual_figures.py` from the repository root to regenerate figures, and run Tectonic against `project_walkthrough.tex` in this directory to rebuild the PDF. The final video/report must use completed-run results and identify any missing experiments.

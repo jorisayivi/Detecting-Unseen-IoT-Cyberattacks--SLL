@@ -1,6 +1,8 @@
-# Working on the project
+# Working together
 
-Use your own GitHub account and commit identity. Fork the repository or create a branch, make a focused change, run the relevant checks and open a pull request explaining what changed and how you checked it.
+Read [project context](docs/PROJECT_CONTEXT.md), [run status](docs/RUN_STATUS.md) and the original [proposal](docs/proposal/proposal.pdf). If using a coding assistant, start with [AGENTS.md](AGENTS.md).
+
+Use your own GitHub identity and a focused branch or fork. Keep existing history and open a PR explaining the behavior, connection to the project and validation. Suggested parallel work is optional; agree on the contribution and interface before long runs.
 
 ```bash
 git switch -c your-name/short-description
@@ -10,19 +12,12 @@ git commit -m "Describe the change"
 git push -u origin your-name/short-description
 ```
 
-For a first look, read the root README, the visual walkthrough and `docs/RUN_STATUS.md`. Check the existing jobs before launching more training.
+Run relevant tests for code changes. Documentation-only changes normally need link/consistency checks. The test corpus is synthetic; do not present fixture metrics as benchmark performance.
 
-## Experiments
+For experiments: use your own authenticated Kaggle account, private shared inputs and a fresh job/output namespace for changed source or settings. Check live status before duplicating jobs. Preserve known-only fitting, frozen test partitions, paired label subsets and checkpoint identities. Resume a submitted run only with its original source pin and configuration.
 
-- Keep the reserved family out of every fitting or selection step, including preprocessing and SSL.
-- Keep labeled record IDs identical across methods within a holdout/seed/budget.
-- Preserve the fixed test partitions. Do not tune settings after reading reserved-family test scores and then call the same scores an untouched evaluation.
-- Use a new `IOT_RUN_ROOT` for changed code or settings. Submitted jobs use a frozen code snapshot; do not edit that snapshot.
-- Record run IDs, source revision, settings, class counts, stopping epochs and failures. Do not replace missing results with estimates.
-- Keep raw data, environments and checkpoints outside Git. Share compact result tables and plots only after checking their provenance.
+Return actual data counts, source/cache identities, stopping epochs, runtime, failures and saved metrics. Never invent missing results or select a method using test scores and report that selection as an untouched evaluation. Optional reviewed-label adaptation must have a separate future-query set.
 
-## Writing and figures
+Keep credentials, data, environments and checkpoints out of Git. Publish compact result tables/figures with provenance. Share proposed instructions with the team; do not send messages or change collaborators/visibility on someone else's behalf without explicit authorization.
 
-State what the data actually establish. Use measured counts rather than the initial capacity scan. Distinguish synthetic test fixtures from benchmark results, calibration rejection from total alerts, and hash-disjoint evaluation from independent captures.
-
-The one-page proposal defines the core scope. The final report has a five-page body in the CVPR template, excluding references. The working visual PDF explains the approach; update the results presentation only when real experiments have completed.
+Final artifacts are the five-page CVPR-format report excluding references, code and results video. Each member reviews the conclusions and understands both the representation and its evaluation.

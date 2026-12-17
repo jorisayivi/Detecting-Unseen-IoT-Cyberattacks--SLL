@@ -25,7 +25,7 @@ Abid Ahmed Reda \quad Joris Ayivi Togbassa \quad Julian Saiani
 \key{The central question}\par
 Can learning to reconstruct meaningful groups of traffic features improve rejection of attack families that the model has never trained on, especially with few labeled training records?
 
-\textbf{How to read this guide.} Diagrams explain the implemented pipeline. Synthetic illustrations are marked. At build time, ingestion was running on Ruche; real model training and benchmark performance were still pending. This is an internal explanation, not the final five-page CVPR report.
+\textbf{How to read this guide.} Diagrams explain the implemented pipeline. Synthetic illustrations are marked. The complete prepared dataset is verified on Kaggle; the first nine neural fits and three CPU baseline seeds are verified. The full experiment matrix remains pending. This is an internal explanation, not the final five-page CVPR report.
 
 \slide{1. What problem are we actually solving?}
 \cols{\key{A closed classifier always chooses a familiar label.}\par
@@ -41,7 +41,7 @@ A conventional monitor may label an unfamiliar behavior as a familiar attack or 
 \slide{2. The data: many rows, only 37 retained inputs}
 \fig{features}{.79}
 \textbf{Actual release.} A pinned public mirror provides 309 CSVs, about 8.92 GB. Its 39 numeric columns differ from common 46-feature copies. Folder names supply labels. We exclude \texttt{IAT} and \texttt{Number}; \texttt{Weight} is absent. The resulting five groups cover 37 columns exactly once.
-\par\textbf{Scope of evidence.} The first 2,000 rows of every file passed the schema audit. Job 3108713's initial scan allocated capacity for 46,649,056 rows; final validated and deduplicated counts are not available yet.
+\par\textbf{Scope of evidence.} All 309 files were audited. Full preparation retained 14,830,486 unique, family-consistent records from 46,649,056 source rows. All eight saved arrays passed integrity checks.
 \par\textbf{Important semantics.} Aggregated flags and protocol indicators can be fractions, such as 0.5. IP header TTL is not elapsed time. We use typed losses rather than pretending every column is a continuous measurement.
 
 \slide{3. Preparation protects the experiment before learning}
@@ -146,7 +146,7 @@ One vs three prototypes & Detector geometry & Is gain due to representation or a
 \textbf{Contribution we can defend.} A domain-specific adaptation with matched-count controls, label-scarcity experiments, group diagnostics and leakage-aware unseen-family evaluation. Masked tabular learning and prototype rejection already exist; we do not claim to have invented them.
 \par\textbf{Predeclared question, not a promised result.} Group masking may help, hurt, or help only in some settings. Any conclusion must follow the held-out-family results and their controls.
 
-\slide{13. All the runs being prepared for tonight}
+\slide{13. The planned experiment matrix}
 \fig{jobs}{.79}
 \cols{\key{Main study}\par
 Three holdouts, three seeds, three labeled fractions.\par
@@ -159,7 +159,7 @@ Shuffled groups: 3 pretrains and 3 fits.\par
 Totals: \textbf{33 pretrains, 96 neural fits, 9 CPU fits}.\par
 One/three prototypes, softmax and energy reuse each neural fit.
 }
-\par\textbf{Execution is not guaranteed overnight.} Four GPUs run concurrently by default. A pilot checks the GPU path first. Queues, actual throughput and early stopping determine when all 60 GPU pipelines finish; the collector explicitly lists missing fits.
+\par\textbf{Execution on Kaggle.} Each GPU chunk uses two independent workers and a nine-hour scheduling budget. A pilot checks the GPU path first. The first nine-fit chunk is complete; the rest of the matrix is not automatically queued. Actual throughput and stopping determine completion.
 
 \slide{14. What would make this a successful project?}
 \cols{\key{Scientific evidence}\par
@@ -179,15 +179,15 @@ Per-family rejection, confusion matrices, mean and sample SD across three seeds,
 
 \slide{15. What has actually been done so far?}
 \cols{\key{Completed and checked}\par
-Dataset metadata pinned; all 309 downloads reported complete on Ruche.\par
-All-file bounded schema audit passed.\par
-V100 32 GB diagnostic passed a CUDA matrix operation.\par
-Preparation, caches, models, training, calibration, evaluation, collection and scheduler scripts implemented.\par
-12 local tests passed, including synthetic training of all five paths. Mock scheduler checks passed.
+Pinned source downloaded and prepared on Kaggle: 14,830,486 retained unique records.\par
+Full saved arrays verified by shape, dtype and byte length.\par
+37 retained inputs; known-only fitting is implemented.\par
+Preparation, models, calibration, evaluation, collection and CLI submission are implemented.\par
+19 local synthetic tests passed, including a nine-fit child-worker chunk.
 }{\key{Still awaiting real evidence}\par
-Full preparation is running as job 3108713. Final class counts, duplicates and conflicts are pending.\par
-The real-data GPU pilot and main training have not run at guide build time.\par
-No benchmark AUROC, F1 or superiority claim is available.\par
+The first nine neural fits and three CPU fits are verified. Ninety-three planned fits remain.\par
+Review actual pilot/worker logs, completion summaries and missing fits before drawing conclusions.\par
+Only Recon with one neural seed is available. Broader superiority is not established.\par
 The final five-page report and video must use the real results collected after the jobs run.
 }
 \vspace{10pt}
@@ -210,9 +210,9 @@ Completion JSON / aggregate CSV & Distinguish missing runs from results; show se
 
 \slide{17. How the three of us can turn runs into a report}
 \cols{\key{Suggested ownership}\par
-\textbf{Abid:} Ruche execution, data audit, masks/encoder, compute logs. Explain how reserved data stays excluded.\par
-\textbf{Joris:} baselines, detector checks, calibration, metrics and confusion matrices. Explain benign error tradeoffs.\par
-\textbf{Julian:} group/mask/prototype ablations, figures and video assembly. Explain what the controls say about the hypothesis.
+\textbf{Abid:} core execution, data audit, masks/encoder and results integration. Explain how reserved data stays excluded.\par
+\textbf{Joris, optional:} group unfamiliar alerts and select representative examples for analyst review.\par
+\textbf{Julian, optional:} add reviewed-label prototype updates and test recognition on disjoint future records.
 }{\key{Five-page CVPR report allocation}\par
 Page 1: problem, motivation, related work, contribution.\par
 Page 2: dataset, split protocol and audit.\par
@@ -253,5 +253,5 @@ Limited classifier labels do not imply annotation-free dataset construction.\par
 Three seeds describe variation; they do not establish universal significance or generalization to another dataset.
 }
 \vspace{10pt}
-Full literature matrix, BibTeX and lecture mapping are in \texttt{literature\_review/}. Exact commands, scheduler settings and result locations are in \texttt{project/OVERNIGHT.md}. All model-performance claims remain pending actual completed experiments.
+Literature and BibTeX are in \texttt{docs/literature/}. Read \texttt{AGENTS.md}, \texttt{docs/PROJECT\_CONTEXT.md} and the dated run status before editing or submitting jobs. First Recon evidence is in \texttt{docs/evidence/}; broader claims require the remaining experiments.
 \end{document}

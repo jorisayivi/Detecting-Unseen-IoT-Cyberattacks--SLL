@@ -1,6 +1,6 @@
 # Complementary component: discover unfamiliar patterns and learn from analyst feedback
 
-Latest direction from the team: Joris and Julian should extend the detector with a useful downstream capability, rather than own a competing pretraining method. This brief supersedes the contrastive-learning assignment. Joris's Kaggle username is `jorisayivi`; Julian's is still needed for private input access. No invitations or emails have been sent automatically.
+Optional recommendation for Joris and Julian: extend the detector with alert organization and learning from analyst feedback. They may accept, adapt or decline this idea and choose another relevant contribution. It is not a mandatory assignment or a requirement of the submitted proposal. Joris's Kaggle username is `jorisayivi`; Julian's is still needed for private input access. No invitations or emails have been sent automatically.
 
 ## The complete system
 
@@ -15,9 +15,9 @@ This direction is related to [open world recognition](https://openaccess.thecvf.
 
 ## What is actually implemented and running
 
-Isolation Forest, a supervised MLP, random-mask reconstruction pretraining, semantic-group reconstruction pretraining, fine-tuning, prototypes and threshold calibration are implemented. Synthetic checks passed. No real-data model scores have been verified.
+Isolation Forest, a supervised MLP, random-mask reconstruction pretraining, semantic-group reconstruction pretraining, fine-tuning, prototypes and threshold calibration are implemented. Synthetic checks passed. The first twelve real-data fits are verified; their results are preliminary.
 
-The Kaggle CPU preparation `redaabid/iot-prepare-cli/1` has completed and all eight saved arrays passed shape/dtype/byte-length verification. The controller submitted `redaabid/iot-main-recon-s17`, observed RUNNING, and the CPU-only `redaabid/iot-baseline-recon` was separately submitted and observed RUNNING. The original browser preparation receipts are available but its saved feature matrix is missing, so that older version is not a valid training input. No completed model scores have been verified yet.
+The Kaggle CPU preparation `redaabid/iot-prepare-cli/1` has completed and all eight saved arrays passed shape/dtype/byte-length verification. The controller submitted `redaabid/iot-main-recon-s17`, and the CPU-only `redaabid/iot-baseline-recon` was separately submitted. Both are now COMPLETE with all twelve expected fits verified. The original browser preparation receipts are available but its saved feature matrix is missing, so that older version is not a valid training input. The first [source-linked results](evidence/README.md) are available; broader seed/family comparisons remain pending.
 
 The first GPU chunk performs two SSL pretraining stages and nine downstream training fits: supervised MLP, random-mask SSL and group-mask SSL, each at 1%, 10% and 100% labels. Recon is excluded from every training/development stage. Isolation Forest is a separate CPU job; it is not secretly using GPU training. The entire predeclared core study contains 105 evaluated fits. Discovery/adaptation metrics are a separate component and must not be mixed into those counts or called zero-shot results.
 
