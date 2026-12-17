@@ -18,7 +18,7 @@ The output is **benign**, a **known attack family**, or an **unknown suspicious 
 - [Literature review](docs/literature/REVIEW_AND_48H_PLAN.md), [reading matrix](docs/literature/reading_matrix.csv) and [BibTeX](docs/literature/references.bib).
 - [Accepted one-page proposal](docs/proposal/proposal.pdf).
 
-**Status on 17 December 2026:** the pipeline is implemented and 17 local tests pass, including synthetic training of all five model paths and a nine-fit Kaggle-launcher chunk. Dataset acquisition, the bounded schema audit and the V100 GPU diagnostic passed on Ruche before access became unavailable. The original overnight study was submitted, but its completion has not been verified. There are no benchmark scores to report at this stage. Check [run status](docs/RUN_STATUS.md) before launching more jobs.
+**Status on 17 December 2026:** the pipeline is implemented and 19 local tests pass, including synthetic training of all five model paths and a nine-fit Kaggle-launcher chunk. Dataset acquisition, the bounded schema audit and the V100 GPU diagnostic passed on Ruche before access became unavailable. The original overnight study was submitted, but its completion has not been verified. There are no benchmark scores to report at this stage. Check [run status](docs/RUN_STATUS.md) before launching more jobs.
 
 Ruche access subsequently became unavailable following a security incident reported to the team. The Kaggle migration preserves the original experiment matrix and dataset protocol. Its actual GPU execution and results are still pending.
 

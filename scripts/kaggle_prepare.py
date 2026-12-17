@@ -11,6 +11,18 @@ import sys
 ROOT = Path(__file__).resolve().parents[1]
 
 
+def source_revision(root=ROOT):
+    """Read the pinned revision from a notebook bundle or a normal Git checkout."""
+    marker = Path(root)/'SOURCE_REVISION'
+    if marker.exists():
+        revision = marker.read_text().strip()
+    else:
+        revision = subprocess.check_output(['git','-C',str(root),'rev-parse','HEAD'],text=True).strip()
+    if len(revision) != 40 or any(c not in '0123456789abcdef' for c in revision):
+        raise ValueError('Invalid source revision')
+    return revision
+
+
 def size_bytes(directory):
     return sum(p.stat().st_size for p in Path(directory).rglob('*') if p.is_file())
 
@@ -67,7 +79,7 @@ def main(args):
         run('prepare_data.py','--data',raw,'--output',prepared)
     shutil.copyfile(scratch/'schema_audit.json',prepared/'schema_audit.json')
     shutil.copyfile(raw/'download_receipt.json',prepared/'download_receipt.json')
-    revision=subprocess.check_output(['git','-C',str(ROOT),'rev-parse','HEAD'],text=True).strip()
+    revision=source_revision()
     manifest=publish(prepared,output,revision)
     print(json.dumps(manifest,indent=2),flush=True)
     print('Preparation complete. Save this notebook version and attach its output to the GPU notebook.',flush=True)

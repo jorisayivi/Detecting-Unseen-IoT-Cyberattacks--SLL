@@ -1,9 +1,12 @@
-"""Generate standard notebooks pinned to an explicit published code commit."""
+"""Generate self-contained notebooks with source from an explicit Git commit."""
 import argparse
+import base64
 import hashlib
+import io
 import json
 from pathlib import Path
 import subprocess
+import zipfile
 
 ROOT=Path(__file__).resolve().parents[1]
 
@@ -19,24 +22,53 @@ def write(name,cells):
         nbformat=4,nbformat_minor=5),indent=2)+'\n',encoding='utf-8')
 
 
-def build(revision):
-    if len(revision)!=40 or any(c not in '0123456789abcdef' for c in revision):
-        raise ValueError('Supply a full Git commit hash')
-    bootstrap=f'''
+def source_bundle(revision):
+    # Git archive includes only tracked source, never credentials or local data.
+    archived = subprocess.check_output(['git','-C',str(ROOT),'archive','--format=zip',revision,
+        'iotids','scripts','configs','tests','tools','requirements-common.txt'])
+    result = io.BytesIO()
+    with zipfile.ZipFile(io.BytesIO(archived)) as original, zipfile.ZipFile(result,'w',zipfile.ZIP_DEFLATED) as output:
+        for name in sorted(original.namelist()):
+            if not name.endswith('/'):
+                output.writestr(zipfile.ZipInfo(name,date_time=(2026,1,1,0,0,0)),original.read(name),
+                                compress_type=zipfile.ZIP_DEFLATED)
+        output.writestr(zipfile.ZipInfo('SOURCE_REVISION',date_time=(2026,1,1,0,0,0)),revision+'\n')
+    return result.getvalue()
+
+
+def bootstrap_cell(revision, bundle):
+    digest = hashlib.sha256(bundle).hexdigest()
+    encoded = base64.b64encode(bundle).decode('ascii')
+    return f'''
 from pathlib import Path
-import json, os, shutil, subprocess, sys
+import base64, hashlib, io, json, os, shutil, subprocess, sys, zipfile
 
 CODE_REVISION = "{revision}"
-CODE = Path("/kaggle/temp/unseen-iot-code")
+BUNDLE_SHA256 = "{digest}"
+CODE = Path("/kaggle/temp/unseen-iot-code-" + CODE_REVISION[:12])
 CODE.parent.mkdir(parents=True, exist_ok=True)
-if not (CODE / ".git").exists():
-    subprocess.run(["git", "clone", "--quiet", "https://github.com/jorisayivi/Detecting-Unseen-IoT-Cyberattacks--SLL.git", str(CODE)], check=True)
-subprocess.run(["git", "-C", str(CODE), "checkout", "--quiet", "--detach", CODE_REVISION], check=True)
-print("Code:", subprocess.check_output(["git", "-C", str(CODE), "rev-parse", "HEAD"], text=True).strip())
+# Compressed project source is embedded here; no GitHub login is needed.
+bundle = base64.b64decode("{encoded}")
+if hashlib.sha256(bundle).hexdigest() != BUNDLE_SHA256:
+    raise RuntimeError("Embedded source checksum failed")
+with zipfile.ZipFile(io.BytesIO(bundle)) as archive:
+    for member in archive.infolist():
+        target = (CODE / member.filename).resolve()
+        if not target.is_relative_to(CODE.resolve()):
+            raise ValueError("Invalid source archive path")
+    archive.extractall(CODE)
+assert (CODE / "SOURCE_REVISION").read_text().strip() == CODE_REVISION
+print("Code:", CODE_REVISION, "(embedded source verified; no GitHub login required)")
 
 def run_script(name, *arguments):
     subprocess.run([sys.executable, str(CODE / "scripts" / name), *map(str, arguments)], check=True)
 '''
+
+
+def build(revision):
+    if len(revision)!=40 or any(c not in '0123456789abcdef' for c in revision):
+        raise ValueError('Supply a full Git commit hash')
+    bootstrap=bootstrap_cell(revision,source_bundle(revision))
     diagnostics='''
 import platform, shutil
 from pathlib import Path

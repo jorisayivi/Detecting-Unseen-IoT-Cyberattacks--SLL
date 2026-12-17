@@ -16,7 +16,9 @@ In the GPU confirmation popup, click **Cancel**. The first notebook prepares dat
 6. The long cell is labeled. Instead of first running it interactively, select **Save Version -> Save & Run All**. This runs the notebook from a clean session and saves the output when successful.
 7. Wait for the version to finish. Its output should contain `prepared_v1/_SUCCESS`, `metadata.json`, `platform_manifest.json` and the prepared arrays.
 
-The notebook clones code from GitHub and downloads all 309 CSVs directly to Kaggle, about 8.92 GB. No dataset upload from the laptop is necessary. Raw CSVs and temporary ingestion arrays stay under `/kaggle/temp`; only final prepared arrays are saved under `/kaggle/working`.
+The notebooks include a compressed copy of the tracked project source from a fixed commit and verify its SHA-256 before extraction. No GitHub login, token, code upload or repository visibility change is needed. Internet access is still required to download all 309 CSVs directly to Kaggle, about 8.92 GB. No dataset upload from the laptop is necessary. Raw CSVs and temporary ingestion arrays stay under `/kaggle/temp`; only final prepared arrays are saved under `/kaggle/working`.
+
+If an older imported notebook fails with `could not read Username for 'https://github.com'`, import the current notebook through **File -> Import Notebook -> Upload**. That failure occurs before dataset preparation starts. The current notebooks load embedded code instead of cloning the private repository.
 
 The full build checks for about 43 GB of temporary free disk. Saved prepared output is checked against an 18.5 GB safety budget. Kaggle documents a 20 GB saved-output allowance. If the temporary disk is smaller, stop at the capacity error and inspect the actual storage; do not silently switch datasets or truncate records.
 

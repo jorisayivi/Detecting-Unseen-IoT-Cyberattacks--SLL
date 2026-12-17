@@ -7,6 +7,7 @@ from pathlib import Path
 import tempfile
 import time
 import unittest
+import zipfile
 from unittest.mock import patch
 
 import test_data_integrity as fixtures
@@ -15,9 +16,45 @@ from test_data_integrity import module_from_file,ROOT
 prepare=module_from_file('kaggle_preparation',ROOT/'scripts/kaggle_prepare.py')
 session=module_from_file('kaggle_session',ROOT/'scripts/kaggle_session.py')
 merge=module_from_file('kaggle_merge',ROOT/'scripts/merge_kaggle_results.py')
+builder=module_from_file('kaggle_notebook_builder',ROOT/'tools/build_kaggle_notebooks.py')
 
 
 class KaggleTests(unittest.TestCase):
+    def test_embedded_bootstrap_runs_without_network_and_checks_paths(self):
+        revision='a'*40
+        with tempfile.TemporaryDirectory() as temp:
+            root=Path(temp)/'code'
+            archived=io.BytesIO()
+            with zipfile.ZipFile(archived,'w') as output:
+                output.writestr('scripts/example.py','print("fixture")\n')
+            with patch.object(builder.subprocess,'check_output',return_value=archived.getvalue()):
+                bundle=builder.source_bundle(revision)
+            def bootstrap(value):
+                return builder.bootstrap_cell(revision,value).replace(
+                    'CODE = Path("/kaggle/temp/unseen-iot-code-" + CODE_REVISION[:12])',
+                    'CODE = Path('+repr(str(root))+')')
+            with patch.object(builder.subprocess,'run') as mocked,contextlib.redirect_stdout(io.StringIO()):
+                exec(bootstrap(bundle),{})
+                mocked.assert_not_called()
+            self.assertTrue((root/'scripts/example.py').exists())
+            self.assertEqual(prepare.source_revision(root),revision)
+            self.assertFalse((root/'.git').exists())
+            malicious=io.BytesIO()
+            with zipfile.ZipFile(malicious,'w') as output:
+                output.writestr('../escape.txt','invalid')
+            with self.assertRaises(ValueError):exec(bootstrap(malicious.getvalue()),{})
+            self.assertFalse((Path(temp)/'escape.txt').exists())
+
+    def test_embedded_source_revision_does_not_require_git(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root=Path(temp);revision='a'*40
+            (root/'SOURCE_REVISION').write_text(revision+'\n')
+            with patch.object(prepare.subprocess,'check_output') as mocked:
+                self.assertEqual(prepare.source_revision(root),revision)
+                mocked.assert_not_called()
+            (root/'SOURCE_REVISION').write_text('invalid')
+            with self.assertRaises(ValueError):prepare.source_revision(root)
+
     def test_chunk_plan_preserves_the_full_study(self):
         jobs=[]
         for holdout in ['Recon','Web','Mirai']:
