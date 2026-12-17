@@ -1,5 +1,7 @@
 # First verified results: Recon held out
 
+Read the [interpretation and one-page visual](ANALYSIS.md) for the distinction between promising ranking results and weak practical-threshold recall. The later [completion batches](../RUN_STATUS.md) are separate from this frozen first-result record.
+
 These are preliminary real-data results, not a completed study. Nine neural fits for seed 17 and three Isolation Forest seeds passed remote success-marker, summary, source-identity and cache-fingerprint checks. Pilots and synthetic fixtures are excluded. The remaining 93 evaluated fits are not supplied by this result set.
 
 The neural detector shown below is the predeclared one-prototype score. Entries are fractions, not percentages. Isolation Forest has no known-family classifier, so classifier metrics are not applicable. The complete detector metrics and source-linked identities are in [first_recon.json](first_recon.json).

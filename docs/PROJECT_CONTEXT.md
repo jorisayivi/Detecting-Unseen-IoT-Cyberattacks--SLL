@@ -60,9 +60,11 @@ An unknown score does not identify a real exploit or prove maliciousness. Neares
 
 ## What has run and what has not
 
-The implementation passed 19 local synthetic tests, including real child-process training of a nine-fit fixture. Kaggle full-data preparation has completed and its saved arrays are verified.
+The implementation passed 21 local synthetic tests, including real child-process training of a nine-fit fixture and two exact-completion-schedule checks. Kaggle full-data preparation has completed and its saved arrays are verified.
 
-The first GPU job (`redaabid/iot-main-recon-s17`) and the CPU baseline (`redaabid/iot-baseline-recon`) were submitted as version 1 and are COMPLETE. The GPU chunk has two SSL pretrains and nine downstream fits. The CPU chunk has three seeds. Their completion, success markers, metric files and source/cache identities are now verified: nine neural fits and three CPU fits, 12 of 105. The rest of the full matrix has not been queued automatically. See [first evidence](evidence/README.md).
+The first GPU job (`redaabid/iot-main-recon-s17`) and the CPU baseline (`redaabid/iot-baseline-recon`) were submitted as version 1 and are COMPLETE. The GPU chunk has two SSL pretrains and nine downstream fits. The CPU chunk has three seeds. Their completion, success markers, metric files and source/cache identities are verified: nine neural fits and three CPU fits, 12 of 105. See [first evidence](evidence/README.md) and [interpretation](evidence/ANALYSIS.md).
+
+On 17 December at about 16:13 UTC, all 93 missing fits were submitted as three saved version-1 jobs under `redaabid`: `iot-core-recon-completion` (33 fits), `iot-core-web-mirai` (54), and `iot-baselines-web-mirai` (6). All three reached RUNNING. They use the original frozen source `cb37cb5...`, not the newer default notebook bundle. Scheduling is inside the saved notebooks, so there is no local controller to keep alive. Do not duplicate these chunks; query live status and verify saved summaries after completion.
 
 The dated [status snapshot](RUN_STATUS.md) and official CLI are the way to check current progress. A Kaggle status of COMPLETE is insufficient by itself: inspect `session_summary.json`, successful stages, missing fits and failures.
 
@@ -80,4 +82,4 @@ Notebook generation uses two commits: first commit source, build notebooks embed
 
 For discovery/adaptation, combine all rejected discovery records, including false alarms; do not filter by true unknown labels. Keep reviewed discovery examples disjoint from future-query records. After labels are supplied, results are few-shot adaptation, not zero-shot unknown detection.
 
-The final report is five CVPR-format pages excluding references, plus code and a results video. Deadline: 18 December 2026; exact cutoff hour and video duration need confirmation. The visual working guide is not the final report. Next: verify first metrics, schedule missing matrix chunks using measured throughput, make plots/ablations and write only claims supported by completed runs.
+The final report is five CVPR-format pages excluding references, plus code and a results video. Deadline: 18 December 2026; exact cutoff hour and video duration need confirmation. The visual working guide is not the final report. Next: verify completion batches, merge the five saved result jobs, examine seed/holdout consistency and ablations, then write only claims supported by completed runs. No extra model architecture is required before this core evidence is analyzed.

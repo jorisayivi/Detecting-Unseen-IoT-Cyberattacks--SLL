@@ -1,5 +1,5 @@
 {
-  "snapshot_utc": "2026-12-17T15:53:05.462322+00:00",
+  "snapshot_utc": "2026-12-17T16:18:29.832406+00:00",
   "benchmark_results_verified": true,
   "prepared": {
     "reference": "redaabid/iot-prepare-cli/1",
@@ -30,17 +30,154 @@
       "per_seed_scheduler_hours": 2.5,
       "remote_timeout_hours": 11,
       "completed_fits": 3
+    },
+    {
+      "reference": "redaabid/iot-core-recon-completion",
+      "version": 1,
+      "last_status": "RUNNING",
+      "expected_fits": 33,
+      "completed_fits": null,
+      "source_pin": "cb37cb5eb35d7e55b2773637eebeeb7be37d1387",
+      "scheduler_batch_hours": 9,
+      "remote_timeout_hours": 11,
+      "submitted_utc": "2026-12-17T16:12:50.583117+00:00",
+      "chunks": [
+        [
+          "Recon",
+          29,
+          "main"
+        ],
+        [
+          "Recon",
+          43,
+          "main"
+        ],
+        [
+          "Recon",
+          17,
+          "ablations"
+        ],
+        [
+          "Recon",
+          29,
+          "ablations"
+        ],
+        [
+          "Recon",
+          43,
+          "ablations"
+        ]
+      ],
+      "notebook_sha256": "8926c65bef55987623c28b92027c1d9f4aead514dcdac55e0dbaa5e6d3204772"
+    },
+    {
+      "reference": "redaabid/iot-core-web-mirai",
+      "version": 1,
+      "last_status": "RUNNING",
+      "expected_fits": 54,
+      "completed_fits": null,
+      "source_pin": "cb37cb5eb35d7e55b2773637eebeeb7be37d1387",
+      "scheduler_batch_hours": 9,
+      "remote_timeout_hours": 11,
+      "submitted_utc": "2026-12-17T16:12:53.694729+00:00",
+      "chunks": [
+        [
+          "Web",
+          17,
+          "main"
+        ],
+        [
+          "Web",
+          29,
+          "main"
+        ],
+        [
+          "Web",
+          43,
+          "main"
+        ],
+        [
+          "Mirai",
+          17,
+          "main"
+        ],
+        [
+          "Mirai",
+          29,
+          "main"
+        ],
+        [
+          "Mirai",
+          43,
+          "main"
+        ]
+      ],
+      "notebook_sha256": "5ed4ebe619c2dcd80b3a51bf51a4dd5517af6fe37339f7606a4b36d7607d60f0"
+    },
+    {
+      "reference": "redaabid/iot-baselines-web-mirai",
+      "version": 1,
+      "last_status": "RUNNING",
+      "expected_fits": 6,
+      "completed_fits": null,
+      "source_pin": "cb37cb5eb35d7e55b2773637eebeeb7be37d1387",
+      "scheduler_batch_hours": 9,
+      "remote_timeout_hours": 11,
+      "submitted_utc": "2026-12-17T16:12:56.325184+00:00",
+      "chunks": [
+        [
+          "Web",
+          17,
+          "baseline"
+        ],
+        [
+          "Web",
+          29,
+          "baseline"
+        ],
+        [
+          "Web",
+          43,
+          "baseline"
+        ],
+        [
+          "Mirai",
+          17,
+          "baseline"
+        ],
+        [
+          "Mirai",
+          29,
+          "baseline"
+        ],
+        [
+          "Mirai",
+          43,
+          "baseline"
+        ]
+      ],
+      "notebook_sha256": "3699a464dd0b3baf48dc5c853f1a832a840ab63d968fbd0992ed6f27905a15f3"
     }
   ],
   "full_study_expected_fits": 105,
-  "remaining_jobs_automatically_submitted": false,
+  "remaining_jobs_automatically_submitted": true,
   "verified_completed_fits": 12,
   "remaining_study_fits": 93,
-  "result_scope": "Recon; neural seed 17 only, CPU seeds 17/29/43",
+  "result_scope": "Verified: Recon neural seed 17 and CPU seeds 17/29/43. All remaining fits submitted; completion must be verified.",
   "runtime_evidence": {
     "gpu_notebook_last_log_seconds": 681.136738901,
     "gpu_launcher_seconds": 580.0078390449999,
     "cpu_notebook_last_log_seconds": 372.63069699,
     "cpu_session_sum_seconds": 319.998997689
-  }
+  },
+  "submitted_study_fits": 105,
+  "local_tests_passed": 21,
+  "local_controller_required": false,
+  "result_sources": [
+    "redaabid/iot-main-recon-s17/1",
+    "redaabid/iot-baseline-recon/1",
+    "redaabid/iot-core-recon-completion/1",
+    "redaabid/iot-core-web-mirai/1",
+    "redaabid/iot-baselines-web-mirai/1"
+  ]
 }

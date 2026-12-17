@@ -7,9 +7,9 @@ Read `README.md`, `docs/PROJECT_CONTEXT.md`, `docs/RUN_STATUS.md` and the user's
 - Kaggle is the execution platform. Use the official CLI with the current member's account, or the self-contained notebooks.
 - Preparation is complete at `redaabid/iot-prepare-cli/1`; verify private input access before submitting dependent jobs. Do not download or prepare the full corpus again by default.
 - The status document is a dated snapshot. Query live job status before submitting duplicates or claiming results.
-- The first neural and CPU baseline jobs completed with 12 verified real fits. Read `docs/evidence/` before claiming results. Only these two jobs were automated; 93 planned fits remain unsubmitted.
+- The first neural and CPU baseline jobs completed with 12 verified real fits. Read `docs/evidence/` before claiming results. All 93 remaining fits were submitted in three saved completion batches; check `configs/run_registry.json` and live status before submitting anything else.
 - Running jobs embed commit `cb37cb5eb35d7e55b2773637eebeeb7be37d1387`. Changing this checkout does not change them. Existing checkpoint identity checks must not be bypassed to resume with changed code.
-- The local CPU-to-GPU handoff has finished. Submitted remote jobs do not require the laptop to stay on. Inspecting/submitting further jobs does require a connected local terminal.
+- The local CPU-to-GPU handoff has finished. Completion batches schedule every remaining chunk remotely; the laptop does not need to stay on. Fetching results and starting the final collector require a connected terminal.
 
 ## Scientific boundaries
 
@@ -34,6 +34,8 @@ Read `README.md`, `docs/PROJECT_CONTEXT.md`, `docs/RUN_STATUS.md` and the user's
 ## Checks and deliverables
 
 Run `python -m unittest discover -s tests -v` for changes to the data/model/training/execution paths, using a compatible PyTorch environment. Tests are synthetic and require no real corpus or GPU. For documentation-only changes, check links and consistency; do not rerun expensive model tests without a reason.
+
+There are now 21 passing local tests: the original 19 plus two completion-schedule checks. The completion builder retains the original `cb37cb5...` source bundle; do not substitute regenerated notebooks with a different training hash midway through this comparison. Its three batches cover 33 + 54 + 6 fits, exactly the complement of the first 12.
 
 Validate generated notebook syntax/schema and job metadata before submission. Do not install a different GPU PyTorch build into a working Kaggle image merely to match a local environment.
 

@@ -27,7 +27,9 @@ Two version-1 jobs are **COMPLETE**, with all expected fits and source/cache ide
 - [`redaabid/iot-main-recon-s17`](https://www.kaggle.com/code/redaabid/iot-main-recon-s17): two SSL pretraining stages and nine downstream neural fits.
 - [`redaabid/iot-baseline-recon`](https://www.kaggle.com/code/redaabid/iot-baseline-recon): three CPU Isolation Forest fits, seeds 17, 29 and 43.
 
-**First real results are available:** nine neural fits for Recon/seed 17 and three Isolation Forest seeds, **12 of the planned 105 fits**. The GPU notebook took about 11.4 minutes; the CPU baseline took about 6.2 minutes. Read the [preliminary evidence and limitations](docs/evidence/README.md). The 19 local tests separately use synthetic fixtures. The remaining 93 fits have not been submitted automatically. See the dated [status snapshot](docs/RUN_STATUS.md); this README is not a live dashboard.
+**First real results are available:** nine neural fits for Recon/seed 17 and three Isolation Forest seeds, **12 of the planned 105 fits**. The GPU notebook took about 11.4 minutes; the CPU baseline took about 6.2 minutes. Group masks improve primary AUROC in this first comparison, but strict-threshold recall and total benign alerts remain limitations. Read the [analysis and visual](docs/evidence/ANALYSIS.md) and [verified metrics](docs/evidence/README.md).
+
+**All 93 remaining fits have now been submitted**, using the original training source, in three saved jobs: `iot-core-recon-completion` (33), `iot-core-web-mirai` (54), and `iot-baselines-web-mirai` (6). Each schedules its own chunks remotely. The laptop can be off while they run. Submission is not a completed result; check the dated [status snapshot](docs/RUN_STATUS.md) and official CLI. The 21 passing local tests separately use synthetic fixtures.
 
 ## What the GPU experiment does
 
