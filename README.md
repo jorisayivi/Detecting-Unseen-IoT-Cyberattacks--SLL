@@ -10,6 +10,7 @@ The output is **benign**, a **known attack family**, or an **unknown suspicious 
 
 ## Start here
 
+- **Kaggle migration:** [step-by-step guide](docs/KAGGLE.md) and [ready-to-import notebooks](notebooks/). Start with CPU preparation, then GPU T4 x2 training.
 - [Visual walkthrough, 20 pages](docs/visuals/project_walkthrough.pdf): the problem, diagrams, model, experiments, evaluation and video outline.
 - [Current run status](docs/RUN_STATUS.md): the jobs already submitted on Ruche and how to inspect them.
 - [Setup](docs/SETUP.md): environment, data acquisition, preparation and tests.
@@ -17,7 +18,9 @@ The output is **benign**, a **known attack family**, or an **unknown suspicious 
 - [Literature review](docs/literature/REVIEW_AND_48H_PLAN.md), [reading matrix](docs/literature/reading_matrix.csv) and [BibTeX](docs/literature/references.bib).
 - [Accepted one-page proposal](docs/proposal/proposal.pdf).
 
-**Status on 17 December 2026:** the pipeline is implemented and 12 local tests pass, including synthetic training and evaluation of all five model paths. Dataset acquisition, the bounded schema audit and the V100 GPU diagnostic passed. The overnight study has been submitted. Real-data model performance has not yet been verified; there are no benchmark scores to report at this stage. Check [run status](docs/RUN_STATUS.md) before launching more jobs.
+**Status on 17 December 2026:** the pipeline is implemented and 17 local tests pass, including synthetic training of all five model paths and a nine-fit Kaggle-launcher chunk. Dataset acquisition, the bounded schema audit and the V100 GPU diagnostic passed on Ruche before access became unavailable. The original overnight study was submitted, but its completion has not been verified. There are no benchmark scores to report at this stage. Check [run status](docs/RUN_STATUS.md) before launching more jobs.
+
+Ruche access subsequently became unavailable following a security incident reported to the team. The Kaggle migration preserves the original experiment matrix and dataset protocol. Its actual GPU execution and results are still pending.
 
 ## Research question and contribution
 
@@ -104,6 +107,7 @@ scripts/       Acquisition, preparation, caching, training and result collection
 hpc/           Ruche environment setup and Slurm submission scripts
 tests/         Synthetic integrity and end-to-end training checks
 docs/          Setup, run status, literature, proposal and visual guide
+notebooks/     Kaggle CPU preparation, GPU training, baselines and result merging
 ```
 
 Raw data, environments, checkpoints and experiment outputs stay outside Git. The study output includes code/package identities, selected records, histories, checkpoints, calibration scores, full test predictions, sampled embeddings, per-run metrics and aggregate plots.

@@ -2,6 +2,10 @@
 
 This is a record of the terminal output shared at submission time. It is not a live view of Ruche. No completed real-data training results have been verified yet.
 
+**Subsequent update:** SSH became unreachable and the team reports that support is shutting down Ruche following a security incident. No later job status has been recovered. The account's Kaggle screenshot shows GPU T4 x2 access and 30 hours remaining. Use [KAGGLE.md](KAGGLE.md) for the migration; do not infer completion from the earlier Slurm submission.
+
+The Kaggle migration now has 17 passing local tests, including actual CPU child-worker execution of a synthetic nine-fit chunk, checkpoint identity checks, output publication and experiment accounting. No real Kaggle dataset preparation or GPU run has completed yet.
+
 ## Completed checks
 
 - Environment bootstrap and package checks passed.
