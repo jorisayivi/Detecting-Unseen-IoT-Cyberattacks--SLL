@@ -65,6 +65,29 @@ def run_script(name, *arguments):
 '''
 
 
+def collector_cell():
+    return '''
+sys.path.insert(0, str(CODE / "scripts"))
+from merge_kaggle_results import find_fits
+fits, _ = find_fits([Path("/kaggle/input")], allow_transform_roundoff=True)
+registry = json.loads((CODE / "configs" / "run_registry.json").read_text())
+assert len(fits) == 105, "Attach all five final training outputs; do not report partial aggregates"
+for path in fits.values():
+    identity = json.loads((path.parent / "identity.json").read_text())
+    if registry.get("training_source_sha256"):
+        assert identity["code_sha256"] == registry["training_source_sha256"]
+    if registry.get("frozen_training_config"):
+        assert identity["config"] == registry["frozen_training_config"]
+run_script("merge_kaggle_results.py", "--input", "/kaggle/input",
+    "--scratch", "/kaggle/temp/merged-iot-runs", "--output", "/kaggle/working/final_results",
+    "--allow-transform-roundoff")
+summary = json.loads(Path("/kaggle/working/final_results/completion.json").read_text())
+assert summary["completed_fits"] == 105 and summary["missing_fits"] == 0
+assert summary["metric_rows"] == 393
+print(json.dumps(summary, indent=2))
+'''
+
+
 def build(revision):
     if len(revision)!=40 or any(c not in '0123456789abcdef' for c in revision):
         raise ValueError('Supply a full Git commit hash')
@@ -171,12 +194,8 @@ for seed in [17, 29, 43]:
         markdown('''# 4. Merge completed notebook results
 Settings: **Accelerator None; Internet On**. Attach the final output of each completed training/baseline notebook, plus the preparation output if desired. Do not attach both an incomplete predecessor and its continuation unless their duplicate completed fits are identical.
 
-This creates temporary links to predictions rather than copying many gigabytes into saved output. It rejects incompatible cache populations and conflicting duplicates. It collects only completed real fits; pilots and synthetic tests are excluded. A complete study contains **105 fits**.'''),
-        code(bootstrap),code('''
-run_script("merge_kaggle_results.py", "--input", "/kaggle/input",
-    "--scratch", "/kaggle/temp/merged-iot-runs", "--output", "/kaggle/working/final_results")
-print(Path("/kaggle/working/final_results/completion.json").read_text())
-''')])
+This creates temporary links to predictions rather than copying many gigabytes into saved output. It rejects incompatible populations and conflicting duplicates. An explicit audit accepts only the documented <=1e-14 normalization roundoff when selected-index hashes and all other lineage fields match exactly. Original fingerprints and checkpoint-resume checks are preserved. Frozen source/configuration checks run before collection. Expected: **105 real fits and 393 detector rows**, excluding pilots and fixtures.'''),
+        code(bootstrap),code(collector_cell())])
     print(f'Wrote four Kaggle notebooks pinned to {revision}')
 
 

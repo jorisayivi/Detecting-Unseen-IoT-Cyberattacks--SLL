@@ -203,5 +203,22 @@
   ],
   "evidence": "docs/evidence/full_study.json",
   "aggregation": "docs/evidence/full_study_aggregate.json",
-  "result_summary": "docs/evidence/FULL_RESULTS.md"
+  "result_summary": "docs/evidence/FULL_RESULTS.md",
+  "training_source_sha256": "e1521d90f1a6d97e73b81c29157654f7f7df6d5cd50247c9f560aa23eb0f0aa5",
+  "frozen_training_config": {
+    "hidden": [
+      256,
+      128
+    ],
+    "embedding": 64,
+    "batch_size": 4096,
+    "pretrain_epochs": 30,
+    "finetune_epochs": 60,
+    "patience": 7,
+    "pretrain_lr": 0.001,
+    "finetune_lr": 0.001,
+    "selection_cap": 100000,
+    "iforest_cap": 200000,
+    "iforest_trees": 300
+  }
 }
