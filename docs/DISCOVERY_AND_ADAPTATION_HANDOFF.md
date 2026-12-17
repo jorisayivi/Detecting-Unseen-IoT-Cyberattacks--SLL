@@ -45,6 +45,8 @@ The original zero-shot experiment may still report its predeclared full-test met
 
 ## Joris: discovery and triage
 
+Implemented (synthetic tests only, no real-data result yet): see [ALERT_DISCOVERY.md](ALERT_DISCOVERY.md).
+
 Add an export entry point that loads the frozen checkpoint, its training configuration, saved `transform.json`, prototype normalization, prototypes and calibrated threshold. Stream prepared records in batches, reproduce the original embeddings/scores and emit a label-free discovery artifact. Keep benchmark truth in a separate evaluation-only file.
 
 Suggested interface:
