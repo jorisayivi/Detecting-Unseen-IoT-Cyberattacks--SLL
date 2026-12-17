@@ -1,6 +1,6 @@
 # Experiment ownership and research handoff
 
-These are proposed responsibilities for Abid Ahmed Reda, Joris Ayivi Togbassa and Julian Saiani. No collaborator has been contacted or invited automatically. Confirm Kaggle usernames and GPU access before sharing the private prepared output or submitting jobs from another account.
+The latest team direction gives Joris Ayivi Togbassa (`jorisayivi`) and Julian Saiani a separate contrastive-learning research extension. Both have their own Kaggle GPU access; Julian's username is pending. Use [CONTRASTIVE_RESEARCH_HANDOFF.md](CONTRASTIVE_RESEARCH_HANDOFF.md) for their current task. The older core-only allocation below remains a scheduling reference rather than a final assignment. No collaborator has been contacted, invited or had jobs submitted automatically.
 
 ## What is running
 

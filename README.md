@@ -12,6 +12,7 @@ The output is **benign**, a **known attack family**, or an **unknown suspicious 
 
 - **Kaggle migration:** [step-by-step guide](docs/KAGGLE.md), [terminal submission](docs/KAGGLE_CLI.md) and [ready-to-import notebooks](notebooks/). Start with CPU preparation, then GPU T4 x2 training.
 - **Team responsibilities:** [experiment ownership and research handoff](docs/TEAM_HANDOFF.md), including the masking ablations and held-out-family generalization tests.
+- **Parallel research extension:** [contrastive pretraining brief for Joris and Julian](docs/CONTRASTIVE_RESEARCH_HANDOFF.md). This is a specified implementation task, separate from the running reconstruction study.
 - [Visual walkthrough, 20 pages](docs/visuals/project_walkthrough.pdf): the problem, diagrams, model, experiments, evaluation and video outline.
 - [Current run status](docs/RUN_STATUS.md): the jobs already submitted on Ruche and how to inspect them.
 - [Setup](docs/SETUP.md): environment, data acquisition, preparation and tests.
