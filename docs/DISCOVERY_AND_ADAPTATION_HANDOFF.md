@@ -17,7 +17,7 @@ This direction is related to [open world recognition](https://openaccess.thecvf.
 
 Isolation Forest, a supervised MLP, random-mask reconstruction pretraining, semantic-group reconstruction pretraining, fine-tuning, prototypes and threshold calibration are implemented. Synthetic checks passed. No real-data model scores have been verified.
 
-At this update, the Kaggle CPU preparation `redaabid/iot-prepare-cli/1` is running. A local controller waits for complete saved arrays, verifies them, and submits only the first GPU chunk, `redaabid/iot-main-recon-s17`. The original browser preparation receipts are available but its saved feature matrix is missing, so that version is not a valid training input.
+The Kaggle CPU preparation `redaabid/iot-prepare-cli/1` has completed and all eight saved arrays passed shape/dtype/byte-length verification. The controller submitted `redaabid/iot-main-recon-s17`, observed RUNNING, and the CPU-only `redaabid/iot-baseline-recon` was separately submitted and observed RUNNING. The original browser preparation receipts are available but its saved feature matrix is missing, so that older version is not a valid training input. No completed model scores have been verified yet.
 
 The first GPU chunk performs two SSL pretraining stages and nine downstream training fits: supervised MLP, random-mask SSL and group-mask SSL, each at 1%, 10% and 100% labels. Recon is excluded from every training/development stage. Isolation Forest is a separate CPU job; it is not secretly using GPU training. The entire predeclared core study contains 105 evaluated fits. Discovery/adaptation metrics are a separate component and must not be mixed into those counts or called zero-shot results.
 

@@ -12,7 +12,11 @@ Authenticated API inspection recovered the preparation receipts from `redaabid/i
 
 The recovered full-data audit reports 46,649,056 source rows, 15,185,778 unique feature-hash groups and 14,830,486 retained unique records with unambiguous family labels. It quarantines 355,292 conflicting hash groups covering 17,366,336 raw rows. This defines a filtered evaluation population; it is not a raw-traffic accuracy estimate. The split counts are 8,898,719 train, 1,483,951 development, 1,482,270 calibration and 2,965,546 test records. No model statistics were fitted during preparation.
 
-On 17 December, a fresh private CPU-only preparation job was submitted as `redaabid/iot-prepare-cli`, version 1, with a four-hour maximum. It was observed RUNNING. A local controller waits for completion, checks every saved array's shape, dtype and byte length, verifies the metadata digest and dataset revision, and then submits only `redaabid/iot-main-recon-s17` with the pinned preparation version. No GPU submission or real-data training result has been verified at this update. Check the local `artifacts/kaggle_control/pipeline_state.json` and the remote job status for later progress.
+The fresh private CPU-only preparation `redaabid/iot-prepare-cli/1` completed successfully. At 15:28 UTC on 17 December, the local controller verified all eight saved arrays, their NumPy shapes/dtypes and full byte lengths, the metadata digest and the pinned dataset revision. The saved feature matrix is 14,830,486 by 37 float64 values, 4,389,823,984 bytes including its header. The verified metadata SHA-256 is `1bc926d25898dc75205369dda202ef0724da49a08eca5194a45b6568752a63a3`.
+
+The controller submitted `redaabid/iot-main-recon-s17`, version 1, with the verified preparation version pinned as input. Its remote status was observed RUNNING. It contains two SSL pretraining stages and nine downstream neural fits. The separate CPU-only job `redaabid/iot-baseline-recon`, version 1, was also submitted and observed RUNNING; it runs Isolation Forest for seeds 17, 29 and 43. These statuses do not establish completed model fits or performance scores. The remaining study chunks have not been submitted by this controller.
+
+The local handoff has finished (`phase: gpu_submitted`). Both submitted remote jobs run independently of the laptop. Read `artifacts/kaggle_control/pipeline_state.json`, `verified_preparation.json` and the remote statuses for later progress.
 
 ## Completed checks
 
