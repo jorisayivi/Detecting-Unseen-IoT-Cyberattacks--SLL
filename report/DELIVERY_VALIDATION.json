@@ -1,0 +1,33 @@
+{
+  "verified_utc": "2026-12-18T03:03:42.720436+00:00",
+  "report_pages_including_references": 3,
+  "official_template_unmodified": true,
+  "standalone_cover": false,
+  "citations_resolved": 6,
+  "pdf_fonts_embedded": true,
+  "report_text_within_page_bounds": true,
+  "own_prose_ascii": true,
+  "core_section_slides": 6,
+  "full_deck_slides": 19,
+  "original_slide_numbers_replaced": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "closing_summary_changes": "Detection column and detector-related final clause only",
+  "colleagues_slides_and_notes_preserved": true,
+  "speaker_notes_embedded": true,
+  "speaker_notes_words": 881,
+  "training_code_changed": false,
+  "teacher_limit_from_supplied_assignment": "Five pages excluding references; title is part of the body",
+  "scientific_sources": [
+    "docs/evidence/full_study.json",
+    "docs/evidence/extension_study.json",
+    "docs/evidence/full_study_classic_metrics.json",
+    "report/evidence_map.json"
+  ],
+  "compiler": "Tectonic with BibTeX; source uses standard CVPR LaTeX compatible with Overleaf pdfLaTeX"
+}

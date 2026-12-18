@@ -1,0 +1,20 @@
+\begin{table}[t]
+\centering
+\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lrrr}
+\toprule
+Method & Recon & Web & Mirai \\
+\midrule
+Supervised MLP & 17.7 (2.0) & 3.4 (0.9) & 42.0 (36.1) \\
+Random masks & 14.1 (1.8) & 4.5 (0.7) & 9.4 (10.6) \\
+Group masks & 14.3 (1.7) & 5.7 (0.5) & 18.8 (8.8) \\
+Scratch + SupCon & 16.0 (2.0) & 2.7 (1.8) & 48.9 (36.8) \\
+Group masks + SupCon & 13.0 (6.0) & 3.5 (0.8) & 12.9 (11.3) \\
+Transformer + CE & 15.6 (6.7) & 5.1 (3.0) & 1.7 (2.1) \\
+Transformer + SupCon & 9.5 (6.2) & 3.2 (2.1) & 1.7 (2.0) \\
+\bottomrule
+\end{tabular}
+\caption{Unfamiliar attack recall (\%) at the 1\% benign novelty calibration target, using 10\% fine-tuning labels. Entries are mean (sample SD) over three seeds. Scratch has no reconstruction pretraining. All attention models use grouped masked pretraining.}
+\label{tab:recall}
+\end{table}

@@ -14,6 +14,7 @@ We are implementing the submitted proposal: learn a traffic representation by re
 | Understand the models, run matrix and metrics | [Experiment plan](docs/OVERNIGHT.md) |
 | Choose parallel work | [Team handoff](docs/TEAM_HANDOFF.md) and [optional discovery/adaptation component](docs/DISCOVERY_AND_ADAPTATION_HANDOFF.md) |
 | Know what happens after the first results | [Next steps](docs/NEXT_STEPS.md) |
+| Edit the detector contribution in Overleaf | [CVPR report source and integration instructions](report/README.md) |
 | Review the original scope or background | [Submitted proposal](docs/proposal/proposal.pdf), [literature review](docs/literature/REVIEW_AND_48H_PLAN.md), [visual guide](docs/visuals/project_walkthrough.pdf) |
 
 Codex and other coding assistants should read [AGENTS.md](AGENTS.md) and the project context before editing or submitting jobs.

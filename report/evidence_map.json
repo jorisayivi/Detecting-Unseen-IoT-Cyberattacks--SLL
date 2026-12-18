@@ -1,0 +1,441 @@
+{
+  "core_evidence": "docs/evidence/full_study.json",
+  "extension_evidence": "docs/evidence/extension_study.json",
+  "core_source": "cb37cb5eb35d7e55b2773637eebeeb7be37d1387",
+  "extension_source": "1768edef9b3ad5384a6d5b186dab910831a2267f",
+  "table_sources": {
+    "supervised_mlp/Recon": [
+      {
+        "reference": "redaabid/iot-main-recon-s17/1",
+        "metrics_path": "main_Recon_s17/runs/Recon_supervised_mlp_s17_b010/b010/metrics.json",
+        "metrics_sha256": "7f0fcfa806e02a0d5161d75c74cd892a45e0e276a8f6dea56712e7e10604bf7a"
+      },
+      {
+        "reference": "redaabid/iot-core-recon-completion/1",
+        "metrics_path": "main_Recon_s29/runs/Recon_supervised_mlp_s29_b010/b010/metrics.json",
+        "metrics_sha256": "0c9075aaa42cdf7ea05808934dc97163c0b724842ca16c2fb22d993aa6ef39b0"
+      },
+      {
+        "reference": "redaabid/iot-core-recon-completion/1",
+        "metrics_path": "main_Recon_s43/runs/Recon_supervised_mlp_s43_b010/b010/metrics.json",
+        "metrics_sha256": "550d5b340de9a39074ec646893dcb1ef5b94615d7f69bb006fa94e770cf6cb9c"
+      }
+    ],
+    "supervised_mlp/Web": [
+      {
+        "reference": "redaabid/iot-core-web-mirai/1",
+        "metrics_path": "main_Web_s17/runs/Web_supervised_mlp_s17_b010/b010/metrics.json",
+        "metrics_sha256": "01bbe845d92a2e83552a70d9120fd5031e54cb5ddd77ebfa731d141d6422e872"
+      },
+      {
+        "reference": "redaabid/iot-core-web-mirai/1",
+        "metrics_path": "main_Web_s29/runs/Web_supervised_mlp_s29_b010/b010/metrics.json",
+        "metrics_sha256": "a58ab35a2c81396ef55ad0c8e3810e680307f671f7a8577f19b78bde9d5019c7"
+      },
+      {
+        "reference": "redaabid/iot-core-web-mirai/1",
+        "metrics_path": "main_Web_s43/runs/Web_supervised_mlp_s43_b010/b010/metrics.json",
+        "metrics_sha256": "66ff3cbbb17012aebc214602eee0dd0429629d2902f5da6afd90ae86d9f7c1bc"
+      }
+    ],
+    "supervised_mlp/Mirai": [
+      {
+        "reference": "redaabid/iot-core-web-mirai/1",
+        "metrics_path": "main_Mirai_s17/runs/Mirai_supervised_mlp_s17_b010/b010/metrics.json",
+        "metrics_sha256": "e42ac975976a6677563c0bb3cf3bd0d334ac9f34a3fd39141b6542d83ea3f91a"
+      },
+      {
+        "reference": "redaabid/iot-core-web-mirai/1",
+        "metrics_path": "main_Mirai_s29/runs/Mirai_supervised_mlp_s29_b010/b010/metrics.json",
+        "metrics_sha256": "21dea2526916556d2f0ce3189f1535ea081217ed657ca4fb27de1b3b6b90a8af"
+      },
+      {
+        "reference": "redaabid/iot-core-web-mirai/1",
+        "metrics_path": "main_Mirai_s43/runs/Mirai_supervised_mlp_s43_b010/b010/metrics.json",
+        "metrics_sha256": "101bbdab2d03afc4022660b248393ad6e1cdfeba5d7ba79f0348efba5405bc42"
+      }
+    ],
+    "independent_mask/Recon": [
+      {
+        "reference": "redaabid/iot-main-recon-s17/1",
+        "metrics_path": "main_Recon_s17/runs/Recon_independent_mask_s17_m30/b010/metrics.json",
+        "metrics_sha256": "4ef3509f6b3da1689750378fc53bf483cfe5505b8fdeacf5e2522639fe12c271"
+      },
+      {
+        "reference": "redaabid/iot-core-recon-completion/1",
+        "metrics_path": "main_Recon_s29/runs/Recon_independent_mask_s29_m30/b010/metrics.json",
+        "metrics_sha256": "68c0fdcd46e37537922e8d9bf048ae621706d011292613ddf3e7257a2a910546"
+      },
+      {
+        "reference": "redaabid/iot-core-recon-completion/1",
+        "metrics_path": "main_Recon_s43/runs/Recon_independent_mask_s43_m30/b010/metrics.json",
+        "metrics_sha256": "83ca2e8801e36cdb75a0168ada76f45d06946389ff42e2b8e38bacbb3c405c9d"
+      }
+    ],
+    "independent_mask/Web": [
+      {
+        "reference": "redaabid/iot-core-web-mirai/1",
+        "metrics_path": "main_Web_s17/runs/Web_independent_mask_s17_m30/b010/metrics.json",
+        "metrics_sha256": "e3187a25f7bc12dc65e5a283431e1a7c127d74a565f31edec3aa116e9dce79ab"
+      },
+      {
+        "reference": "redaabid/iot-core-web-mirai/1",
+        "metrics_path": "main_Web_s29/runs/Web_independent_mask_s29_m30/b010/metrics.json",
+        "metrics_sha256": "2dda870200d1586d811305cd724f9a05b93b648222488343ece666166529607c"
+      },
+      {
+        "reference": "redaabid/iot-core-web-mirai/1",
+        "metrics_path": "main_Web_s43/runs/Web_independent_mask_s43_m30/b010/metrics.json",
+        "metrics_sha256": "ca3c55bdff1ad0cec9b0147b79f25223267ef6ef7d548a7d84e54a15f38ffcae"
+      }
+    ],
+    "independent_mask/Mirai": [
+      {
+        "reference": "redaabid/iot-core-web-mirai/1",
+        "metrics_path": "main_Mirai_s17/runs/Mirai_independent_mask_s17_m30/b010/metrics.json",
+        "metrics_sha256": "b5f91ae5aaf055cbe582105856b6ffc0c86d797f7e750405a81cfbcd4d9acdf4"
+      },
+      {
+        "reference": "redaabid/iot-core-web-mirai/1",
+        "metrics_path": "main_Mirai_s29/runs/Mirai_independent_mask_s29_m30/b010/metrics.json",
+        "metrics_sha256": "86a8e22f0b76330d0a126b75d84e651dd5c5e05b15d805d4e06ebfc2ee366954"
+      },
+      {
+        "reference": "redaabid/iot-core-web-mirai/1",
+        "metrics_path": "main_Mirai_s43/runs/Mirai_independent_mask_s43_m30/b010/metrics.json",
+        "metrics_sha256": "c3f7b7d2a8ea352a5f875d91413586a0889c23b906bfaf4dc18ce1160bc28315"
+      }
+    ],
+    "grouped_mask/Recon": [
+      {
+        "reference": "redaabid/iot-main-recon-s17/1",
+        "metrics_path": "main_Recon_s17/runs/Recon_grouped_mask_s17_m30/b010/metrics.json",
+        "metrics_sha256": "74fb5e39acfe08e51641bf9d89d9d0c4af8efc81b1e80093e39534fcd382998f"
+      },
+      {
+        "reference": "redaabid/iot-core-recon-completion/1",
+        "metrics_path": "main_Recon_s29/runs/Recon_grouped_mask_s29_m30/b010/metrics.json",
+        "metrics_sha256": "9c27a5b222b1babe151b3e1712b5820dd2589231488df205e3ab8c298ea5b2b3"
+      },
+      {
+        "reference": "redaabid/iot-core-recon-completion/1",
+        "metrics_path": "main_Recon_s43/runs/Recon_grouped_mask_s43_m30/b010/metrics.json",
+        "metrics_sha256": "25c0038ad90cc2f8a4ee51fa57e56512f1a96c5156ce321f540a35141ba8fd98"
+      }
+    ],
+    "grouped_mask/Web": [
+      {
+        "reference": "redaabid/iot-core-web-mirai/1",
+        "metrics_path": "main_Web_s17/runs/Web_grouped_mask_s17_m30/b010/metrics.json",
+        "metrics_sha256": "faad276b910c20112c53ee536827805d81ff264754293223ed9b75ad3fc53433"
+      },
+      {
+        "reference": "redaabid/iot-core-web-mirai/1",
+        "metrics_path": "main_Web_s29/runs/Web_grouped_mask_s29_m30/b010/metrics.json",
+        "metrics_sha256": "6b3f12fd0bfe94a917f87e1a8ee3cef8c4efa649293d80b0c2f72d9020dcf118"
+      },
+      {
+        "reference": "redaabid/iot-core-web-mirai/1",
+        "metrics_path": "main_Web_s43/runs/Web_grouped_mask_s43_m30/b010/metrics.json",
+        "metrics_sha256": "9c6178b0d59cc39400b967acb20662e2f7308bd535ba85cb02431445b70997b0"
+      }
+    ],
+    "grouped_mask/Mirai": [
+      {
+        "reference": "redaabid/iot-core-web-mirai/1",
+        "metrics_path": "main_Mirai_s17/runs/Mirai_grouped_mask_s17_m30/b010/metrics.json",
+        "metrics_sha256": "a9892e3b07a743c78b501d749d69587b50855f065eaccd34c664b1e3dcbb63e9"
+      },
+      {
+        "reference": "redaabid/iot-core-web-mirai/1",
+        "metrics_path": "main_Mirai_s29/runs/Mirai_grouped_mask_s29_m30/b010/metrics.json",
+        "metrics_sha256": "366c5b5e543393d334768906bf6b5b38fd93710c9842d597039989e8c0bd0da9"
+      },
+      {
+        "reference": "redaabid/iot-core-web-mirai/1",
+        "metrics_path": "main_Mirai_s43/runs/Mirai_grouped_mask_s43_m30/b010/metrics.json",
+        "metrics_sha256": "74c139bb750d54a51e210de831b37f9b27f630cccb92ec813dd04bb55e840fbd"
+      }
+    ],
+    "mlp_scratch_contrastive/Recon": [
+      {
+        "reference": "redaabid/iot-extension-v1-a/1",
+        "metrics_path": "extension_a/cases/Recon_s17/mlp_scratch_contrastive/metrics.json",
+        "metrics_sha256": "b27b7d7ede4c590555fe4c970c83e83c2ea7eb326fc5f29a0acc6e9f68576216"
+      },
+      {
+        "reference": "redaabid/iot-extension-v1-a/1",
+        "metrics_path": "extension_a/cases/Recon_s29/mlp_scratch_contrastive/metrics.json",
+        "metrics_sha256": "c20356035fe373888a86bbe3c7c94e4168bef45e0417e36e86d892a4d0d8487e"
+      },
+      {
+        "reference": "redaabid/iot-extension-v1-b/1",
+        "metrics_path": "extension_b/cases/Recon_s43/mlp_scratch_contrastive/metrics.json",
+        "metrics_sha256": "9c74ed33da99fedb3d3a1c7f48949965351da69c15c76eaf5512a7bb082be5ff"
+      }
+    ],
+    "mlp_scratch_contrastive/Web": [
+      {
+        "reference": "redaabid/iot-extension-v1-a/1",
+        "metrics_path": "extension_a/cases/Web_s17/mlp_scratch_contrastive/metrics.json",
+        "metrics_sha256": "be3a51823604c566ef41a53d48bd77061c5f11624b32a9a519f8b44483057cd6"
+      },
+      {
+        "reference": "redaabid/iot-extension-v1-b/1",
+        "metrics_path": "extension_b/cases/Web_s29/mlp_scratch_contrastive/metrics.json",
+        "metrics_sha256": "5c095990aeac0e0c15fdfc7d449e46f7317bb347931117ec4f3be46826feeca3"
+      },
+      {
+        "reference": "redaabid/iot-extension-v1-b/1",
+        "metrics_path": "extension_b/cases/Web_s43/mlp_scratch_contrastive/metrics.json",
+        "metrics_sha256": "3c0f78c7cfcdf1d0ed56bef66bf0da68ac10bad6c03efbfd9b0b5ed2320ab88f"
+      }
+    ],
+    "mlp_scratch_contrastive/Mirai": [
+      {
+        "reference": "redaabid/iot-extension-v1-a/1",
+        "metrics_path": "extension_a/cases/Mirai_s17/mlp_scratch_contrastive/metrics.json",
+        "metrics_sha256": "8b6c1c12c5e00609c2e224200878140e2abfbe6f8234be5c4fd6c1de1be3fda6"
+      },
+      {
+        "reference": "redaabid/iot-extension-v1-a/1",
+        "metrics_path": "extension_a/cases/Mirai_s43/mlp_scratch_contrastive/metrics.json",
+        "metrics_sha256": "46c8e7466d2e984c2fd335e46a73c4bb4457a8c00db06f5bbf1525488fc0c3c9"
+      },
+      {
+        "reference": "redaabid/iot-extension-v1-b/1",
+        "metrics_path": "extension_b/cases/Mirai_s29/mlp_scratch_contrastive/metrics.json",
+        "metrics_sha256": "bc4f8772c19509b6b69c03c45ef5322c2b347e24038b9f3c27d0dcbdeb8bf6c9"
+      }
+    ],
+    "mlp_masked_contrastive/Recon": [
+      {
+        "reference": "redaabid/iot-extension-v1-a/1",
+        "metrics_path": "extension_a/cases/Recon_s17/mlp_masked_contrastive/metrics.json",
+        "metrics_sha256": "8a9e6019f084782b3e719859b8b7234f663bb4d9207dcf269b3e9799c1a7e4f8"
+      },
+      {
+        "reference": "redaabid/iot-extension-v1-a/1",
+        "metrics_path": "extension_a/cases/Recon_s29/mlp_masked_contrastive/metrics.json",
+        "metrics_sha256": "ce74c6a643f51ad9062da2a7c660c5fa870d562fb46c30ea10e15e713d35687b"
+      },
+      {
+        "reference": "redaabid/iot-extension-v1-b/1",
+        "metrics_path": "extension_b/cases/Recon_s43/mlp_masked_contrastive/metrics.json",
+        "metrics_sha256": "96ae35c99fc40bc54271fda8e1672374aba9b48f7fbbcf28f5df7cc0187bdbd8"
+      }
+    ],
+    "mlp_masked_contrastive/Web": [
+      {
+        "reference": "redaabid/iot-extension-v1-a/1",
+        "metrics_path": "extension_a/cases/Web_s17/mlp_masked_contrastive/metrics.json",
+        "metrics_sha256": "c40285669e4d7b9c0202769be8bb3edca805001a3c48e0faf3234862f9667769"
+      },
+      {
+        "reference": "redaabid/iot-extension-v1-b/1",
+        "metrics_path": "extension_b/cases/Web_s29/mlp_masked_contrastive/metrics.json",
+        "metrics_sha256": "4e0abc3b490c4f76baea7c633fab365e6864690e51ba5b4d8ab4e3c9f21f4fbf"
+      },
+      {
+        "reference": "redaabid/iot-extension-v1-b/1",
+        "metrics_path": "extension_b/cases/Web_s43/mlp_masked_contrastive/metrics.json",
+        "metrics_sha256": "0e2f25cb68fb78db4e3687cb510f665b6ba170d8509fc22d5e1db7657236ca1a"
+      }
+    ],
+    "mlp_masked_contrastive/Mirai": [
+      {
+        "reference": "redaabid/iot-extension-v1-a/1",
+        "metrics_path": "extension_a/cases/Mirai_s17/mlp_masked_contrastive/metrics.json",
+        "metrics_sha256": "b00583c9b4db4962e4962eef6a9627febe3f46c15bff75c9af28a3e04643195f"
+      },
+      {
+        "reference": "redaabid/iot-extension-v1-a/1",
+        "metrics_path": "extension_a/cases/Mirai_s43/mlp_masked_contrastive/metrics.json",
+        "metrics_sha256": "9e357e68cc4258fe948022598e41568b711a26bb6a4decbaa4a188f9b7137a50"
+      },
+      {
+        "reference": "redaabid/iot-extension-v1-b/1",
+        "metrics_path": "extension_b/cases/Mirai_s29/mlp_masked_contrastive/metrics.json",
+        "metrics_sha256": "6d5d9b8d4ed1acf16d83a068933fdb4fbc0ffeb2f75bb348d57b983542661557"
+      }
+    ],
+    "transformer_masked_ce/Recon": [
+      {
+        "reference": "redaabid/iot-extension-v1-a/1",
+        "metrics_path": "extension_a/cases/Recon_s17/transformer_masked_ce/metrics.json",
+        "metrics_sha256": "cd0465636f4c2e7cc4b41d6fca376647e3bef0ac79f9dc8c6dc95057c006dbde"
+      },
+      {
+        "reference": "redaabid/iot-extension-v1-a/1",
+        "metrics_path": "extension_a/cases/Recon_s29/transformer_masked_ce/metrics.json",
+        "metrics_sha256": "73af3451422c58e7dcf04e768ad6d5a46a39958748a99fd9e991c61e06ab9fb4"
+      },
+      {
+        "reference": "redaabid/iot-extension-v1-b/1",
+        "metrics_path": "extension_b/cases/Recon_s43/transformer_masked_ce/metrics.json",
+        "metrics_sha256": "af218e63b5149549cef59ff18ef35c8e1dd2b7a1ea69702cc5be9434fe9e333d"
+      }
+    ],
+    "transformer_masked_ce/Web": [
+      {
+        "reference": "redaabid/iot-extension-v1-a/1",
+        "metrics_path": "extension_a/cases/Web_s17/transformer_masked_ce/metrics.json",
+        "metrics_sha256": "3f5d91633872e8ee4305afa7e7b7a0b0548504edbf573e5dde374c58ad59d030"
+      },
+      {
+        "reference": "redaabid/iot-extension-v1-b/1",
+        "metrics_path": "extension_b/cases/Web_s29/transformer_masked_ce/metrics.json",
+        "metrics_sha256": "e75814b87bd726b3d2148c5f4f20104f216f01f0ff5b82ea50ac147282b2b771"
+      },
+      {
+        "reference": "redaabid/iot-extension-v1-b/1",
+        "metrics_path": "extension_b/cases/Web_s43/transformer_masked_ce/metrics.json",
+        "metrics_sha256": "41ccc9a3d35665397c5b979886cebb1672f55084a3261bc1bd7b091831885748"
+      }
+    ],
+    "transformer_masked_ce/Mirai": [
+      {
+        "reference": "redaabid/iot-extension-v1-a/1",
+        "metrics_path": "extension_a/cases/Mirai_s17/transformer_masked_ce/metrics.json",
+        "metrics_sha256": "8d39b8ee118467726f2f3480f14b992c33009f18460cd70971bcac06ed834c4f"
+      },
+      {
+        "reference": "redaabid/iot-extension-v1-a/1",
+        "metrics_path": "extension_a/cases/Mirai_s43/transformer_masked_ce/metrics.json",
+        "metrics_sha256": "1514c0df160c1adc1b1027dafe9587c715a325db9d41a51aec3571aad2bc4b59"
+      },
+      {
+        "reference": "redaabid/iot-extension-v1-b/1",
+        "metrics_path": "extension_b/cases/Mirai_s29/transformer_masked_ce/metrics.json",
+        "metrics_sha256": "60ca6340e2c0cc569ec3f456c12e16e5b9ff071f18ae513962f7479e93c1ccac"
+      }
+    ],
+    "transformer_masked_contrastive/Recon": [
+      {
+        "reference": "redaabid/iot-extension-v1-a/1",
+        "metrics_path": "extension_a/cases/Recon_s17/transformer_masked_contrastive/metrics.json",
+        "metrics_sha256": "b9c19dff9a162e34f9b42f4e1ecee2ebc622dbfecd3c99b995a3525cbf238f35"
+      },
+      {
+        "reference": "redaabid/iot-extension-v1-a/1",
+        "metrics_path": "extension_a/cases/Recon_s29/transformer_masked_contrastive/metrics.json",
+        "metrics_sha256": "072e5095fab21e53107f130efbea460c0b3dfbfc8edd0a9068f1d60312a3f7c9"
+      },
+      {
+        "reference": "redaabid/iot-extension-v1-b/1",
+        "metrics_path": "extension_b/cases/Recon_s43/transformer_masked_contrastive/metrics.json",
+        "metrics_sha256": "d5ed6d4d5f5e7341e2dbc88585256d3687ca055af19934ccf98f66f89d7b21cc"
+      }
+    ],
+    "transformer_masked_contrastive/Web": [
+      {
+        "reference": "redaabid/iot-extension-v1-a/1",
+        "metrics_path": "extension_a/cases/Web_s17/transformer_masked_contrastive/metrics.json",
+        "metrics_sha256": "fb2d25741679f12b186144827a966f358f340703c15922e8808b988c1b79b627"
+      },
+      {
+        "reference": "redaabid/iot-extension-v1-b/1",
+        "metrics_path": "extension_b/cases/Web_s29/transformer_masked_contrastive/metrics.json",
+        "metrics_sha256": "5813c6565f74e02c42aa5d887ff732fb8447fb040fc71758ab491d63180ad0b2"
+      },
+      {
+        "reference": "redaabid/iot-extension-v1-b/1",
+        "metrics_path": "extension_b/cases/Web_s43/transformer_masked_contrastive/metrics.json",
+        "metrics_sha256": "d696a048d50ffbd8948bb7a560b1f99298b23e0b06ecd4c0f92fdc68e0e67425"
+      }
+    ],
+    "transformer_masked_contrastive/Mirai": [
+      {
+        "reference": "redaabid/iot-extension-v1-a/1",
+        "metrics_path": "extension_a/cases/Mirai_s17/transformer_masked_contrastive/metrics.json",
+        "metrics_sha256": "556afe6b482907d7e16d58af80f9045c80ebdce1bcd616fe208c9c8d64487f09"
+      },
+      {
+        "reference": "redaabid/iot-extension-v1-a/1",
+        "metrics_path": "extension_a/cases/Mirai_s43/transformer_masked_contrastive/metrics.json",
+        "metrics_sha256": "01ba08999a2593c56ad5deba23d11ab26f00b5997cf78dbf74a77f56e6d3e6de"
+      },
+      {
+        "reference": "redaabid/iot-extension-v1-b/1",
+        "metrics_path": "extension_b/cases/Mirai_s29/transformer_masked_contrastive/metrics.json",
+        "metrics_sha256": "fc12630560209dce3c7e03badbde0a78dc997a89f26436a207c2ee7638249e5f"
+      }
+    ]
+  },
+  "low_label_auroc_mean_sd": {
+    "Recon/supervised_mlp": [
+      0.7580757337675857,
+      0.019735160316492955
+    ],
+    "Recon/independent_mask": [
+      0.801818559223299,
+      0.04017905866786501
+    ],
+    "Recon/grouped_mask": [
+      0.87519228690875,
+      0.04871039914882365
+    ],
+    "Web/supervised_mlp": [
+      0.6374243361651134,
+      0.048372393834193894
+    ],
+    "Web/independent_mask": [
+      0.7594867655813397,
+      0.01667940640172622
+    ],
+    "Web/grouped_mask": [
+      0.8372928612732358,
+      0.026120528233707273
+    ],
+    "Mirai/supervised_mlp": [
+      0.8958509408160956,
+      0.05661161915612696
+    ],
+    "Mirai/independent_mask": [
+      0.9175397773166426,
+      0.010571386143965062
+    ],
+    "Mirai/grouped_mask": [
+      0.8701749783554041,
+      0.049294355564453725
+    ]
+  },
+  "narrative_macros": {
+    "ReconLowAUC": "0.875",
+    "WebLowAUC": "0.837",
+    "MiraiLowAUC": "0.870",
+    "MinimumTestFPR": "0.89",
+    "MaximumTestFPR": "1.07",
+    "ReconOriginalAUC": "0.721",
+    "ReconContrastiveAUC": "0.817",
+    "WebOriginalAUC": "0.715",
+    "WebContrastiveAUC": "0.890",
+    "ReconKnownF": "63.8",
+    "ReconUnknownF": "21.4",
+    "WebKnownF": "70.7",
+    "WebUnknownF": "0.8",
+    "MiraiKnownF": "56.5",
+    "MiraiUnknownF": "30.4",
+    "WebUnknownPrecision": "0.4",
+    "WebAlwaysKnownAccuracy": "99.84"
+  },
+  "calibration_sources": "docs/evidence/extension_calibration_tradeoff.json",
+  "conventional_metrics_source": "docs/evidence/full_study_classic_metrics.json",
+  "group_mask_conventional_metrics": {
+    "Recon": {
+      "known_macro_f1": 0.6380729184058458,
+      "unknown_f1": 0.2144520540796172,
+      "unknown_precision": 0.4345916142813539
+    },
+    "Web": {
+      "known_macro_f1": 0.7066696380908919,
+      "unknown_f1": 0.00813892539509326,
+      "unknown_precision": 0.0043841090934172225
+    },
+    "Mirai": {
+      "known_macro_f1": 0.5648548759031257,
+      "unknown_f1": 0.3036579336360535,
+      "unknown_precision": 0.8870974068545415
+    }
+  }
+}

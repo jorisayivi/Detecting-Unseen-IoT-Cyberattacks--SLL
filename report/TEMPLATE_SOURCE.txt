@@ -1,0 +1,4 @@
+Official CVPR author kit
+https://github.com/cvpr-org/author-kit
+Revision: 7f4a6a18cf2f4b283560fb92aced3137af65bc9f
+Unmodified files: cvpr.sty, ieeenat_fullname.bst

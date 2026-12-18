@@ -1,0 +1,59 @@
+\section{Data and evaluation protocol}
+CICIoT2023 contains 33 attacks in seven families from a 105-device testbed~\cite{neto2023ciciot}. Our pinned CSV release has 309 files and 46,649,056 rows. We retain 37 attributes after removing IAT and Number. We quarantine 355,292 feature-hash groups with inconsistent family labels, covering 17,366,336 source rows. Duplicate collapse then leaves 14,830,486 unique, family-consistent records. Results concern this filtered population.
+
+Feature hashes define disjoint training, development, calibration and test partitions with 8,898,719, 1,483,951, 1,482,270 and 2,965,546 records. Recon, Web or Mirai is withheld in turn from normalization, pretraining, fine-tuning, model selection, prototypes and calibration. Each eligible known-training pool is capped at two million records while retaining rare families. We use nested 1\%, 10\% and 100\% fine-tuning subsets, shared across methods, and seeds 17, 29 and 43. Benchmark labels also define pools and development sets; these budgets do not quantify total annotation cost. Test evaluation uses every eligible retained record. Hash separation does not establish independent captures, devices or chronology.
+
+\section{Detection methods}
+\subsection{Masked reconstruction and classification}
+The deterministic autoencoder uses an MLP encoder with widths 256, 128 and 64, LayerNorm, ReLU and dropout 0.1. Input coding includes protocol categories, hidden-feature indicators and missingness indicators. Its decoder reconstructs only hidden, observed attributes using MSE for continuous values, binary cross-entropy for bounded indicators and cross-entropy for categories. No attack labels are used in this stage.
+
+The main policy masks predefined groups of size statistics, protocol indicators, TCP flags, traffic rates and TTL, with 30\% expected masking. The random control matches the per-record hidden-count distribution. We also test 15\% and 50\% masking and shuffled group membership. Fine-tuning replaces reconstruction with class-weighted cross-entropy and updates both encoder and classifier (Fig.~\ref{fig:pipeline}).
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{figures/pipeline.pdf}
+\caption{Training and inference are separate. Reconstruction learns a representation; classification and prototype distance supply the detection outputs. The decoder is not used to label traffic at inference.}
+\label{fig:pipeline}
+\end{figure}
+
+\subsection{Prototype novelty and baselines}
+We standardize embeddings using the labeled training subset, with scale floored at 0.05, and compute one mean prototype $\mu_c$ per known class. With $d=64$, the primary novelty score is
+\begin{equation}
+ s(x)=\min_{c\in\mathcal K}\frac{1}{d}\|\widetilde f(x)-\mu_c\|_2^2.
+\end{equation}
+We return Unknown when $s(x)>\tau$, otherwise the classifier's most probable known class. The threshold is the conservative 99th percentile of benign calibration scores; ties are retained. Its empirical calibration target is not a guaranteed test false-positive rate. The main outcome is withheld-family recall, with achieved benign rejection reported; unknown-versus-all-known AUROC is secondary.
+
+Baselines are an identically sized supervised MLP, random-mask pretraining and Isolation Forest~\cite{liu2008isolation}, using 300 trees and up to 200,000 known training records. Three prototypes, softmax confidence and energy scores are additional controls. The MLP uses AdamW, learning rate 0.001, weight decay $10^{-4}$ and batches of 4,096. Pretraining and fine-tuning have maxima of 30 and 60 epochs, with patience seven. Checkpoints use known-development reconstruction loss or macro-F1, never withheld-family performance.
+
+\subsection{Attention, contrastive learning and alert calibration}
+A separate 10\%-label follow-up tests a feature-token Transformer inspired by~\cite{gorishniy2021tabular}: two blocks, four heads, width 64 and feed-forward width 256. Both its cross-entropy and contrastive variants share masked reconstruction pretraining. MLP contrastive controls use either the original pretrained encoder or random initialization.
+
+Fine-tuning adds $0.1\mathcal L_{\mathrm{SupCon}}$ to cross-entropy, with temperature 0.1 and two dropout views per record~\cite{khosla2020supcon}. We apply this objective directly to normalized encoder embeddings during joint training, rather than reproducing the paper's projection-head and separate classifier procedure. Both Transformer variants use learning rate 0.0003 and mixed precision. Comparisons across architectures therefore also change the optimization recipe.
+
+Finally, a separate rule allocates 0.5\% benign calibration budget to novelty and 0.5\% to attack confidence $1-p(\mathrm{Benign}\mid x)$. Novelty rejection takes priority; otherwise a known-attack label requires its confidence threshold. The calibration union is at most 1\%, while the achieved test rate is measured. All original reference checkpoints receive this same rule.
+
+\section{Results and interpretation}
+The completed core contains 105 fitted models and 33 pretraining checkpoints. The follow-up adds 36 fits and nine pretrains, plus postprocessing of 18 original checkpoints. All declared comparisons are complete. Table~\ref{tab:recall} includes all three seeds, not the best test seed. Across the 54 follow-up evaluations, achieved novelty-only benign test rejection ranges from \MinimumTestFPR\% to \MaximumTestFPR\%.
+
+\input{tables/primary_results}
+
+\paragraph{Representation quality does not determine threshold recall.}
+With 1\% labels, group masking reaches AUROC \ReconLowAUC{} on Recon and \WebLowAUC{} on Web, exceeding the supervised and random-mask means. Mirai favors the alternatives. At 10\% labels, group masking improves Web recall over supervised training but not Recon or Mirai. Isolation Forest recalls are 4.0\%, 4.7\% and 8.7\% for Recon, Web and Mirai, respectively. Mirai results are particularly seed-sensitive.
+
+For the group-mask models at 10\% labels, known-class macro-F1 is \ReconKnownF\%, \WebKnownF\% and \MiraiKnownF\%, respectively; unfamiliar-detection F1 is \ReconUnknownF\%, \WebUnknownF\% and \MiraiUnknownF\%. Unfamiliar precision treats all familiar categories as negatives. Web precision is only \WebUnknownPrecision\%. Accuracy obscures this rare-event failure: an always-known rule already achieves \WebAlwaysKnownAccuracy\% unknown-versus-known accuracy on Web.
+
+\paragraph{Semantic grouping has no established advantage.}
+For Recon at 10\% labels, shuffled groups reach 16.7\% recall versus 14.3\% for semantic groups at 30\% masking. At 50\% masking, random and group-mask AUROCs are 0.702 and 0.697. These controls do not establish a benefit attributable to the semantic group definitions.
+
+\paragraph{The follow-up does not yield a consistent recall gain.}
+Contrastive fine-tuning raises group-mask MLP AUROC from \ReconOriginalAUC{} to \ReconContrastiveAUC{} on Recon and from \WebOriginalAUC{} to \WebContrastiveAUC{} on Web. Primary recall nevertheless decreases in both cases. The combined Transformer objective has lower mean recall than the original group-mask MLP on all three families. Scratch contrastive training has higher Mirai mean recall, but a 36.8-point standard deviation. These findings support neither universal pretraining gains nor a consistent advantage from attention. This follow-up was motivated by inspected core results on the same benchmark and is not an independent confirmation.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{figures/calibration.pdf}
+\caption{Changing only the decision rule of the frozen group-mask MLP reduces total benign alerts, but also unseen-attack binary recall. An alert can name a known attack or reject traffic as unfamiliar. Bars show three-seed means; whiskers show sample SD.}
+\label{fig:calibration}
+\end{figure}
+
+\paragraph{False-alarm control has a substantial detection cost.}
+Before full-alert calibration, benign alerts from the group-mask model average 20.6\%, 21.4\% and 25.7\% on Recon, Web and Mirai, despite about 1\% novelty-only rejection. Known-class errors create the additional alerts. The new rule reduces these rates to 0.96\%, 0.93\% and 0.98\%. However, unseen attacks raising any alert fall from 76.1\%, 79.2\% and 100\% to 21.8\%, 11.5\% and 97.7\% (Fig.~\ref{fig:calibration}). These are binary malicious-traffic recalls, distinct from unfamiliar recognition in Table~\ref{tab:recall}. Reducing alerts alone is not sufficient evidence of a better detector.

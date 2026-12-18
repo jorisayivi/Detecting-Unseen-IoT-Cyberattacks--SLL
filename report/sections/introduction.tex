@@ -1,0 +1,8 @@
+\begin{abstract}
+We study whether masked reconstruction of traffic measurements improves detection of attack families excluded from training. On an audited CICIoT2023 population of 14.83 million unique records, we compare supervised and masked MLPs, masking controls, attention, contrastive fine-tuning, and benign-only alert calibration. Group masking improves low-label novelty ranking on Recon and Web, but not consistently recall at the prescribed threshold. Attention and contrastive objectives do not resolve this gap. Calibrating the complete alert decision reduces false alarms to about 1\%, with a substantial cost in unseen Recon and Web detection.
+\end{abstract}
+
+\section{Introduction}
+An intrusion classifier can map an unfamiliar attack to a familiar category or to benign traffic. We therefore distinguish recognizing a known family, flagging an unfamiliar pattern, and raising any malicious-traffic alert. An unseen family is excluded from every fitting and selection stage, including unlabeled pretraining. This evaluates a defined form of novelty detection, not arbitrary real-world zero-day attacks.
+
+SAFE applies masked representation learning to intrusion detection~\cite{li2025safe}, while SCARF studies feature corruption for tabular contrastive pretraining~\cite{bahri2022scarf}. These approaches motivate learning dependencies between traffic measurements. We investigate whether masking related features together improves transferable representations. Our contributions are an audited family-holdout protocol, controlled comparisons of masking and representation objectives, and a joint alert-calibration experiment. The detection component produces embeddings and unfamiliar alerts for subsequent analyst review.
