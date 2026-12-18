@@ -1,0 +1,93 @@
+{
+  "component": "optional alert discovery; not part of the core zero-shot benchmark",
+  "run": "/kaggle/input/notebooks/redaabid/iot-main-recon-s17/main_Recon_s17/runs/Recon_grouped_mask_s17_m30/b010",
+  "holdout": "Recon",
+  "known_classes": [
+    "Benign",
+    "BruteForce",
+    "DDoS",
+    "DoS",
+    "Mirai",
+    "Spoofing",
+    "Web"
+  ],
+  "feature_names": [
+    "Header_Length",
+    "Protocol Type",
+    "Time_To_Live",
+    "Rate",
+    "fin_flag_number",
+    "syn_flag_number",
+    "rst_flag_number",
+    "psh_flag_number",
+    "ack_flag_number",
+    "ece_flag_number",
+    "cwr_flag_number",
+    "ack_count",
+    "syn_count",
+    "fin_count",
+    "rst_count",
+    "HTTP",
+    "HTTPS",
+    "DNS",
+    "Telnet",
+    "SMTP",
+    "SSH",
+    "IRC",
+    "TCP",
+    "UDP",
+    "DHCP",
+    "ARP",
+    "ICMP",
+    "IGMP",
+    "IPv",
+    "LLC",
+    "Tot sum",
+    "Min",
+    "Max",
+    "AVG",
+    "Std",
+    "Tot size",
+    "Variance"
+  ],
+  "detector": "prototype_1",
+  "threshold": 0.8500795960426331,
+  "cache_fingerprint": "bb567187a6be714d6f3ad1ab9d3116fb6a4fde02c1abe2724a714fdc520b797e",
+  "checkpoint_cache_fingerprint": "bb567187a6be714d6f3ad1ab9d3116fb6a4fde02c1abe2724a714fdc520b797e",
+  "cache_lineage_audit": null,
+  "checkpoint_sha256": "7314cb646e56c7e807f31f8a43a6b7baca0f05c42c43fff4a8d8838221b99432",
+  "prototypes_sha256": "e2295dc7efca656706f96f77e748cbe1024f25ce1c8e56cd19bd904698fbf7f8",
+  "model_config": {
+    "hidden": [
+      256,
+      128
+    ],
+    "embedding": 64
+  },
+  "split_rule": "splitmix64(record_id XOR 20261217) even -> discovery; odd -> future query",
+  "split_salt": 20261217,
+  "counts": {
+    "test_known": {
+      "records": 2831590,
+      "discovery_records": 1416158,
+      "discovery_alerts": 12617
+    },
+    "test_unknown": {
+      "records": 133956,
+      "discovery_records": 66727,
+      "discovery_alerts": 10555
+    }
+  },
+  "discovery_alerts_total": 23172,
+  "exported_alerts": 20000,
+  "alert_cap": 20000,
+  "alert_sample_seed": 2027,
+  "alert_sampling": "uniform over all discovery alerts, independent of labels and source file",
+  "future_query_records": 1482661,
+  "future_query_sample": 300000,
+  "future_sampling": "uniform over the future-query buffer, fixed before scoring",
+  "reference_records": 100000,
+  "max_abs_score_difference_vs_saved": 1.0728836059570312e-06,
+  "torch": "2.11.0+cpu",
+  "device": "cpu"
+}

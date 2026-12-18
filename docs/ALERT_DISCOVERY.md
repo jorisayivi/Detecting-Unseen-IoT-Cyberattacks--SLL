@@ -2,7 +2,15 @@
 
 Optional component (owner: Joris), following [the discovery brief](DISCOVERY_AND_ADAPTATION_HANDOFF.md). It does not change the core detector or its 105-fit benchmark, and its numbers are not zero-shot results.
 
-**Status:** implemented and tested on synthetic data only (`tests/test_discovery.py`, `test_clustering_compare.py`). No real-data result exists yet.
+**Status:** implemented, unit-tested on synthetic data (`tests/test_discovery.py`, `test_clustering_compare.py`) and run on the real corpus for Recon, Web and Mirai (seed-17 group-mask checkpoints at 10% labels, Kaggle CPU kernels `jorisayivi/iot-discovery-<family>-grouped-mask-s17-m30-b010`). Saved outputs are in [evidence/discovery/](evidence/discovery/); `summary.json` collects the reported numbers.
+
+| Withheld family | Alerts (held-out) | Groups (held-out majority) | Noise | Capture | Contamination | Explained at B=20 / 50 (random at 50) |
+|---|---|---|---|---|---|---|
+| Recon | 23,172 (10,555) | 52 (34) | 33.9% | 54.7% | 0.46% | 31.3% / 54.2% (0.26%) |
+| Web | 31,471 (143) | 47 (0) | 32.1% | 0.0% | n/a | 0% / 0% (0%) |
+| Mirai | 52,532 (47,452) | 60 (49) | 32.8% | 66.8% | 0.02% | 52.1% / 64.5% (0.25%) |
+
+Alert counts cover the discovery half before the 20,000-alert sample; other columns use the sample. Web is a negative case: the detector flags too few Web records for any group to form. These are one-seed results with a simulated analyst, not zero-shot benchmark scores.
 
 ## What it does
 
