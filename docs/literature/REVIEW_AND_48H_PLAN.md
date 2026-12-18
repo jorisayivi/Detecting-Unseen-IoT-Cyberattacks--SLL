@@ -253,3 +253,89 @@ For the eventual video, use an **assumed 6–8 minute** structure until the perm
 ## 12. Current next actions
 
 Inspect the already submitted first neural and CPU baseline jobs. Verify their actual completion, populations, losses and metrics. Schedule remaining paired experiments using measured throughput, then produce tables/plots and the five-page report. The supporting references and reading matrix remain available in this directory. The submitted proposal stays unchanged; optional extensions are reported separately from its core benchmark.
+
+## 13. Follow-up review, 18 December 2026: proposed final extension
+
+**Decision status: approved on 18 December and implemented in the separate extension. The user explicitly removed GPU pilots; full-job submission follows local tests.** No benchmark improvement is established yet. See [the implemented protocol](../EXTENSION.md). The historical execution instructions above predate the completed 105-fit core; [FULL_RESULTS.md](../evidence/FULL_RESULTS.md) is the current core evidence. Preserve the submitted proposal and all original results.
+
+The user currently plans around 19 December at 23:59 Europe/Paris, but the professor has not confirmed the cutoff. The live Kaggle quota checked during this review was 28.07 GPU hours remaining (1.93 used). These are platform-reported quota hours, not a measured training ETA. The existing CPU plotting job reports COMPLETE; its saved contents still require separate verification. Joris and Julian are still pursuing alert grouping and analyst-feedback adaptation.
+
+### Observed problems and candidate explanations
+
+- Group-mask unknown recall at 10% labels is 14.3%, 5.7% and 18.8% on Recon, Web and Mirai, respectively. It does not consistently exceed supervised training.
+- The novelty-only benign rejection is about 1%, while the full classifier-or-novelty alert rule flags 20.6%, 21.4% and 25.7% of benign traffic. Calibration must account for both branches.
+- Better global ranking is insufficient: Recon group-mask energy has mean AUROC 0.9653 but only 7.09% unknown recall at the benign-calibrated threshold, versus 14.31% recall for the primary prototype score.
+- Reconstruction and cross-entropy do not explicitly optimize compact same-family embeddings for the subsequent distance detector. This is a plausible mechanism to investigate, not a diagnosed cause established by our results.
+- Meaningful masking groups have not demonstrated superiority over shuffled groups. Do not present their semantic benefit as established when motivating an extension.
+
+### Primary-source comparison
+
+This is a targeted follow-up review, not an exhaustive systematic review. Papers describe different populations, modalities, supervision and thresholds; their headline scores are not directly comparable to ours.
+
+| Work | Relevant finding | Implication and boundary |
+|---|---|---|
+| [FT-Transformer, NeurIPS 2021](https://arxiv.org/abs/2106.11959) | Feature-specific numerical/categorical tokenization, transformer blocks, and a CLS representation for tabular prediction. | A suitable attention backbone for our 37 measurements. It does not itself establish unknown-family detection improvements. |
+| [Supervised Contrastive Learning, NeurIPS 2020](https://arxiv.org/abs/2004.11362) | Same-class positives and different-class negatives shape embedding geometry. | Motivates a metric objective during labeled fine-tuning. The original image method uses a projection head and a separate frozen-encoder classification stage; our proposed joint objective is an adaptation. |
+| [SCARF, ICLR 2022](https://arxiv.org/abs/2106.15147) | Feature corruption produces contrastive views for tabular pretraining. | Supports tabular contrastive learning as a candidate. Its reported classification gains do not establish performance on our strict family-holdout task. |
+| [SSCL-IDS, IFIP Networking 2024](https://www.kom.tu-darmstadt.de/assets/178ce317-528a-4013-944e-1cdf00f8c852/GRH24.pdf) | Contrastive learning from corrupted benign traffic for intrusion detection/generalization. | Direct precedent: do not claim that applying contrastive learning to traffic is new. Its benign-pretraining setting differs from our eligible known-family mixture. |
+| [SSD, ICLR 2021](https://arxiv.org/abs/2103.12051) | Self-supervised representations plus Mahalanobis detection; supervised and few-shot extensions. | Representation learning and the scoring rule must work together. Contrastive open-set detection is established. |
+| [Deep nearest neighbors, ICML 2022](https://arxiv.org/abs/2204.06507) | Nonparametric distances relax parametric feature-distribution assumptions. | A potential scoring control if time permits; avoid changing the score at the same time as every representation factor. |
+| [VOS, ICLR 2022](https://arxiv.org/abs/2202.01197) | Samples virtual outliers from low-likelihood feature-space regions to train rejection. | A viable alternative with an explicit unknown-training signal, but synthetic outliers need not resemble real withheld attacks. |
+| [NPOS, ICLR 2023](https://arxiv.org/abs/2303.02966) | Synthesizes outliers near low-density boundary embeddings without a global Gaussian model. | Addresses VOS's restrictive distributional assumptions, with extra sampling, memory-bank and distance-computation machinery. |
+| [Understanding limitations of tabular SSL, 2024](https://link.springer.com/article/10.1007/s10044-023-01208-1) | On its ODDS benchmarks, SSL embeddings did not surpass raw-feature baselines; irrelevant embedding directions can hurt detection. | Counterevidence to automatic gains from more SSL or attention. Its smaller one-class benchmarks differ from ours. |
+| [Understanding contrastive OOD limitations, 2022 preprint](https://arxiv.org/abs/2211.03183) | Benefits depend on instance/class discrimination and the inference rule; high-variance directions may help or hurt. | Compact supervised clusters are a hypothesis to test, not a guarantee of separating an excluded family. |
+| [SiamXBERT, revised November 2026 preprint](https://arxiv.org/abs/2602.12183) | Pretrained language encoder plus Siamese meta-learning and a dual-modality traffic representation. | Language models are possible; their reported setup is more than directly feeding our CSV measurements to DistilBERT. Not the smallest extension of our current pipeline. |
+| [ZeroSphere, December 2026 preprint](https://arxiv.org/abs/2612.03530) | Synthetic outliers, prototype/local distances and known-only calibrated score fusion on Wi-Fi AWID3. | A close recent unknown-detection precedent; no claim that geometric unknown training or score fusion is unprecedented. |
+| [Operationally calibrated open-world IDS, online November 2026](https://link.springer.com/article/10.1007/s11416-026-00692-3) | Calibrated unknown detection plus conformal review; extra review raises both detection and benign workload. | Closely supports separating novelty-only performance from the complete alert burden. Its own stronger individual/ablated results also caution against blindly adding scores. |
+
+### Recommendation: contrastive fine-tuning, with a controlled attention comparison
+
+Retain masked reconstruction pretraining. During labeled fine-tuning, compare cross-entropy alone with cross-entropy plus a supervised contrastive term on normalized 64-dimensional encoder outputs:
+
+`L = L_weighted_CE + lambda * L_SupCon`.
+
+Two stochastic dropout views of each labeled record provide a guaranteed same-record positive; other records with the same available known-family label are also positives. This avoids asserting that arbitrary numerical feature corruption preserves an attack's identity. Only the selected fine-tuning labels may define class positives. A fixed starting temperature of 0.1 and lambda of 0.1 are proposed, not validated optimum settings. Applying the metric loss directly to the encoder and optimizing jointly with classification is an explicitly documented adaptation of SupCon.
+
+Compare the original MLP with a small **FT-Transformer-style** encoder: 37 feature tokens plus CLS, feature identities, type-specific value embeddings, separate artificial-mask and missing-value handling, two transformer blocks, token width 64, four attention heads and FFN width 256. A 64-dimensional CLS output uses the same classifier and type-aware reconstruction interfaces. This is a proposed reduced configuration, not the paper's default architecture. It needs no text serialization, pretrained BERT, packet ordering, host graph or second dataset.
+
+For an interpretable comparison, preserve the primary one-prototype distance definition and the known-only threshold procedure across representations. Additional scores are secondary controls. Neither attention maps nor feature-group perturbation scores should be advertised as causal explanations.
+
+### Minimal useful comparison and controls
+
+Primary extension setting: 10% labels; Recon/Web/Mirai; seeds 17/29/43. Use exactly the original eligible records, nested labels and family exclusions.
+
+| Variant | Purpose | Existing or new |
+|---|---|---|
+| Supervised MLP, cross-entropy | Original supervised reference | Existing |
+| Masked MLP, cross-entropy | Original masked reference | Existing |
+| MLP from scratch, cross-entropy plus contrastive | Check whether masked initialization is necessary for any gain | New |
+| Masked MLP, cross-entropy plus contrastive | Isolate the metric-objective change within the current backbone | New |
+| Masked tabular transformer, cross-entropy | Attention-backbone control | New |
+| Masked tabular transformer, cross-entropy plus contrastive | Combined candidate | New |
+
+This requires **36 new fine-tuning fits and nine new transformer pretraining checkpoints** at the primary label budget. Transformer pretraining is shared between its two fine-tuning objectives. Existing MLP pretraining is reused; do not continue already fine-tuned checkpoints and then compare unequal fine-tuning exposure. Use matched optimization/update budgets for each within-backbone objective comparison. If a smaller batch or another training change is required, rerun the matching cross-entropy control rather than attributing that change to contrastive learning.
+
+The user explicitly requested no GPU pilots after approving the design. Run local correctness tests and submit the complete primary comparison directly with frozen settings, original upper epoch limits and early stopping. Both transformer objectives use the same fixed optimizer/AMP recipe; the original MLP recipe is preserved. Disclose these architecture-specific optimization settings. No 1% extension or test-driven expansion is currently scheduled. The two saved full batches have 9.5-hour application caps each; these are resource limits rather than measured ETAs.
+
+### Calibrate the complete alert rule as a separately measured addition
+
+Keep the original novelty-only evaluation at its 1% benign calibration target. Also evaluate an end-to-end decision rule with a predeclared split of a 1% empirical benign alert budget: 0.5% for the novelty branch and 0.5% for an attack-confidence branch such as `1 - p(Benign)`.
+
+An unfamiliar score above its threshold yields UNKNOWN. Otherwise, sufficiently high attack confidence yields the highest-scoring known attack family; otherwise the record is accepted as BENIGN. Measure the union of both alert events on calibration and test traffic. The empirical calibration union is bounded by the sum of the branch rates, but this is not a deployment guarantee and does not ensure better recall. Apply the same rule to old and new models. Report strict unknown recall, binary malicious recall, achieved total benign alerts and known-family macro-F1 separately; lowering false alarms by suppressing nearly all attacks is not success.
+
+Success would be a repeatable improvement in unfamiliar recall at comparable achieved benign rejection, with acceptable known-family retention, and/or a better complete-system recall/false-alarm tradeoff. Higher AUROC alone is insufficient. Results may be mixed or negative. The previous held-out results have already informed this extension, so describe it as an analysis-motivated follow-up on the same benchmark, not an untouched external confirmation or a search for the best test seed.
+
+### Course connection, originality and team interfaces
+
+The supplied slides were reread through the saved PDF text extractions:
+
+- `DL06-Frontier`, PDF pages 24-27: masked autoencoders; pages 28-33: contrastive family, SimCLR, augmentation and NT-Xent.
+- `DL05-Transformers`, PDF pages 21-22 and 27-28: scaled/multi-head attention, transformer blocks, normalization and skip connections. Feature identities replace any claim of temporal CSV-column ordering.
+- `DL06-Generative`, PDF pages 25-30: deterministic versus variational autoencoding and reconstruction/regularization. VOS's Gaussian feature modeling is an alternative idea, not an implemented VAE in our system.
+- `DL02-Backprop`, PDF pages 49 and 54-60: train-only normalization, regularization, early stopping and dropout.
+
+The contribution would be a traffic-specific implementation and controlled test of reconstruction pretraining, metric fine-tuning, attention and full-alert calibration. SupCon, transformers, synthetic outliers, prototypes and calibrated triage are established methods. This review does not establish that our combination is unprecedented, that it is the most original possible method, or that it will improve performance.
+
+Preserve the 64-dimensional embedding/checkpoint/prototype export contract so the additional encoder can optionally feed Joris's clustering and Julian's analyst-feedback components. Their original fixed-checkpoint experiment remains independently valid and should not wait for this campaign. Updated-encoder feedback results must have their own identity; analyst labels never enter the zero-shot comparison.
+
+For five report pages, aim for one shared pipeline figure, one compact architecture/objective ablation, and one team-level detection-to-feedback result. Do not allocate a page to each architecture or report all runs individually. The user's approval is recorded in the conversation; no results for the extension currently exist.

@@ -20,6 +20,8 @@ Codex and other coding assistants should read [AGENTS.md](AGENTS.md) and the pro
 
 ## Current state
 
+**Approved final extension:** a separate contrastive/Transformer comparison is being implemented and submitted with **no GPU pilot**, as requested. It adds 36 fits and nine pretraining checkpoints, plus calibration of the complete alert rule. See [extension design and implementation](docs/EXTENSION.md). These are planned new experiments; the verified core results below are unchanged.
+
 **The entire declared core study is complete: 105/105 evaluated fits and 33/33 SSL pretraining checkpoints.** This includes 96 neural fits, nine Isolation Forest fits, three seeds, three unseen families, all label budgets, masking ablations and four neural novelty scores. All five saved training jobs are COMPLETE. Stage success markers, training source/configuration, cache lineage and exact evaluation populations have been verified.
 
 Read the [complete results and interpretation](docs/evidence/FULL_RESULTS.md), [main overview PDF](docs/evidence/figures/full_study_overview.pdf), and [metric definitions](docs/evidence/METRICS_AND_NEXT_METHOD.md). There are **28 passing synthetic/integrity tests**, separate from real benchmark performance.
@@ -28,7 +30,7 @@ The prepared data remains **`redaabid/iot-prepare-cli/1`**, with **14,830,486 re
 
 Results are mixed: group masking improves low-label AUROC on Recon and Web, but does not consistently improve the proposal's primary unfamiliar-attack recall at the benign false-positive target. Semantic groups have no demonstrated decisive advantage over shuffled groups. Full-system benign alert rates remain too high. These are reportable findings, not evidence of universal superiority or deployment readiness.
 
-There is enough core evidence to start the five-page report and video. The next practical additions are final-alert calibration and the separately evaluated discovery/analyst-feedback component. Those extensions are still plans. Do not resubmit completed core experiments. See the dated [run snapshot](docs/RUN_STATUS.md) and [next steps](docs/NEXT_STEPS.md).
+There is enough core evidence to start the five-page report and video. Final-alert calibration is now implemented in the approved contrastive/Transformer extension; its performance awaits completed runs. Discovery/analyst-feedback remains a separate team component. Do not resubmit completed core experiments. See the dated [run snapshot](docs/RUN_STATUS.md), [extension protocol](docs/EXTENSION.md) and [next steps](docs/NEXT_STEPS.md).
 
 ## What the GPU experiment does
 

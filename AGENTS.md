@@ -4,6 +4,8 @@ Read `README.md`, `docs/PROJECT_CONTEXT.md`, `docs/RUN_STATUS.md` and the user's
 
 ## Current workflow
 
+- The user approved the final contrastive/Transformer extension on 18 December and explicitly requested **no GPU pilots**. See `docs/EXTENSION.md` and `configs/extension_v1.json`. Its 36 new fits and nine new pretrains use separate source pins/output namespaces. Do not duplicate jobs, change the completed core, tune against held-out results, or introduce a pilot approval step.
+
 - Kaggle is the execution platform. Use the official CLI with the current member's account, or the self-contained notebooks.
 - Preparation is complete at `redaabid/iot-prepare-cli/1`; verify private input access before submitting dependent jobs. Do not download or prepare the full corpus again by default.
 - The status document is a dated snapshot. Query live job status before submitting duplicates or claiming results.
@@ -36,7 +38,7 @@ Read `README.md`, `docs/PROJECT_CONTEXT.md`, `docs/RUN_STATUS.md` and the user's
 
 Run `python -m unittest discover -s tests -v` for changes to the data/model/training/execution paths, using a compatible PyTorch environment. Tests are synthetic and require no real corpus or GPU. For documentation-only changes, check links and consistency; do not rerun expensive model tests without a reason.
 
-There are now 28 passing local tests, including reporting and strict cache-compatibility checks. The completion builder retains the original `cb37cb5...` source bundle; do not substitute regenerated notebooks with a different training hash midway through this comparison. Its three batches cover 33 + 54 + 6 fits, exactly the complement of the first 12.
+There are now 37 passing local tests: the original 28 plus nine extension checks, including synthetic end-to-end training, chunked-loss gradients, exact cache import, full-alert calibration and complete-job accounting. The completion builder retains the original `cb37cb5...` source bundle; do not substitute regenerated notebooks with a different training hash midway through the core comparison. Its three batches cover 33 + 54 + 6 fits, exactly the complement of the first 12.
 
 Validate generated notebook syntax/schema and job metadata before submission. Do not install a different GPU PyTorch build into a working Kaggle image merely to match a local environment.
 

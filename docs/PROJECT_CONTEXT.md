@@ -60,13 +60,15 @@ An unknown score does not identify a real exploit or prove maliciousness. Neares
 
 ## What has run and what has not
 
+On 18 December the user approved the [contrastive/Transformer extension](EXTENSION.md), explicitly skipping GPU pilots. Implementation/submission is in progress: 36 new fits, nine new pretraining checkpoints and 18 postprocessed original references at 10% labels. The full-alert rule is implemented separately from the unchanged core. New performance is pending completed jobs; do not describe an approved implementation as a measured gain. Joris and Julian confirmed their separate grouping/feedback direction. The current planning assumption is 19 December 23:59 Europe/Paris; the professor's exact cutoff is still unconfirmed.
+
 The complete declared core study is finished and verified: **105 evaluated fits and 33 SSL pretraining checkpoints**, using three seeds, three unseen families, all label budgets and the masking/score controls. All five saved version-1 training jobs are COMPLETE. Source/configuration identities, stage markers, exact selected populations and finite metrics were checked; no expected fit is missing. There are 28 passing local integrity/synthetic tests. Read [complete results](evidence/FULL_RESULTS.md) and [run status](RUN_STATUS.md).
 
 The result is mixed: improved Recon/Web low-label ranking, no universal primary-recall gain, weak evidence that semantic group meaning helps, and excessive total benign alerts. The main report should lead with the proposal's unknown recall at the benign false-positive target. AUROC is supporting evidence. Conventional accuracy/precision/recall/F1 are in the [metric guide](evidence/METRICS_AND_NEXT_METHOD.md) and complete evidence files.
 
 Mirai CPU and neural normalization values differ only by <=4.45e-16, while every selected-index hash and other metadata field is exact. Preserve both original fingerprints. An explicit aggregation-only audit accepts <=1e-14 drift in mean/median/scale with all other fields exact; it never relaxes a training or checkpoint-resume check. The evidence records that exception.
 
-No core training remains to submit. Start the five-page report and video now. The intended practical extensions are calibration of the final alert decision and a separate alert-discovery/analyst-feedback loop; neither is implemented or evaluated yet. The user confirmed on 17 December that Joris and Julian had not started those components. Their proposed ownership remains optional.
+No core training remains to submit. The final-alert calibration implementation is part of the newly approved contrastive/Transformer extension, with results pending completed jobs. The separate alert-discovery/analyst-feedback loop remains Joris and Julian's direction, reconfirmed by the user on 18 December; no results from their work are available here yet. Prepare the five-page report from completed evidence and add new results only after verification.
 
 ## Source pins and cleanup
 
