@@ -1,17 +1,21 @@
 # Verified run status
 
-## New extension submitted on 18 December
+## Complete extension verified on 18 December
 
-Both full extension notebooks have been submitted and checked as **RUNNING**, version 1:
+Snapshot: 2026-12-18T02:25:47.986049+00:00. Both saved version-1 jobs are **COMPLETE**, with all expected stages and artifacts verified.
 
-| Saved job | New fits | New pretrains | Original-reference evaluations |
-|---|---:|---:|---:|
-| [`redaabid/iot-extension-v1-a/1`](https://www.kaggle.com/code/redaabid/iot-extension-v1-a) | 20 | 5 | 10 |
-| [`redaabid/iot-extension-v1-b/1`](https://www.kaggle.com/code/redaabid/iot-extension-v1-b) | 16 | 4 | 8 |
+| Saved job | New fits verified | Pretrains verified | Original-reference evaluations verified | Application runtime |
+|---|---:|---:|---:|---:|
+| [`redaabid/iot-extension-v1-a/1`](https://www.kaggle.com/code/redaabid/iot-extension-v1-a) | 20/20 | 5/5 | 10/10 | 91.6 min |
+| [`redaabid/iot-extension-v1-b/1`](https://www.kaggle.com/code/redaabid/iot-extension-v1-b) | 16/16 | 4/4 | 8/8 | 66.8 min |
 
-Source pin: `1768edef9b3ad5384a6d5b186dab910831a2267f`. **No GPU pilots.** All 37 local tests passed; final changed extension components were checked again. The notebooks embed source and need no GitHub authentication. Each saved notebook schedules its entire batch independently of the laptop. See [the extension protocol](EXTENSION.md) and [machine-readable dated status](../configs/extension_run_registry.json).
+Total: **36 new fits, nine pretraining checkpoints and 18 original-reference evaluations**, three seeds for each of Recon/Web/Mirai at 10% fine-tuning labels. Source pin: `1768edef9b3ad5384a6d5b186dab910831a2267f`. No GPU pilots. All 37 local tests passed before submission. The original 105-fit core below remains unchanged.
 
-New performance remains pending completed, verified outputs. The original 105-fit core below remains unchanged and complete. A 9.5-hour application cap per batch is a resource guard, not an ETA. Check live status before any retry; do not create duplicate versions because logs have not appeared yet.
+Read [complete extension results](evidence/EXTENSION_RESULTS.md), [two-page visual PDF](evidence/figures/extension_results.pdf), [source-linked evidence](evidence/extension_study.json) and [machine-readable status](../configs/extension_run_registry.json). No training remains in the approved matrices; do not resubmit these jobs.
+
+The results do not establish a consistent recall gain from attention or contrastive training. The fixed group-mask MLP's total benign alerts fall from 20.6/21.4/25.7% to 0.96/0.93/0.98% for Recon/Web/Mirai after full-alert calibration. This costs unseen-attack binary recall: 76.1/79.2/100% becomes 21.8/11.5/97.7%. Report both sides of that tradeoff.
+
+Verification downloaded 337 compact records with SHA-256 receipts, checked source/configuration and exact population identities, successful stages, finite histories and metrics, remote checkpoint/prediction presence and reproduction of the original 18 reference evaluations. Tensor and full prediction payloads were not independently reevaluated locally. The two runtime counters exclude startup/output persistence and are not summed elapsed time or GPU quota.
 
 ## Completed original study
 
@@ -35,7 +39,7 @@ Read [complete performance and interpretation](evidence/FULL_RESULTS.md), [the o
 - The primary metric is unfamiliar-family recall at the frozen 1% benign calibration target, with achieved test FPR reported. Gains on that metric are mixed.
 - The masking controls do not establish a clear advantage from semantic group meaning.
 - Total benign alerts remain much higher than novelty-only rejection; this is the main practical failure to address.
-- The core supplies substantial material for the five-page report and video. Optional calibration/discovery/adaptation additions are not implemented results yet.
+- The core and completed extension supply substantial material for the five-page report and video. Calibration is now measured; discovery/adaptation remains a separate team contribution pending its own verified results.
 
 ## Completed runtimes
 

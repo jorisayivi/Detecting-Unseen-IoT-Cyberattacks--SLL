@@ -18,7 +18,7 @@ The proposal commits to a compact masked-reconstruction encoder, limited-label c
 | Prototype novelty score and known-only thresholds | `iotids/detection.py`, benign-only calibration target 1% |
 | Hold out a complete family | Recon, Web and Mirai in separate experiments; excluded even from SSL |
 | Baselines, ablations and three seeds | Implemented study plan: 105 evaluated fits, seeds 17/29/43 |
-| Report results and limits | First 12 fits verified; broader comparisons pending |
+| Report results and limits | All 105 core fits and the separate 36-fit extension verified; mixed gains and limitations reported |
 
 The optional discovery/feedback component is additional work after detection. It is neither required by the submitted proposal nor implemented yet. Teammates can accept, adapt or decline it without invalidating the core study.
 
@@ -60,15 +60,15 @@ An unknown score does not identify a real exploit or prove maliciousness. Neares
 
 ## What has run and what has not
 
-On 18 December the user approved the [contrastive/Transformer extension](EXTENSION.md), explicitly skipping GPU pilots. Implementation/submission is in progress: 36 new fits, nine new pretraining checkpoints and 18 postprocessed original references at 10% labels. The full-alert rule is implemented separately from the unchanged core. New performance is pending completed jobs; do not describe an approved implementation as a measured gain. Joris and Julian confirmed their separate grouping/feedback direction. The current planning assumption is 19 December 23:59 Europe/Paris; the professor's exact cutoff is still unconfirmed.
+On 18 December the user approved the [contrastive/Transformer extension](EXTENSION.md), explicitly skipping GPU pilots. Both saved jobs are now COMPLETE: 36 new fits, nine new pretraining checkpoints and 18 postprocessed original references at 10% labels, all verified across three seeds and three families. The full-alert rule is evaluated separately from the unchanged core. Read [extension results](evidence/EXTENSION_RESULTS.md): no consistent attention/contrastive recall gain, and a measured false-alarm versus unseen-attack recall tradeoff. Joris and Julian confirmed their separate grouping/feedback direction. The current planning assumption is 19 December 23:59 Europe/Paris; the professor's exact cutoff is still unconfirmed.
 
-The complete declared core study is finished and verified: **105 evaluated fits and 33 SSL pretraining checkpoints**, using three seeds, three unseen families, all label budgets and the masking/score controls. All five saved version-1 training jobs are COMPLETE. Source/configuration identities, stage markers, exact selected populations and finite metrics were checked; no expected fit is missing. There are 28 passing local integrity/synthetic tests. Read [complete results](evidence/FULL_RESULTS.md) and [run status](RUN_STATUS.md).
+The complete declared core study is finished and verified: **105 evaluated fits and 33 SSL pretraining checkpoints**, using three seeds, three unseen families, all label budgets and the masking/score controls. All five saved version-1 training jobs are COMPLETE. Source/configuration identities, stage markers, exact selected populations and finite metrics were checked; no expected fit is missing. There are 37 passing local integrity/synthetic tests including the extension. Read [complete results](evidence/FULL_RESULTS.md) and [run status](RUN_STATUS.md).
 
 The result is mixed: improved Recon/Web low-label ranking, no universal primary-recall gain, weak evidence that semantic group meaning helps, and excessive total benign alerts. The main report should lead with the proposal's unknown recall at the benign false-positive target. AUROC is supporting evidence. Conventional accuracy/precision/recall/F1 are in the [metric guide](evidence/METRICS_AND_NEXT_METHOD.md) and complete evidence files.
 
 Mirai CPU and neural normalization values differ only by <=4.45e-16, while every selected-index hash and other metadata field is exact. Preserve both original fingerprints. An explicit aggregation-only audit accepts <=1e-14 drift in mean/median/scale with all other fields exact; it never relaxes a training or checkpoint-resume check. The evidence records that exception.
 
-No core training remains to submit. The final-alert calibration implementation is part of the newly approved contrastive/Transformer extension, with results pending completed jobs. The separate alert-discovery/analyst-feedback loop remains Joris and Julian's direction, reconfirmed by the user on 18 December; no results from their work are available here yet. Prepare the five-page report from completed evidence and add new results only after verification.
+No core or approved extension training remains to submit. Final-alert calibration and the attention/contrastive comparison are complete, with verified results and figures in the extension evidence. The separate alert-discovery/analyst-feedback loop remains Joris and Julian's direction, reconfirmed by the user on 18 December; no results from their work are available here yet. Prepare the five-page report from completed evidence and add new results only after verification.
 
 ## Source pins and cleanup
 
@@ -84,4 +84,4 @@ Notebook generation uses two commits: first commit source, build notebooks embed
 
 For discovery/adaptation, combine all rejected discovery records, including false alarms; do not filter by true unknown labels. Keep reviewed discovery examples disjoint from future-query records. After labels are supplied, results are few-shot adaptation, not zero-shot unknown detection.
 
-The final report is five CVPR-format pages excluding references, plus code and a results video. Deadline: 18 December 2026; exact cutoff hour and video duration need confirmation. The visual working guide is not the final report. Next: write from the complete verified core evidence, produce remaining score-distribution/curve diagnostics, and implement targeted operational/feedback additions separately. Do not start another architecture sweep to search for a favorable test score.
+The final report is five CVPR-format pages excluding references, plus code and a results video. Current planning assumption: 19 December 2026 at 23:59 Europe/Paris; the professor has not confirmed the cutoff. Video duration also needs confirmation. The visual working guide is not the final report. Next: write from the complete verified core evidence, produce remaining score-distribution/curve diagnostics, and implement targeted operational/feedback additions separately. Do not start another architecture sweep to search for a favorable test score.

@@ -2,7 +2,7 @@
 
 The user approved implementation and GPU submission on 18 December 2026, and explicitly requested **no GPU pilots**. This is a separate follow-up to the 105 completed core fits. New implementation is not evidence of improved benchmark performance; new metrics must come from completed saved runs.
 
-Submitted saved jobs: [batch A](https://www.kaggle.com/code/redaabid/iot-extension-v1-a) and [batch B](https://www.kaggle.com/code/redaabid/iot-extension-v1-b), both version 1, using source `1768edef9b3ad5384a6d5b186dab910831a2267f`. See [dated run status](RUN_STATUS.md). The two self-contained notebooks are [A](../notebooks/05_extension_a.ipynb) and [B](../notebooks/06_extension_b.ipynb). Do not rerun them while the saved jobs are active.
+Submitted saved jobs: [batch A](https://www.kaggle.com/code/redaabid/iot-extension-v1-a) and [batch B](https://www.kaggle.com/code/redaabid/iot-extension-v1-b), both version 1, using source `1768edef9b3ad5384a6d5b186dab910831a2267f`. Both are now COMPLETE: 36/36 new fits, 9/9 pretrains and 18/18 reference evaluations are verified. Read [the full results](evidence/EXTENSION_RESULTS.md) and [visual PDF](evidence/figures/extension_results.pdf). No consistent primary-recall gain was established; calibration has a substantial recall cost. See [dated run status](RUN_STATUS.md). The two self-contained notebooks are [A](../notebooks/05_extension_a.ipynb) and [B](../notebooks/06_extension_b.ipynb). Do not rerun them while the saved jobs are active.
 
 ## What changes
 

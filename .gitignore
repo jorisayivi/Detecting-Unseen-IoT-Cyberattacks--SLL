@@ -26,6 +26,7 @@ logs/
 dataset_preview/
 *.csv
 !docs/literature/reading_matrix.csv
+!docs/evidence/extension_study_all_runs.csv
 *.parquet
 *.pcap
 *.pcapng

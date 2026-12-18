@@ -1,37 +1,51 @@
 {
-  "snapshot_utc": "2026-12-18T00:42:22.525202+00:00",
+  "snapshot_utc": "2026-12-18T02:25:47.986049+00:00",
   "source_revision": "1768edef9b3ad5384a6d5b186dab910831a2267f",
   "config": "configs/extension_v1.json",
   "gpu_pilot": false,
   "expected_new_fits": 36,
   "expected_new_pretraining_checkpoints": 9,
   "expected_original_reference_evaluations": 18,
-  "completed_fits_verified": 0,
-  "performance_results_verified": false,
+  "completed_fits_verified": 36,
+  "performance_results_verified": true,
   "local_tests_passed": 37,
   "jobs": [
     {
       "reference": "redaabid/iot-extension-v1-a",
       "source_revision": "1768edef9b3ad5384a6d5b186dab910831a2267f",
-      "phase": "submitted",
+      "phase": "verified_complete",
       "expected_new_fits": 20,
       "expected_pretraining_checkpoints": 5,
       "notebook_sha256": "f73f460352e45963fc61a67d350ffb63e99dfc229f0ebfbc3eaaaa0ac2329224",
       "gpu_pilot": false,
       "version": 1,
-      "last_status": "RUNNING"
+      "last_status": "COMPLETE",
+      "completed_fits": 20,
+      "verified_pretraining_checkpoints": 5,
+      "verified_original_reference_evaluations": 10,
+      "application_seconds": 5494.263141869
     },
     {
       "reference": "redaabid/iot-extension-v1-b",
       "source_revision": "1768edef9b3ad5384a6d5b186dab910831a2267f",
-      "phase": "submitted",
+      "phase": "verified_complete",
       "expected_new_fits": 16,
       "expected_pretraining_checkpoints": 4,
       "notebook_sha256": "0858edca2316051dc41b342460a44a72afa8c7ffa6895b2da388fe54d1c4b6c3",
       "gpu_pilot": false,
       "version": 1,
-      "last_status": "RUNNING"
+      "last_status": "COMPLETE",
+      "completed_fits": 16,
+      "verified_pretraining_checkpoints": 4,
+      "verified_original_reference_evaluations": 8,
+      "application_seconds": 4010.613004362
     }
   ],
-  "note": "Saved remote jobs; no local controller. RUNNING is execution status, not benchmark performance."
+  "note": "Both saved jobs complete; full matrix verified. Findings include negative architecture results and a false-alarm/recall tradeoff; no universal performance gain.",
+  "pretraining_checkpoints_verified": 9,
+  "original_reference_evaluations_verified": 18,
+  "full_study_complete": true,
+  "evidence": "docs/evidence/extension_study.json",
+  "aggregation": "docs/evidence/extension_study_aggregate.json",
+  "result_summary": "docs/evidence/EXTENSION_RESULTS.md"
 }
