@@ -1,5 +1,20 @@
 # Verified run status
 
+## New extension submitted on 18 December
+
+Both full extension notebooks have been submitted and checked as **RUNNING**, version 1:
+
+| Saved job | New fits | New pretrains | Original-reference evaluations |
+|---|---:|---:|---:|
+| [`redaabid/iot-extension-v1-a/1`](https://www.kaggle.com/code/redaabid/iot-extension-v1-a) | 20 | 5 | 10 |
+| [`redaabid/iot-extension-v1-b/1`](https://www.kaggle.com/code/redaabid/iot-extension-v1-b) | 16 | 4 | 8 |
+
+Source pin: `1768edef9b3ad5384a6d5b186dab910831a2267f`. **No GPU pilots.** All 37 local tests passed; final changed extension components were checked again. The notebooks embed source and need no GitHub authentication. Each saved notebook schedules its entire batch independently of the laptop. See [the extension protocol](EXTENSION.md) and [machine-readable dated status](../configs/extension_run_registry.json).
+
+New performance remains pending completed, verified outputs. The original 105-fit core below remains unchanged and complete. A 9.5-hour application cap per batch is a resource guard, not an ETA. Check live status before any retry; do not create duplicate versions because logs have not appeared yet.
+
+## Completed original study
+
 Snapshot: 2026-12-17T19:22:18.677295+00:00. All five saved training jobs and every expected stage have been verified. This is a dated snapshot, not a live dashboard.
 
 **105/105 evaluated fits, 33/33 SSL pretraining checkpoints; zero missing core fits.** There are 96 neural fits and nine Isolation Forest fits. All experiments use training source `cb37cb5eb35d7e55b2773637eebeeb7be37d1387`. The local source has 28 passing integrity/synthetic tests; those tests are separate from benchmark results.

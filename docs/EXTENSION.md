@@ -2,6 +2,8 @@
 
 The user approved implementation and GPU submission on 18 December 2026, and explicitly requested **no GPU pilots**. This is a separate follow-up to the 105 completed core fits. New implementation is not evidence of improved benchmark performance; new metrics must come from completed saved runs.
 
+Submitted saved jobs: [batch A](https://www.kaggle.com/code/redaabid/iot-extension-v1-a) and [batch B](https://www.kaggle.com/code/redaabid/iot-extension-v1-b), both version 1, using source `1768edef9b3ad5384a6d5b186dab910831a2267f`. See [dated run status](RUN_STATUS.md). The two self-contained notebooks are [A](../notebooks/05_extension_a.ipynb) and [B](../notebooks/06_extension_b.ipynb). Do not rerun them while the saved jobs are active.
+
 ## What changes
 
 The original masked MLP is kept byte-for-byte unchanged. The extension compares it with a small tabular transformer and adds a supervised contrastive objective during fine-tuning. Both architectures produce 64-dimensional embeddings, use the same reconstruction output contract and use one known-family prototype for the main novelty score.

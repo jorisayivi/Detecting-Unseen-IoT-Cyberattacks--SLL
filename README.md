@@ -20,7 +20,7 @@ Codex and other coding assistants should read [AGENTS.md](AGENTS.md) and the pro
 
 ## Current state
 
-**Approved final extension:** a separate contrastive/Transformer comparison is being implemented and submitted with **no GPU pilot**, as requested. It adds 36 fits and nine pretraining checkpoints, plus calibration of the complete alert rule. See [extension design and implementation](docs/EXTENSION.md). These are planned new experiments; the verified core results below are unchanged.
+**Final extension submitted:** two saved Kaggle jobs are running the separate contrastive/Transformer comparison with **no GPU pilot**, as requested. They schedule 36 fits, nine pretraining checkpoints and calibration of the complete alert rule. See [implementation](docs/EXTENSION.md) and [dated live-status checks](docs/RUN_STATUS.md). New performance is pending; the verified core results below are unchanged.
 
 **The entire declared core study is complete: 105/105 evaluated fits and 33/33 SSL pretraining checkpoints.** This includes 96 neural fits, nine Isolation Forest fits, three seeds, three unseen families, all label budgets, masking ablations and four neural novelty scores. All five saved training jobs are COMPLETE. Stage success markers, training source/configuration, cache lineage and exact evaluation populations have been verified.
 
