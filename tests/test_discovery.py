@@ -174,19 +174,20 @@ class ExportTests(unittest.TestCase):
             manifest = exporter.export(run, fixtures.DataIntegrityTests.cache, fixtures.DataIntegrityTests.prepared,
                                        root/'export', 'cpu', batch=128, max_alerts=100, reference_records=200)
             self.assertLess(manifest['max_abs_score_difference_vs_saved'], 1e-4)
-            alerts = np.load(root/'export/discovery_alerts.npz')
             future = np.load(root/'export/future_query_ids.npy')
-            self.assertEqual(np.intersect1d(alerts['record_id'], future).size, 0)
-            self.assertTrue(np.all(alerts['novelty_score'] > manifest['threshold']))
-            self.assertLessEqual(len(alerts['record_id']), 100)
-            self.assertNotIn('family', alerts.files)
-            sample = np.load(root/'export/future_query.npz')
-            self.assertNotIn('family', sample.files)
-            self.assertTrue(np.all(np.isin(sample['record_id'], future)))
-            self.assertEqual(len(sample['record_id']), len(sample['z']))
-            truth = np.load(root/'export/future_truth.npz')
-            self.assertTrue(np.array_equal(truth['record_id'], sample['record_id']))
-            self.assertIn('prototype_centers', np.load(root/'export/reference.npz').files)
+            with np.load(root/'export/discovery_alerts.npz') as alerts:
+                self.assertEqual(np.intersect1d(alerts['record_id'], future).size, 0)
+                self.assertTrue(np.all(alerts['novelty_score'] > manifest['threshold']))
+                self.assertLessEqual(len(alerts['record_id']), 100)
+                self.assertNotIn('family', alerts.files)
+            with np.load(root/'export/future_query.npz') as sample, \
+                    np.load(root/'export/future_truth.npz') as truth:
+                self.assertNotIn('family', sample.files)
+                self.assertTrue(np.all(np.isin(sample['record_id'], future)))
+                self.assertEqual(len(sample['record_id']), len(sample['z']))
+                self.assertTrue(np.array_equal(truth['record_id'], sample['record_id']))
+            with np.load(root/'export/reference.npz') as reference:
+                self.assertIn('prototype_centers', reference.files)
             with self.assertRaises(ValueError):  # refuses to overwrite a namespace
                 exporter.export(run, fixtures.DataIntegrityTests.cache, fixtures.DataIntegrityTests.prepared,
                                 root/'export', 'cpu')

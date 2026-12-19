@@ -1,68 +1,91 @@
 # Detecting Unseen IoT Cyberattacks
 
-**Deep Learning course project — Abid Ahmed Reda, Joris Ayivi Togbassa and Julian Saiani**
+Deep Learning project using CICIoT2023. The system has three stages:
+1. Learn traffic representations through masked reconstruction, then classify familiar traffic and flag unfamiliar patterns.
+2. Group unfamiliar alerts without labels and select examples for review.
+3. Add analyst-confirmed families through new prototypes, keeping the encoder frozen.
 
-We are implementing the submitted proposal: learn a traffic representation by reconstructing hidden feature groups, fine-tune it with limited labels, and reject attack families excluded from training. The dataset is CICIoT2023. Execution is through Kaggle; code and experiment planning stay local.
+## Code
 
-## Start here
-
-| You need | Read |
+| Folder | Contents |
 |---|---|
-| Understand the work already done and its connection to the proposal | [Project context](docs/PROJECT_CONTEXT.md) |
-| Check submitted jobs and verified evidence | [Run status](docs/RUN_STATUS.md) |
-| Work through your own Kaggle CLI account | [Setup](docs/SETUP.md), then [CLI workflow](docs/KAGGLE_CLI.md) |
-| Understand the models, run matrix and metrics | [Experiment plan](docs/OVERNIGHT.md) |
-| Choose parallel work | [Team handoff](docs/TEAM_HANDOFF.md) and [optional discovery/adaptation component](docs/DISCOVERY_AND_ADAPTATION_HANDOFF.md) |
-| Know what happens after the first results | [Next steps](docs/NEXT_STEPS.md) |
-| Review the original scope or background | [Submitted proposal](docs/proposal/proposal.pdf), [literature review](docs/literature/REVIEW_AND_48H_PLAN.md), [visual guide](docs/visuals/project_walkthrough.pdf) |
+| `iotids/` | Preprocessing, MLP and Transformer models, novelty scoring, grouping and prototype adaptation. |
+| `scripts/` | Data acquisition, preparation, training, evaluation and result collection. |
+| `configs/` | Pinned dataset, feature groups, experiment settings and original checkpoint configuration. |
+| `tests/` | Synthetic checks for data separation, masks, training, metrics, grouping and feedback. |
+| `tools/` | Result plots and standard metric summaries. |
 
-Codex and other coding assistants should read [AGENTS.md](AGENTS.md) and the project context before editing or submitting jobs.
+## Reproduce
 
-## Current state
+Use Python 3.12 and a suitable PyTorch CUDA installation for neural training.
+From this directory:
 
-**The final extension is complete and verified:** 36 new fits, nine new pretraining checkpoints and 18 postprocessed original-model references. Both saved Kaggle jobs are COMPLETE. Attention and contrastive learning do not consistently improve unfamiliar-attack recall. Full-alert calibration cuts benign alerts to about 1%, with a substantial cost in unseen Recon/Web detection. Read the [complete extension results](docs/evidence/EXTENSION_RESULTS.md) and [two-page visual PDF](docs/evidence/figures/extension_results.pdf). The original core below is unchanged.
-
-**The entire declared core study is complete: 105/105 evaluated fits and 33/33 SSL pretraining checkpoints.** This includes 96 neural fits, nine Isolation Forest fits, three seeds, three unseen families, all label budgets, masking ablations and four neural novelty scores. All five saved training jobs are COMPLETE. Stage success markers, training source/configuration, cache lineage and exact evaluation populations have been verified.
-
-Read the [complete results and interpretation](docs/evidence/FULL_RESULTS.md), [main overview PDF](docs/evidence/figures/full_study_overview.pdf), and [metric definitions](docs/evidence/METRICS_AND_NEXT_METHOD.md). There are **37 passing synthetic/integrity tests** including the extension, separate from real benchmark performance.
-
-The prepared data remains **`redaabid/iot-prepare-cli/1`**, with **14,830,486 retained unique records and 37 features** derived from 46,649,056 source rows. The known-training pool is capped at two million per holdout; eligible test rows are evaluated in full.
-
-Results are mixed: group masking improves low-label AUROC on Recon and Web, but does not consistently improve the proposal's primary unfamiliar-attack recall at the benign false-positive target. Semantic groups have no demonstrated decisive advantage over shuffled groups. Full-system benign alert rates remain too high. These are reportable findings, not evidence of universal superiority or deployment readiness.
-
-There is enough verified evidence to write the five-page report and video. The approved core and extension matrices are finished: 141 distinct fitted models and 42 pretraining checkpoints in total. The 18 reused references are not additional fits. Discovery/analyst-feedback remains a separate team component. Do not resubmit completed core experiments. See the dated [run snapshot](docs/RUN_STATUS.md), [extension protocol](docs/EXTENSION.md) and [next steps](docs/NEXT_STEPS.md).
-
-## What the GPU experiment does
-
-| Method | Pretraining | Fine-tuning |
-|---|---|---|
-| Supervised MLP | None | Known-family labels |
-| Random-mask SSL | Reconstruct hidden individual features | Same known-family labels |
-| Group-mask SSL | Reconstruct hidden traffic-feature groups | Same known-family labels |
-
-Each method uses nested 1%, 10% and 100% label budgets. The encoder has widths 256, 128 and a 64-dimensional embedding. Known-family prototypes provide novelty scores. Thresholds are calibrated using benign calibration records before testing. Isolation Forest is an independent CPU baseline, not an input to the neural model.
-
-In the first chunk, the entire Recon family is excluded from preprocessing fitting, unlabeled pretraining, fine-tuning, checkpoint selection, prototype fitting and calibration. It appears only in the withheld test population. The output is benign, a known attack family or an unfamiliar pattern; the nearest known class is context, not an automatic name for a new attack.
-
-The full predeclared study spans Recon/Web/Mirai, seeds 17/29/43, label scarcity, masking controls and detector variants: **33 pretraining checkpoints, 96 evaluated neural fits and nine Isolation Forest fits**. Planned counts are not completed results.
-
-## Working together
-
-The core implementation and its first jobs are already in place. A useful optional complement for Joris and Julian is to group unfamiliar alerts, select examples for analyst review, and learn a confirmed new family from a few labels. It is **a recommendation to discuss**, not an assigned or implemented requirement. They may choose another coherent contribution and should document its interface and evaluation separately from the core benchmark.
-
-Each member uses their own GitHub identity and Kaggle login, with jobs under their own Kaggle username. The data/model owner grants view access to private inputs once; shared input access does not require sharing account credentials. The [handoff](docs/TEAM_HANDOFF.md) explains how to start independently.
-
-## Repository map
-
-```text
-AGENTS.md       Entry point for coding assistants
-configs/        Dataset identity, feature groups and experiment plans
-iotids/         Preprocessing, encoder, masking and novelty detection
-scripts/        Download, prepare, cache, train, evaluate and collect
-tools/          Kaggle job/notebook builders and verified submission handoff
-notebooks/      Self-contained Kaggle entry points
-tests/          Synthetic integrity and end-to-end training checks
-docs/           Context, execution, optional work, literature and deliverables
+```bash
+python -m pip install -r requirements.txt
+python -m unittest discover -s tests -v
+python scripts/download_data.py --output data/raw
+python scripts/prepare_data.py --data data/raw --output data/prepared
+python scripts/build_caches.py --prepared data/prepared --output data/cache
 ```
 
-Completed core jobs embed source commit `cb37cb5eb35d7e55b2773637eebeeb7be37d1387`; completed extension jobs embed `1768edef9b3ad5384a6d5b186dab910831a2267f`. Repository updates do not change those saved copies. Resume them with their original code/configuration; see [project context](docs/PROJECT_CONTEXT.md). Data, environments, checkpoints and credentials stay outside Git.
+The [CICIoT2023 dataset](https://www.unb.ca/cic/datasets/iotdataset-2023.html)
+is downloaded from the pinned `bencorn/CIC-IoT-2023` CSV mirror. Skip preparation
+if verified prepared data and caches are available. Full preparation needs
+substantial RAM and disk space; tests use synthetic data only.
+
+Run one core neural pipeline and one Isolation Forest fit:
+
+```bash
+python scripts/train.py --kind gpu --index 0 --cache-root data/cache --output runs/core --device cuda
+python scripts/train.py --kind cpu --index 0 --cache-root data/cache --output runs/core --device cpu
+```
+
+Repeat GPU indices 0 to 59 and CPU indices 0 to 8 from
+`configs/overnight_plan.json` for the complete matrix. Each neural pipeline can
+include several label budgets. Collect results with:
+
+```bash
+python scripts/collect_results.py --runs runs/core --output results/core
+```
+
+The attention/contrastive follow-up imports **original saved core checkpoints
+and their exact caches**, supplied separately in `saved_core_inputs`:
+
+```bash
+python scripts/train_extension.py --cache data/cache/Recon --inputs saved_core_inputs --output runs/extension/Recon_s17 --config configs/extension_v1.json --holdout Recon --seed 17 --device cuda
+```
+
+Repeat for Recon, Web and Mirai with seeds 17, 29 and 43. Use
+`scripts/extension_inputs.py` to restore original caches when needed. Its source
+checks require historical core outputs; newly retrained checkpoints are not
+accepted as replacements. Do not bypass identity checks or resume old runs
+with changed code. Raw data, caches, weights and predictions are not included.
+
+For discovery and feedback, start from the saved seed-17, 10%-label fit:
+
+```bash
+python scripts/export_discovery.py --run runs/core/Recon_grouped_mask_s17_m30/b010 --cache data/cache/Recon --prepared data/prepared --output runs/discovery/Recon/export --device cuda
+python scripts/cluster_alerts.py --export runs/discovery/Recon/export --output runs/discovery/Recon/groups
+python scripts/compare_clustering.py --export runs/discovery/Recon/export --groups runs/discovery/Recon/groups --output runs/discovery/Recon/comparison
+python scripts/adapt_feedback.py --discovery-dir runs/discovery/Recon --output runs/adaptation/Recon
+```
+
+Repeat discovery for Web and Mirai; feedback was evaluated on Recon and Mirai.
+The exporter creates disjoint discovery and future-query buffers. Only directly
+reviewed labels are used to build new prototypes.
+
+## Evaluation
+
+The audited corpus has 14,830,486 unique, family-consistent records and 37
+attributes. Recon, Web and Mirai are withheld separately from every detector
+fitting stage, including preprocessing and unlabeled pretraining. Feature hashes
+separate partitions; they do not establish independent captures or devices.
+
+The 1%, 10% and 100% budgets are nested familiar-label subsets of a capped
+two-million-record training pool. Unfamiliar recall measures Unknown outputs
+at a 1% benign novelty calibration target; AUROC measures score ranking.
+Complete-alert calibration is a separate comparison. Discovery coverage applies
+to sampled alerts, while adaptation evaluates disjoint future records.
+
+The implementation derives from merged commit `3a38efa`. Original training
+pins are `cb37cb5` (core) and `1768ede` (follow-up); saved runs retain those identities.

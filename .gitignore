@@ -1,54 +1,31 @@
-# Python and development environments
+# Local environments and credentials
 __pycache__/
 *.py[cod]
 .pytest_cache/
-.mypy_cache/
-.ruff_cache/
 .venv/
 .env/
-venv/
-env/
+.env
+.env.*
+*.key
+*.pem
 .idea/
 .vscode/
 
-# Credentials and local configuration
-.env
-.env.*
-*.pem
-*.key
-
-# Dataset and generated experiment artifacts
+# Data, fitted models and generated outputs
 data/
 artifacts/
-results/
 runs/
+results/
 logs/
-dataset_preview/
 *.csv
-!docs/literature/reading_matrix.csv
-!docs/evidence/extension_study_all_runs.csv
-*.parquet
-*.pcap
-*.pcapng
 *.npy
 *.npz
 *.pt
 *.pth
 *.pkl
+*.pcap
+*.pcapng
 *.log
-
-# Local tools, caches and generated LaTeX intermediates
-.tools/
-.deps/
-mpl_cache/
-.cache/
-*.aux
-*.bbl
-*.blg
-*.fdb_latexmk
-*.fls
-*.synctex.gz
-*.toc
 *.zip
-Thumbs.db
 .DS_Store
+Thumbs.db

@@ -91,13 +91,13 @@ def build_table_tex(recon, mirai):
         ('No feedback', 'grouped__per_group', 0), ('Grouped (grp)', 'grouped__per_group', 5),
         ('Grouped (grp)', 'grouped__per_group', 20), ('Grouped (grp)', 'grouped__per_group', 50),
         ('Grouped (fam)', 'grouped__per_family', 20), ('Grouped (fam)', 'grouped__per_family', 50),
-        ('Random (grp)', 'random__per_group', 20), ('Random (grp)', 'random__per_group', 50),
+        ('Random (point)', 'random__per_group', 20), ('Random (point)', 'random__per_group', 50),
         ('Top novelty', 'top_novelty__per_group', 50),
     ]]
     mirai_rows = [_fmt_row(lbl, _row(mirai, var, b)) for lbl, var, b in [
         ('No feedback', 'grouped__per_group', 0), ('Grouped (grp)', 'grouped__per_group', 5),
         ('Grouped (grp)', 'grouped__per_group', 20), ('Grouped (grp)', 'grouped__per_group', 50),
-        ('Grouped (fam)', 'grouped__per_family', 50), ('Random (grp)', 'random__per_group', 50),
+        ('Grouped (fam)', 'grouped__per_family', 50), ('Random (point)', 'random__per_group', 50),
         ('Top novelty', 'top_novelty__per_group', 50),
     ]]
     return '\n'.join([
@@ -108,7 +108,7 @@ def build_table_tex(recon, mirai):
         r'\midrule',
         r'\multicolumn{7}{l}{\textit{Mirai withheld (34,389 held-out future records)}} \\', *mirai_rows,
         r'\bottomrule', r'\end{tabular}',
-        r'\caption{Few-shot post-feedback adaptation on 300,000 disjoint future-query records (seed 17 group-mask checkpoints at 10\% labels). Used gives held-out queries within total review budget $B$. Rec.\ and Unk.\ are held-out shares (\%) recognized as the new family or still flagged Unknown. $\Delta$F1 is the percentage-point change in old-class macro-F1; Ben.\ is the total benign alert rate (\%).}',
+        r'\caption{Few-shot post-feedback adaptation on 300,000 disjoint future-query records (seed 17 group-mask checkpoints at 10\% labels). Used gives held-out queries within total review budget $B$. Rec.\ and Unk.\ are held-out shares (\%) recognized as the new family or still flagged Unknown. $\Delta$F1 is the percentage-point change in old-class macro-F1 on familiar records; Ben.\ is the total benign alert rate (\%).}',
         r'\label{tab:adaptation}', r'\end{table}',
     ]) + '\n'
 

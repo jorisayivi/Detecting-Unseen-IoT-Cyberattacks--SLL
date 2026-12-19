@@ -1,4 +1,4 @@
-"""Build three full holdout caches and a separately labeled small GPU pilot cache."""
+"""Build the three full holdout caches used in the final study."""
 import argparse
 from pathlib import Path
 from cache_holdout import cache_holdout
@@ -14,6 +14,3 @@ for holdout in ['Recon','Web','Mirai']:
         print(f'Complete cache already exists: {output}', flush=True)
         continue
     cache_holdout(args.prepared, output, holdout, max_train=args.max_train)
-pilot = args.output/'pilot_Recon'
-if not (pilot/'_SUCCESS').exists():
-    cache_holdout(args.prepared, pilot, 'Recon', max_train=50000, max_eval_per_family=2000)
