@@ -96,6 +96,8 @@ On Kaggle, the self-contained notebook `notebooks/05_alert_discovery.ipynb` runs
 
 Report figures for one finished run (funnel, review curve, group composition, subtype mixing, novelty scores, method trade-off): `python tools/plot_discovery_figures.py --run-dir discovery/Recon_s17_b010`.
 
+Presentation figures in the team deck's style (Recon groups map, Recon/Mirai review curves, per-family curves, Recon group composition): `python tools/plot_presentation_figures.py --recon-run <Recon run dir> --mirai-run <Mirai run dir> --output <dir>`. Both need the full run directories from the Kaggle outputs (embeddings and evaluation truth), not only the saved evidence.
+
 ## Limits
 
 - Only alerts above the frozen threshold are grouped. At this operating point the detector rejects about 16% of Recon (seed 17, 10% labels), so most withheld records never reach this stage.
