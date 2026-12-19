@@ -1,0 +1,1344 @@
+{
+  "note": "Few-shot post-feedback adaptation on disjoint future_query records; not a zero-shot metric.",
+  "holdout": "Mirai",
+  "run_root": "artifacts\\joris_discovery_mirai\\discovery\\Mirai_grouped_mask_s17_m30_b010",
+  "threshold": 1.055127501487732,
+  "max_score_reproduction_diff": 0.0,
+  "discovery_alerts": 20000,
+  "future_query_sample": 300000,
+  "future_query_buffer_total": 1482661,
+  "variants": {
+    "grouped__per_group": [
+      {
+        "strategy": "grouped",
+        "prototype_mode": "per_group",
+        "budget": 0,
+        "reviewed_records_total": 0,
+        "reviewed_unfamiliar_records": 0,
+        "reviewed_false_alarms": 0,
+        "confirmed_novel_families": [],
+        "novel_family_confirmed": false,
+        "added_prototypes": 0,
+        "status": "no_novel_family_confirmed",
+        "future_query_records": 300000,
+        "future_query_known_records": 265611,
+        "future_query_unfamiliar_records": 34389,
+        "new_family_recognition_recall": 0.0,
+        "new_family_recognition_recall_by_family": {},
+        "heldout_still_unknown_before": 0.2786356102241996,
+        "heldout_called_known_before": 0.7213643897758004,
+        "heldout_still_unknown_after": 0.2786356102241996,
+        "heldout_called_known_after": 0.7213643897758004,
+        "heldout_breakdown_by_subtype": {
+          "Mirai-greeth_flood": {
+            "records": 12765,
+            "recognized": 0.0,
+            "still_unknown": 0.0004700352526439483,
+            "called_known": 0.999529964747356
+          },
+          "Mirai-greip_flood": {
+            "records": 10717,
+            "recognized": 0.0,
+            "still_unknown": 0.004945413828496781,
+            "called_known": 0.9950545861715032
+          },
+          "Mirai-udpplain": {
+            "records": 10907,
+            "recognized": 0.0,
+            "still_unknown": 0.8731090125607408,
+            "called_known": 0.1268909874392592
+          }
+        },
+        "overall_macro_f1_before": 0.44883059585667373,
+        "overall_macro_f1_after": 0.44883059585667373,
+        "old_known_macro_f1_before": 0.5223079750553901,
+        "old_known_macro_f1_after": 0.5223079750553901,
+        "old_known_macro_f1_change": 0.0,
+        "known_records_taken_by_new_class": 0,
+        "known_records_taken_by_new_class_rate": 0.0,
+        "benign_fpr_before": 0.27499770873430485,
+        "benign_fpr_after": 0.27499770873430485,
+        "unknown_rejection_rate_before": 0.03548333333333333,
+        "unknown_rejection_rate_after": 0.03548333333333333
+      },
+      {
+        "strategy": "grouped",
+        "prototype_mode": "per_group",
+        "budget": 5,
+        "reviewed_records_total": 5,
+        "reviewed_unfamiliar_records": 5,
+        "reviewed_false_alarms": 0,
+        "confirmed_novel_families": [
+          "Mirai"
+        ],
+        "novel_family_confirmed": true,
+        "added_prototypes": 5,
+        "status": "confirmed_novel_family",
+        "future_query_records": 300000,
+        "future_query_known_records": 265611,
+        "future_query_unfamiliar_records": 34389,
+        "new_family_recognition_recall": 0.30466137427665824,
+        "new_family_recognition_recall_by_family": {
+          "Mirai": 0.30466137427665824
+        },
+        "heldout_still_unknown_before": 0.2786356102241996,
+        "heldout_called_known_before": 0.7213643897758004,
+        "heldout_still_unknown_after": 0.002006455552647649,
+        "heldout_called_known_after": 0.6933321701706942,
+        "heldout_breakdown_by_subtype": {
+          "Mirai-greeth_flood": {
+            "records": 12765,
+            "recognized": 0.00015667841754798275,
+            "still_unknown": 0.0004700352526439483,
+            "called_known": 0.999373286329808
+          },
+          "Mirai-greip_flood": {
+            "records": 10717,
+            "recognized": 9.330969487729775e-05,
+            "still_unknown": 0.004852104133619483,
+            "called_known": 0.9950545861715032
+          },
+          "Mirai-udpplain": {
+            "records": 10907,
+            "recognized": 0.9603007243054918,
+            "still_unknown": 0.0010085266342715687,
+            "called_known": 0.03869074906023655
+          }
+        },
+        "overall_macro_f1_before": 0.44883059585667373,
+        "overall_macro_f1_after": 0.49699930582473617,
+        "old_known_macro_f1_before": 0.5223079750553901,
+        "old_known_macro_f1_after": 0.5169928992222751,
+        "old_known_macro_f1_change": -0.005315075833114968,
+        "known_records_taken_by_new_class": 5234,
+        "known_records_taken_by_new_class_rate": 0.019705509184484077,
+        "benign_fpr_before": 0.27499770873430485,
+        "benign_fpr_after": 0.27499770873430485,
+        "unknown_rejection_rate_before": 0.03548333333333333,
+        "unknown_rejection_rate_after": 0.0037233333333333333
+      },
+      {
+        "strategy": "grouped",
+        "prototype_mode": "per_group",
+        "budget": 20,
+        "reviewed_records_total": 20,
+        "reviewed_unfamiliar_records": 18,
+        "reviewed_false_alarms": 2,
+        "confirmed_novel_families": [
+          "Mirai"
+        ],
+        "novel_family_confirmed": true,
+        "added_prototypes": 18,
+        "status": "confirmed_novel_family",
+        "future_query_records": 300000,
+        "future_query_known_records": 265611,
+        "future_query_unfamiliar_records": 34389,
+        "new_family_recognition_recall": 0.30594085317979586,
+        "new_family_recognition_recall_by_family": {
+          "Mirai": 0.30594085317979586
+        },
+        "heldout_still_unknown_before": 0.2786356102241996,
+        "heldout_called_known_before": 0.7213643897758004,
+        "heldout_still_unknown_after": 0.001977376486667248,
+        "heldout_called_known_after": 0.6920817703335369,
+        "heldout_breakdown_by_subtype": {
+          "Mirai-greeth_flood": {
+            "records": 12765,
+            "recognized": 0.0003133568350959655,
+            "still_unknown": 0.0004700352526439483,
+            "called_known": 0.9992166079122601
+          },
+          "Mirai-greip_flood": {
+            "records": 10717,
+            "recognized": 9.330969487729775e-05,
+            "still_unknown": 0.004852104133619483,
+            "called_known": 0.9950545861715032
+          },
+          "Mirai-udpplain": {
+            "records": 10907,
+            "recognized": 0.9641514623636197,
+            "still_unknown": 0.0009168423947923352,
+            "called_known": 0.03493169524158797
+          }
+        },
+        "overall_macro_f1_before": 0.44883059585667373,
+        "overall_macro_f1_after": 0.496811062177302,
+        "old_known_macro_f1_before": 0.5223079750553901,
+        "old_known_macro_f1_after": 0.5167926026328687,
+        "old_known_macro_f1_change": -0.005515372422521314,
+        "known_records_taken_by_new_class": 5428,
+        "known_records_taken_by_new_class_rate": 0.020435900621585703,
+        "benign_fpr_before": 0.27499770873430485,
+        "benign_fpr_after": 0.27499770873430485,
+        "unknown_rejection_rate_before": 0.03548333333333333,
+        "unknown_rejection_rate_after": 0.0037166666666666667
+      },
+      {
+        "strategy": "grouped",
+        "prototype_mode": "per_group",
+        "budget": 50,
+        "reviewed_records_total": 50,
+        "reviewed_unfamiliar_records": 42,
+        "reviewed_false_alarms": 8,
+        "confirmed_novel_families": [
+          "Mirai"
+        ],
+        "novel_family_confirmed": true,
+        "added_prototypes": 42,
+        "status": "confirmed_novel_family",
+        "future_query_records": 300000,
+        "future_query_known_records": 265611,
+        "future_query_unfamiliar_records": 34389,
+        "new_family_recognition_recall": 0.3063770391695019,
+        "new_family_recognition_recall_by_family": {
+          "Mirai": 0.3063770391695019
+        },
+        "heldout_still_unknown_before": 0.2786356102241996,
+        "heldout_called_known_before": 0.7213643897758004,
+        "heldout_still_unknown_after": 0.001977376486667248,
+        "heldout_called_known_after": 0.6916455843438308,
+        "heldout_breakdown_by_subtype": {
+          "Mirai-greeth_flood": {
+            "records": 12765,
+            "recognized": 0.0003133568350959655,
+            "still_unknown": 0.0004700352526439483,
+            "called_known": 0.9992166079122601
+          },
+          "Mirai-greip_flood": {
+            "records": 10717,
+            "recognized": 0.0001866193897545955,
+            "still_unknown": 0.004852104133619483,
+            "called_known": 0.9949612764766259
+          },
+          "Mirai-udpplain": {
+            "records": 10907,
+            "recognized": 0.965435041716329,
+            "still_unknown": 0.0009168423947923352,
+            "called_known": 0.0336481158888787
+          }
+        },
+        "overall_macro_f1_before": 0.44883059585667373,
+        "overall_macro_f1_after": 0.49598111918365784,
+        "old_known_macro_f1_before": 0.5223079750553901,
+        "old_known_macro_f1_after": 0.5163052817846766,
+        "old_known_macro_f1_change": -0.006002693270713455,
+        "known_records_taken_by_new_class": 5883,
+        "known_records_taken_by_new_class_rate": 0.022148932084891063,
+        "benign_fpr_before": 0.27499770873430485,
+        "benign_fpr_after": 0.27499770873430485,
+        "unknown_rejection_rate_before": 0.03548333333333333,
+        "unknown_rejection_rate_after": 0.0037166666666666667
+      }
+    ],
+    "grouped__per_family": [
+      {
+        "strategy": "grouped",
+        "prototype_mode": "per_family",
+        "budget": 0,
+        "reviewed_records_total": 0,
+        "reviewed_unfamiliar_records": 0,
+        "reviewed_false_alarms": 0,
+        "confirmed_novel_families": [],
+        "novel_family_confirmed": false,
+        "added_prototypes": 0,
+        "status": "no_novel_family_confirmed",
+        "future_query_records": 300000,
+        "future_query_known_records": 265611,
+        "future_query_unfamiliar_records": 34389,
+        "new_family_recognition_recall": 0.0,
+        "new_family_recognition_recall_by_family": {},
+        "heldout_still_unknown_before": 0.2786356102241996,
+        "heldout_called_known_before": 0.7213643897758004,
+        "heldout_still_unknown_after": 0.2786356102241996,
+        "heldout_called_known_after": 0.7213643897758004,
+        "heldout_breakdown_by_subtype": {
+          "Mirai-greeth_flood": {
+            "records": 12765,
+            "recognized": 0.0,
+            "still_unknown": 0.0004700352526439483,
+            "called_known": 0.999529964747356
+          },
+          "Mirai-greip_flood": {
+            "records": 10717,
+            "recognized": 0.0,
+            "still_unknown": 0.004945413828496781,
+            "called_known": 0.9950545861715032
+          },
+          "Mirai-udpplain": {
+            "records": 10907,
+            "recognized": 0.0,
+            "still_unknown": 0.8731090125607408,
+            "called_known": 0.1268909874392592
+          }
+        },
+        "overall_macro_f1_before": 0.44883059585667373,
+        "overall_macro_f1_after": 0.44883059585667373,
+        "old_known_macro_f1_before": 0.5223079750553901,
+        "old_known_macro_f1_after": 0.5223079750553901,
+        "old_known_macro_f1_change": 0.0,
+        "known_records_taken_by_new_class": 0,
+        "known_records_taken_by_new_class_rate": 0.0,
+        "benign_fpr_before": 0.27499770873430485,
+        "benign_fpr_after": 0.27499770873430485,
+        "unknown_rejection_rate_before": 0.03548333333333333,
+        "unknown_rejection_rate_after": 0.03548333333333333
+      },
+      {
+        "strategy": "grouped",
+        "prototype_mode": "per_family",
+        "budget": 5,
+        "reviewed_records_total": 5,
+        "reviewed_unfamiliar_records": 5,
+        "reviewed_false_alarms": 0,
+        "confirmed_novel_families": [
+          "Mirai"
+        ],
+        "novel_family_confirmed": true,
+        "added_prototypes": 1,
+        "status": "confirmed_novel_family",
+        "future_query_records": 300000,
+        "future_query_known_records": 265611,
+        "future_query_unfamiliar_records": 34389,
+        "new_family_recognition_recall": 0.3036436069673442,
+        "new_family_recognition_recall_by_family": {
+          "Mirai": 0.3036436069673442
+        },
+        "heldout_still_unknown_before": 0.2786356102241996,
+        "heldout_called_known_before": 0.7213643897758004,
+        "heldout_still_unknown_after": 0.0020355346186280497,
+        "heldout_called_known_after": 0.6943208584140277,
+        "heldout_breakdown_by_subtype": {
+          "Mirai-greeth_flood": {
+            "records": 12765,
+            "recognized": 7.833920877399138e-05,
+            "still_unknown": 0.0004700352526439483,
+            "called_known": 0.999451625538582
+          },
+          "Mirai-greip_flood": {
+            "records": 10717,
+            "recognized": 9.330969487729775e-05,
+            "still_unknown": 0.004852104133619483,
+            "called_known": 0.9950545861715032
+          },
+          "Mirai-udpplain": {
+            "records": 10907,
+            "recognized": 0.957183460163198,
+            "still_unknown": 0.0011002108737508023,
+            "called_known": 0.041716328963051254
+          }
+        },
+        "overall_macro_f1_before": 0.44883059585667373,
+        "overall_macro_f1_after": 0.4972434957665794,
+        "old_known_macro_f1_before": 0.5223079750553901,
+        "old_known_macro_f1_after": 0.5172241767941685,
+        "old_known_macro_f1_change": -0.005083798261221517,
+        "known_records_taken_by_new_class": 5021,
+        "known_records_taken_by_new_class_rate": 0.01890358456539827,
+        "benign_fpr_before": 0.27499770873430485,
+        "benign_fpr_after": 0.27499770873430485,
+        "unknown_rejection_rate_before": 0.03548333333333333,
+        "unknown_rejection_rate_after": 0.00373
+      },
+      {
+        "strategy": "grouped",
+        "prototype_mode": "per_family",
+        "budget": 20,
+        "reviewed_records_total": 20,
+        "reviewed_unfamiliar_records": 18,
+        "reviewed_false_alarms": 2,
+        "confirmed_novel_families": [
+          "Mirai"
+        ],
+        "novel_family_confirmed": true,
+        "added_prototypes": 1,
+        "status": "confirmed_novel_family",
+        "future_query_records": 300000,
+        "future_query_known_records": 265611,
+        "future_query_unfamiliar_records": 34389,
+        "new_family_recognition_recall": 0.3040507138910698,
+        "new_family_recognition_recall_by_family": {
+          "Mirai": 0.3040507138910698
+        },
+        "heldout_still_unknown_before": 0.2786356102241996,
+        "heldout_called_known_before": 0.7213643897758004,
+        "heldout_still_unknown_after": 0.0020355346186280497,
+        "heldout_called_known_after": 0.6939137514903021,
+        "heldout_breakdown_by_subtype": {
+          "Mirai-greeth_flood": {
+            "records": 12765,
+            "recognized": 0.00015667841754798275,
+            "still_unknown": 0.0004700352526439483,
+            "called_known": 0.999373286329808
+          },
+          "Mirai-greip_flood": {
+            "records": 10717,
+            "recognized": 9.330969487729775e-05,
+            "still_unknown": 0.004852104133619483,
+            "called_known": 0.9950545861715032
+          },
+          "Mirai-udpplain": {
+            "records": 10907,
+            "recognized": 0.958375355276428,
+            "still_unknown": 0.0011002108737508023,
+            "called_known": 0.04052443384982122
+          }
+        },
+        "overall_macro_f1_before": 0.44883059585667373,
+        "overall_macro_f1_after": 0.4974101393308257,
+        "old_known_macro_f1_before": 0.5223079750553901,
+        "old_known_macro_f1_after": 0.5172970968997171,
+        "old_known_macro_f1_change": -0.005010878155672915,
+        "known_records_taken_by_new_class": 4952,
+        "known_records_taken_by_new_class_rate": 0.018643806167666248,
+        "benign_fpr_before": 0.27499770873430485,
+        "benign_fpr_after": 0.27499770873430485,
+        "unknown_rejection_rate_before": 0.03548333333333333,
+        "unknown_rejection_rate_after": 0.0037266666666666668
+      },
+      {
+        "strategy": "grouped",
+        "prototype_mode": "per_family",
+        "budget": 50,
+        "reviewed_records_total": 50,
+        "reviewed_unfamiliar_records": 42,
+        "reviewed_false_alarms": 8,
+        "confirmed_novel_families": [
+          "Mirai"
+        ],
+        "novel_family_confirmed": true,
+        "added_prototypes": 1,
+        "status": "confirmed_novel_family",
+        "future_query_records": 300000,
+        "future_query_known_records": 265611,
+        "future_query_unfamiliar_records": 34389,
+        "new_family_recognition_recall": 0.303992555759109,
+        "new_family_recognition_recall_by_family": {
+          "Mirai": 0.303992555759109
+        },
+        "heldout_still_unknown_before": 0.2786356102241996,
+        "heldout_called_known_before": 0.7213643897758004,
+        "heldout_still_unknown_after": 0.0020355346186280497,
+        "heldout_called_known_after": 0.693971909622263,
+        "heldout_breakdown_by_subtype": {
+          "Mirai-greeth_flood": {
+            "records": 12765,
+            "recognized": 7.833920877399138e-05,
+            "still_unknown": 0.0004700352526439483,
+            "called_known": 0.999451625538582
+          },
+          "Mirai-greip_flood": {
+            "records": 10717,
+            "recognized": 9.330969487729775e-05,
+            "still_unknown": 0.004852104133619483,
+            "called_known": 0.9950545861715032
+          },
+          "Mirai-udpplain": {
+            "records": 10907,
+            "recognized": 0.9582836710369488,
+            "still_unknown": 0.0011002108737508023,
+            "called_known": 0.04061611808930045
+          }
+        },
+        "overall_macro_f1_before": 0.44883059585667373,
+        "overall_macro_f1_after": 0.4977231906198633,
+        "old_known_macro_f1_before": 0.5223079750553901,
+        "old_known_macro_f1_after": 0.51746357652239,
+        "old_known_macro_f1_change": -0.004844398533000116,
+        "known_records_taken_by_new_class": 4791,
+        "known_records_taken_by_new_class_rate": 0.018037656572958197,
+        "benign_fpr_before": 0.27499770873430485,
+        "benign_fpr_after": 0.27499770873430485,
+        "unknown_rejection_rate_before": 0.03548333333333333,
+        "unknown_rejection_rate_after": 0.00373
+      }
+    ],
+    "random__per_group": [
+      {
+        "strategy": "random",
+        "prototype_mode": "per_group",
+        "budget": 0,
+        "reviewed_records_total": 0,
+        "reviewed_unfamiliar_records": 0,
+        "reviewed_false_alarms": 0,
+        "confirmed_novel_families": [],
+        "novel_family_confirmed": false,
+        "added_prototypes": 0,
+        "status": "no_novel_family_confirmed",
+        "future_query_records": 300000,
+        "future_query_known_records": 265611,
+        "future_query_unfamiliar_records": 34389,
+        "new_family_recognition_recall": 0.0,
+        "new_family_recognition_recall_by_family": {},
+        "heldout_still_unknown_before": 0.2786356102241996,
+        "heldout_called_known_before": 0.7213643897758004,
+        "heldout_still_unknown_after": 0.2786356102241996,
+        "heldout_called_known_after": 0.7213643897758004,
+        "heldout_breakdown_by_subtype": {
+          "Mirai-greeth_flood": {
+            "records": 12765,
+            "recognized": 0.0,
+            "still_unknown": 0.0004700352526439483,
+            "called_known": 0.999529964747356
+          },
+          "Mirai-greip_flood": {
+            "records": 10717,
+            "recognized": 0.0,
+            "still_unknown": 0.004945413828496781,
+            "called_known": 0.9950545861715032
+          },
+          "Mirai-udpplain": {
+            "records": 10907,
+            "recognized": 0.0,
+            "still_unknown": 0.8731090125607408,
+            "called_known": 0.1268909874392592
+          }
+        },
+        "overall_macro_f1_before": 0.44883059585667373,
+        "overall_macro_f1_after": 0.44883059585667373,
+        "old_known_macro_f1_before": 0.5223079750553901,
+        "old_known_macro_f1_after": 0.5223079750553901,
+        "old_known_macro_f1_change": 0.0,
+        "known_records_taken_by_new_class": 0,
+        "known_records_taken_by_new_class_rate": 0.0,
+        "benign_fpr_before": 0.27499770873430485,
+        "benign_fpr_after": 0.27499770873430485,
+        "unknown_rejection_rate_before": 0.03548333333333333,
+        "unknown_rejection_rate_after": 0.03548333333333333
+      },
+      {
+        "strategy": "random",
+        "prototype_mode": "per_group",
+        "budget": 5,
+        "reviewed_records_total": 5,
+        "reviewed_unfamiliar_records": 4,
+        "reviewed_false_alarms": 1,
+        "confirmed_novel_families": [
+          "Mirai"
+        ],
+        "novel_family_confirmed": true,
+        "added_prototypes": 4,
+        "status": "confirmed_novel_family",
+        "future_query_records": 300000,
+        "future_query_known_records": 265611,
+        "future_query_unfamiliar_records": 34389,
+        "new_family_recognition_recall": 0.3041088720230306,
+        "new_family_recognition_recall_by_family": {
+          "Mirai": 0.3041088720230306
+        },
+        "heldout_still_unknown_before": 0.2786356102241996,
+        "heldout_called_known_before": 0.7213643897758004,
+        "heldout_still_unknown_after": 0.002006455552647649,
+        "heldout_called_known_after": 0.6938846724243217,
+        "heldout_breakdown_by_subtype": {
+          "Mirai-greeth_flood": {
+            "records": 12765,
+            "recognized": 0.00015667841754798275,
+            "still_unknown": 0.0004700352526439483,
+            "called_known": 0.999373286329808
+          },
+          "Mirai-greip_flood": {
+            "records": 10717,
+            "recognized": 9.330969487729775e-05,
+            "still_unknown": 0.004852104133619483,
+            "called_known": 0.9950545861715032
+          },
+          "Mirai-udpplain": {
+            "records": 10907,
+            "recognized": 0.9585587237553864,
+            "still_unknown": 0.0010085266342715687,
+            "called_known": 0.04043274961034198
+          }
+        },
+        "overall_macro_f1_before": 0.44883059585667373,
+        "overall_macro_f1_after": 0.49813314235484596,
+        "old_known_macro_f1_before": 0.5223079750553901,
+        "old_known_macro_f1_after": 0.5176451945722433,
+        "old_known_macro_f1_change": -0.004662780483146722,
+        "known_records_taken_by_new_class": 4605,
+        "known_records_taken_by_new_class_rate": 0.017337384370376227,
+        "benign_fpr_before": 0.27499770873430485,
+        "benign_fpr_after": 0.27499770873430485,
+        "unknown_rejection_rate_before": 0.03548333333333333,
+        "unknown_rejection_rate_after": 0.0037266666666666668
+      },
+      {
+        "strategy": "random",
+        "prototype_mode": "per_group",
+        "budget": 20,
+        "reviewed_records_total": 20,
+        "reviewed_unfamiliar_records": 18,
+        "reviewed_false_alarms": 2,
+        "confirmed_novel_families": [
+          "Mirai"
+        ],
+        "novel_family_confirmed": true,
+        "added_prototypes": 18,
+        "status": "confirmed_novel_family",
+        "future_query_records": 300000,
+        "future_query_known_records": 265611,
+        "future_query_unfamiliar_records": 34389,
+        "new_family_recognition_recall": 0.3067259879612667,
+        "new_family_recognition_recall_by_family": {
+          "Mirai": 0.3067259879612667
+        },
+        "heldout_still_unknown_before": 0.2786356102241996,
+        "heldout_called_known_before": 0.7213643897758004,
+        "heldout_still_unknown_after": 0.001977376486667248,
+        "heldout_called_known_after": 0.6912966355520661,
+        "heldout_breakdown_by_subtype": {
+          "Mirai-greeth_flood": {
+            "records": 12765,
+            "recognized": 0.0003916960438699569,
+            "still_unknown": 0.0004700352526439483,
+            "called_known": 0.9991382687034861
+          },
+          "Mirai-greip_flood": {
+            "records": 10717,
+            "recognized": 9.330969487729775e-05,
+            "still_unknown": 0.004852104133619483,
+            "called_known": 0.9950545861715032
+          },
+          "Mirai-udpplain": {
+            "records": 10907,
+            "recognized": 0.9665352525900798,
+            "still_unknown": 0.0009168423947923352,
+            "called_known": 0.0325479050151279
+          }
+        },
+        "overall_macro_f1_before": 0.44883059585667373,
+        "overall_macro_f1_after": 0.49783419327098816,
+        "old_known_macro_f1_before": 0.5223079750553901,
+        "old_known_macro_f1_after": 0.5172821626239418,
+        "old_known_macro_f1_change": -0.005025812431448284,
+        "known_records_taken_by_new_class": 4965,
+        "known_records_taken_by_new_class_rate": 0.018692749923760688,
+        "benign_fpr_before": 0.27499770873430485,
+        "benign_fpr_after": 0.27499770873430485,
+        "unknown_rejection_rate_before": 0.03548333333333333,
+        "unknown_rejection_rate_after": 0.00372
+      },
+      {
+        "strategy": "random",
+        "prototype_mode": "per_group",
+        "budget": 50,
+        "reviewed_records_total": 50,
+        "reviewed_unfamiliar_records": 45,
+        "reviewed_false_alarms": 5,
+        "confirmed_novel_families": [
+          "Mirai"
+        ],
+        "novel_family_confirmed": true,
+        "added_prototypes": 45,
+        "status": "confirmed_novel_family",
+        "future_query_records": 300000,
+        "future_query_known_records": 265611,
+        "future_query_unfamiliar_records": 34389,
+        "new_family_recognition_recall": 0.31076797813254237,
+        "new_family_recognition_recall_by_family": {
+          "Mirai": 0.31076797813254237
+        },
+        "heldout_still_unknown_before": 0.2786356102241996,
+        "heldout_called_known_before": 0.7213643897758004,
+        "heldout_still_unknown_after": 0.0010759254412748263,
+        "heldout_called_known_after": 0.6881560964261828,
+        "heldout_breakdown_by_subtype": {
+          "Mirai-greeth_flood": {
+            "records": 12765,
+            "recognized": 0.0003916960438699569,
+            "still_unknown": 0.0004700352526439483,
+            "called_known": 0.9991382687034861
+          },
+          "Mirai-greip_flood": {
+            "records": 10717,
+            "recognized": 0.010917234300643838,
+            "still_unknown": 0.0021461229821778485,
+            "called_known": 0.9869366427171783
+          },
+          "Mirai-udpplain": {
+            "records": 10907,
+            "recognized": 0.9686439900981021,
+            "still_unknown": 0.0007334739158338682,
+            "called_known": 0.030622535986063997
+          }
+        },
+        "overall_macro_f1_before": 0.44883059585667373,
+        "overall_macro_f1_after": 0.486173523526164,
+        "old_known_macro_f1_before": 0.5223079750553901,
+        "old_known_macro_f1_after": 0.5055751937123196,
+        "old_known_macro_f1_change": -0.016732781343070435,
+        "known_records_taken_by_new_class": 6930,
+        "known_records_taken_by_new_class_rate": 0.02609078690265087,
+        "benign_fpr_before": 0.27499770873430485,
+        "benign_fpr_after": 0.27499770873430485,
+        "unknown_rejection_rate_before": 0.03548333333333333,
+        "unknown_rejection_rate_after": 0.0036
+      }
+    ],
+    "random__per_family": [
+      {
+        "strategy": "random",
+        "prototype_mode": "per_family",
+        "budget": 0,
+        "reviewed_records_total": 0,
+        "reviewed_unfamiliar_records": 0,
+        "reviewed_false_alarms": 0,
+        "confirmed_novel_families": [],
+        "novel_family_confirmed": false,
+        "added_prototypes": 0,
+        "status": "no_novel_family_confirmed",
+        "future_query_records": 300000,
+        "future_query_known_records": 265611,
+        "future_query_unfamiliar_records": 34389,
+        "new_family_recognition_recall": 0.0,
+        "new_family_recognition_recall_by_family": {},
+        "heldout_still_unknown_before": 0.2786356102241996,
+        "heldout_called_known_before": 0.7213643897758004,
+        "heldout_still_unknown_after": 0.2786356102241996,
+        "heldout_called_known_after": 0.7213643897758004,
+        "heldout_breakdown_by_subtype": {
+          "Mirai-greeth_flood": {
+            "records": 12765,
+            "recognized": 0.0,
+            "still_unknown": 0.0004700352526439483,
+            "called_known": 0.999529964747356
+          },
+          "Mirai-greip_flood": {
+            "records": 10717,
+            "recognized": 0.0,
+            "still_unknown": 0.004945413828496781,
+            "called_known": 0.9950545861715032
+          },
+          "Mirai-udpplain": {
+            "records": 10907,
+            "recognized": 0.0,
+            "still_unknown": 0.8731090125607408,
+            "called_known": 0.1268909874392592
+          }
+        },
+        "overall_macro_f1_before": 0.44883059585667373,
+        "overall_macro_f1_after": 0.44883059585667373,
+        "old_known_macro_f1_before": 0.5223079750553901,
+        "old_known_macro_f1_after": 0.5223079750553901,
+        "old_known_macro_f1_change": 0.0,
+        "known_records_taken_by_new_class": 0,
+        "known_records_taken_by_new_class_rate": 0.0,
+        "benign_fpr_before": 0.27499770873430485,
+        "benign_fpr_after": 0.27499770873430485,
+        "unknown_rejection_rate_before": 0.03548333333333333,
+        "unknown_rejection_rate_after": 0.03548333333333333
+      },
+      {
+        "strategy": "random",
+        "prototype_mode": "per_family",
+        "budget": 5,
+        "reviewed_records_total": 5,
+        "reviewed_unfamiliar_records": 4,
+        "reviewed_false_alarms": 1,
+        "confirmed_novel_families": [
+          "Mirai"
+        ],
+        "novel_family_confirmed": true,
+        "added_prototypes": 1,
+        "status": "confirmed_novel_family",
+        "future_query_records": 300000,
+        "future_query_known_records": 265611,
+        "future_query_unfamiliar_records": 34389,
+        "new_family_recognition_recall": 0.302974788449795,
+        "new_family_recognition_recall_by_family": {
+          "Mirai": 0.302974788449795
+        },
+        "heldout_still_unknown_before": 0.2786356102241996,
+        "heldout_called_known_before": 0.7213643897758004,
+        "heldout_still_unknown_after": 0.0020355346186280497,
+        "heldout_called_known_after": 0.694989676931577,
+        "heldout_breakdown_by_subtype": {
+          "Mirai-greeth_flood": {
+            "records": 12765,
+            "recognized": 7.833920877399138e-05,
+            "still_unknown": 0.0004700352526439483,
+            "called_known": 0.999451625538582
+          },
+          "Mirai-greip_flood": {
+            "records": 10717,
+            "recognized": 9.330969487729775e-05,
+            "still_unknown": 0.004852104133619483,
+            "called_known": 0.9950545861715032
+          },
+          "Mirai-udpplain": {
+            "records": 10907,
+            "recognized": 0.9550747226551756,
+            "still_unknown": 0.0011002108737508023,
+            "called_known": 0.04382506647107362
+          }
+        },
+        "overall_macro_f1_before": 0.44883059585667373,
+        "overall_macro_f1_after": 0.49855577222743364,
+        "old_known_macro_f1_before": 0.5223079750553901,
+        "old_known_macro_f1_after": 0.5179796006815589,
+        "old_known_macro_f1_change": -0.004328374373831156,
+        "known_records_taken_by_new_class": 4292,
+        "known_records_taken_by_new_class_rate": 0.016158969319794738,
+        "benign_fpr_before": 0.27499770873430485,
+        "benign_fpr_after": 0.27499770873430485,
+        "unknown_rejection_rate_before": 0.03548333333333333,
+        "unknown_rejection_rate_after": 0.00373
+      },
+      {
+        "strategy": "random",
+        "prototype_mode": "per_family",
+        "budget": 20,
+        "reviewed_records_total": 20,
+        "reviewed_unfamiliar_records": 18,
+        "reviewed_false_alarms": 2,
+        "confirmed_novel_families": [
+          "Mirai"
+        ],
+        "novel_family_confirmed": true,
+        "added_prototypes": 1,
+        "status": "confirmed_novel_family",
+        "future_query_records": 300000,
+        "future_query_known_records": 265611,
+        "future_query_unfamiliar_records": 34389,
+        "new_family_recognition_recall": 0.3039634766931286,
+        "new_family_recognition_recall_by_family": {
+          "Mirai": 0.3039634766931286
+        },
+        "heldout_still_unknown_before": 0.2786356102241996,
+        "heldout_called_known_before": 0.7213643897758004,
+        "heldout_still_unknown_after": 0.0020355346186280497,
+        "heldout_called_known_after": 0.6940009886882433,
+        "heldout_breakdown_by_subtype": {
+          "Mirai-greeth_flood": {
+            "records": 12765,
+            "recognized": 0.00015667841754798275,
+            "still_unknown": 0.0004700352526439483,
+            "called_known": 0.999373286329808
+          },
+          "Mirai-greip_flood": {
+            "records": 10717,
+            "recognized": 9.330969487729775e-05,
+            "still_unknown": 0.004852104133619483,
+            "called_known": 0.9950545861715032
+          },
+          "Mirai-udpplain": {
+            "records": 10907,
+            "recognized": 0.9581003025579903,
+            "still_unknown": 0.0011002108737508023,
+            "called_known": 0.040799486568258915
+          }
+        },
+        "overall_macro_f1_before": 0.44883059585667373,
+        "overall_macro_f1_after": 0.49794735996930134,
+        "old_known_macro_f1_before": 0.5223079750553901,
+        "old_known_macro_f1_after": 0.517587220210711,
+        "old_known_macro_f1_change": -0.004720754844679043,
+        "known_records_taken_by_new_class": 4672,
+        "known_records_taken_by_new_class_rate": 0.017589632959478334,
+        "benign_fpr_before": 0.27499770873430485,
+        "benign_fpr_after": 0.27499770873430485,
+        "unknown_rejection_rate_before": 0.03548333333333333,
+        "unknown_rejection_rate_after": 0.00373
+      },
+      {
+        "strategy": "random",
+        "prototype_mode": "per_family",
+        "budget": 50,
+        "reviewed_records_total": 50,
+        "reviewed_unfamiliar_records": 45,
+        "reviewed_false_alarms": 5,
+        "confirmed_novel_families": [
+          "Mirai"
+        ],
+        "novel_family_confirmed": true,
+        "added_prototypes": 1,
+        "status": "confirmed_novel_family",
+        "future_query_records": 300000,
+        "future_query_known_records": 265611,
+        "future_query_unfamiliar_records": 34389,
+        "new_family_recognition_recall": 0.304283346418913,
+        "new_family_recognition_recall_by_family": {
+          "Mirai": 0.304283346418913
+        },
+        "heldout_still_unknown_before": 0.2786356102241996,
+        "heldout_called_known_before": 0.7213643897758004,
+        "heldout_still_unknown_after": 0.0020355346186280497,
+        "heldout_called_known_after": 0.6936811189624589,
+        "heldout_breakdown_by_subtype": {
+          "Mirai-greeth_flood": {
+            "records": 12765,
+            "recognized": 0.00023501762632197415,
+            "still_unknown": 0.0004700352526439483,
+            "called_known": 0.9992949471210341
+          },
+          "Mirai-greip_flood": {
+            "records": 10717,
+            "recognized": 9.330969487729775e-05,
+            "still_unknown": 0.004852104133619483,
+            "called_known": 0.9950545861715032
+          },
+          "Mirai-udpplain": {
+            "records": 10907,
+            "recognized": 0.9590171449527826,
+            "still_unknown": 0.0011002108737508023,
+            "called_known": 0.03988264417346658
+          }
+        },
+        "overall_macro_f1_before": 0.44883059585667373,
+        "overall_macro_f1_after": 0.49738460817357183,
+        "old_known_macro_f1_before": 0.5223079750553901,
+        "old_known_macro_f1_after": 0.5172491838264731,
+        "old_known_macro_f1_change": -0.005058791228916948,
+        "known_records_taken_by_new_class": 4998,
+        "known_records_taken_by_new_class_rate": 0.018816991766154263,
+        "benign_fpr_before": 0.27499770873430485,
+        "benign_fpr_after": 0.27499770873430485,
+        "unknown_rejection_rate_before": 0.03548333333333333,
+        "unknown_rejection_rate_after": 0.0037266666666666668
+      }
+    ],
+    "top_novelty__per_group": [
+      {
+        "strategy": "top_novelty",
+        "prototype_mode": "per_group",
+        "budget": 0,
+        "reviewed_records_total": 0,
+        "reviewed_unfamiliar_records": 0,
+        "reviewed_false_alarms": 0,
+        "confirmed_novel_families": [],
+        "novel_family_confirmed": false,
+        "added_prototypes": 0,
+        "status": "no_novel_family_confirmed",
+        "future_query_records": 300000,
+        "future_query_known_records": 265611,
+        "future_query_unfamiliar_records": 34389,
+        "new_family_recognition_recall": 0.0,
+        "new_family_recognition_recall_by_family": {},
+        "heldout_still_unknown_before": 0.2786356102241996,
+        "heldout_called_known_before": 0.7213643897758004,
+        "heldout_still_unknown_after": 0.2786356102241996,
+        "heldout_called_known_after": 0.7213643897758004,
+        "heldout_breakdown_by_subtype": {
+          "Mirai-greeth_flood": {
+            "records": 12765,
+            "recognized": 0.0,
+            "still_unknown": 0.0004700352526439483,
+            "called_known": 0.999529964747356
+          },
+          "Mirai-greip_flood": {
+            "records": 10717,
+            "recognized": 0.0,
+            "still_unknown": 0.004945413828496781,
+            "called_known": 0.9950545861715032
+          },
+          "Mirai-udpplain": {
+            "records": 10907,
+            "recognized": 0.0,
+            "still_unknown": 0.8731090125607408,
+            "called_known": 0.1268909874392592
+          }
+        },
+        "overall_macro_f1_before": 0.44883059585667373,
+        "overall_macro_f1_after": 0.44883059585667373,
+        "old_known_macro_f1_before": 0.5223079750553901,
+        "old_known_macro_f1_after": 0.5223079750553901,
+        "old_known_macro_f1_change": 0.0,
+        "known_records_taken_by_new_class": 0,
+        "known_records_taken_by_new_class_rate": 0.0,
+        "benign_fpr_before": 0.27499770873430485,
+        "benign_fpr_after": 0.27499770873430485,
+        "unknown_rejection_rate_before": 0.03548333333333333,
+        "unknown_rejection_rate_after": 0.03548333333333333
+      },
+      {
+        "strategy": "top_novelty",
+        "prototype_mode": "per_group",
+        "budget": 5,
+        "reviewed_records_total": 5,
+        "reviewed_unfamiliar_records": 1,
+        "reviewed_false_alarms": 4,
+        "confirmed_novel_families": [
+          "Mirai"
+        ],
+        "novel_family_confirmed": true,
+        "added_prototypes": 1,
+        "status": "confirmed_novel_family",
+        "future_query_records": 300000,
+        "future_query_known_records": 265611,
+        "future_query_unfamiliar_records": 34389,
+        "new_family_recognition_recall": 2.907906598040071e-05,
+        "new_family_recognition_recall_by_family": {
+          "Mirai": 2.907906598040071e-05
+        },
+        "heldout_still_unknown_before": 0.2786356102241996,
+        "heldout_called_known_before": 0.7213643897758004,
+        "heldout_still_unknown_after": 0.2786065311582192,
+        "heldout_called_known_after": 0.7213643897758004,
+        "heldout_breakdown_by_subtype": {
+          "Mirai-greeth_flood": {
+            "records": 12765,
+            "recognized": 0.0,
+            "still_unknown": 0.0004700352526439483,
+            "called_known": 0.999529964747356
+          },
+          "Mirai-greip_flood": {
+            "records": 10717,
+            "recognized": 0.0,
+            "still_unknown": 0.004945413828496781,
+            "called_known": 0.9950545861715032
+          },
+          "Mirai-udpplain": {
+            "records": 10907,
+            "recognized": 9.168423947923352e-05,
+            "still_unknown": 0.8730173283212616,
+            "called_known": 0.1268909874392592
+          }
+        },
+        "overall_macro_f1_before": 0.44883059585667373,
+        "overall_macro_f1_after": 0.4487890572996926,
+        "old_known_macro_f1_before": 0.5223079750553901,
+        "old_known_macro_f1_after": 0.5222521565533539,
+        "old_known_macro_f1_change": -5.5818502036175666e-05,
+        "known_records_taken_by_new_class": 65,
+        "known_records_taken_by_new_class_rate": 0.0002447187804721943,
+        "benign_fpr_before": 0.27499770873430485,
+        "benign_fpr_after": 0.27499770873430485,
+        "unknown_rejection_rate_before": 0.03548333333333333,
+        "unknown_rejection_rate_after": 0.03528
+      },
+      {
+        "strategy": "top_novelty",
+        "prototype_mode": "per_group",
+        "budget": 20,
+        "reviewed_records_total": 20,
+        "reviewed_unfamiliar_records": 2,
+        "reviewed_false_alarms": 18,
+        "confirmed_novel_families": [
+          "Mirai"
+        ],
+        "novel_family_confirmed": true,
+        "added_prototypes": 2,
+        "status": "confirmed_novel_family",
+        "future_query_records": 300000,
+        "future_query_known_records": 265611,
+        "future_query_unfamiliar_records": 34389,
+        "new_family_recognition_recall": 0.0008142138474512198,
+        "new_family_recognition_recall_by_family": {
+          "Mirai": 0.0008142138474512198
+        },
+        "heldout_still_unknown_before": 0.2786356102241996,
+        "heldout_called_known_before": 0.7213643897758004,
+        "heldout_still_unknown_after": 0.27799587077263077,
+        "heldout_called_known_after": 0.721189915379918,
+        "heldout_breakdown_by_subtype": {
+          "Mirai-greeth_flood": {
+            "records": 12765,
+            "recognized": 7.833920877399138e-05,
+            "still_unknown": 0.0003916960438699569,
+            "called_known": 0.999529964747356
+          },
+          "Mirai-greip_flood": {
+            "records": 10717,
+            "recognized": 0.0023327423719324437,
+            "still_unknown": 0.0030792199309508258,
+            "called_known": 0.9945880376971167
+          },
+          "Mirai-udpplain": {
+            "records": 10907,
+            "recognized": 0.00018336847895846704,
+            "still_unknown": 0.8730173283212616,
+            "called_known": 0.12679930319977994
+          }
+        },
+        "overall_macro_f1_before": 0.44883059585667373,
+        "overall_macro_f1_after": 0.4489272686419232,
+        "old_known_macro_f1_before": 0.5223079750553901,
+        "old_known_macro_f1_after": 0.5221852601046364,
+        "old_known_macro_f1_change": -0.00012271495075366623,
+        "known_records_taken_by_new_class": 274,
+        "known_records_taken_by_new_class_rate": 0.0010315837822981728,
+        "benign_fpr_before": 0.27499770873430485,
+        "benign_fpr_after": 0.2752268353038218,
+        "unknown_rejection_rate_before": 0.03548333333333333,
+        "unknown_rejection_rate_after": 0.03473
+      },
+      {
+        "strategy": "top_novelty",
+        "prototype_mode": "per_group",
+        "budget": 50,
+        "reviewed_records_total": 50,
+        "reviewed_unfamiliar_records": 3,
+        "reviewed_false_alarms": 47,
+        "confirmed_novel_families": [
+          "Mirai"
+        ],
+        "novel_family_confirmed": true,
+        "added_prototypes": 3,
+        "status": "confirmed_novel_family",
+        "future_query_records": 300000,
+        "future_query_known_records": 265611,
+        "future_query_unfamiliar_records": 34389,
+        "new_family_recognition_recall": 0.001105004507255227,
+        "new_family_recognition_recall_by_family": {
+          "Mirai": 0.001105004507255227
+        },
+        "heldout_still_unknown_before": 0.2786356102241996,
+        "heldout_called_known_before": 0.7213643897758004,
+        "heldout_still_unknown_after": 0.27793771264066996,
+        "heldout_called_known_after": 0.7209572828520748,
+        "heldout_breakdown_by_subtype": {
+          "Mirai-greeth_flood": {
+            "records": 12765,
+            "recognized": 0.0008617312965139052,
+            "still_unknown": 0.00023501762632197415,
+            "called_known": 0.9989032510771642
+          },
+          "Mirai-greip_flood": {
+            "records": 10717,
+            "recognized": 0.0023327423719324437,
+            "still_unknown": 0.0030792199309508258,
+            "called_known": 0.9945880376971167
+          },
+          "Mirai-udpplain": {
+            "records": 10907,
+            "recognized": 0.00018336847895846704,
+            "still_unknown": 0.8730173283212616,
+            "called_known": 0.12679930319977994
+          }
+        },
+        "overall_macro_f1_before": 0.44883059585667373,
+        "overall_macro_f1_after": 0.4490020915788451,
+        "old_known_macro_f1_before": 0.5223079750553901,
+        "old_known_macro_f1_after": 0.5221862033077107,
+        "old_known_macro_f1_change": -0.00012177174767935561,
+        "known_records_taken_by_new_class": 309,
+        "known_records_taken_by_new_class_rate": 0.0011633554333216622,
+        "benign_fpr_before": 0.27499770873430485,
+        "benign_fpr_after": 0.2752268353038218,
+        "unknown_rejection_rate_before": 0.03548333333333333,
+        "unknown_rejection_rate_after": 0.034633333333333335
+      }
+    ],
+    "top_novelty__per_family": [
+      {
+        "strategy": "top_novelty",
+        "prototype_mode": "per_family",
+        "budget": 0,
+        "reviewed_records_total": 0,
+        "reviewed_unfamiliar_records": 0,
+        "reviewed_false_alarms": 0,
+        "confirmed_novel_families": [],
+        "novel_family_confirmed": false,
+        "added_prototypes": 0,
+        "status": "no_novel_family_confirmed",
+        "future_query_records": 300000,
+        "future_query_known_records": 265611,
+        "future_query_unfamiliar_records": 34389,
+        "new_family_recognition_recall": 0.0,
+        "new_family_recognition_recall_by_family": {},
+        "heldout_still_unknown_before": 0.2786356102241996,
+        "heldout_called_known_before": 0.7213643897758004,
+        "heldout_still_unknown_after": 0.2786356102241996,
+        "heldout_called_known_after": 0.7213643897758004,
+        "heldout_breakdown_by_subtype": {
+          "Mirai-greeth_flood": {
+            "records": 12765,
+            "recognized": 0.0,
+            "still_unknown": 0.0004700352526439483,
+            "called_known": 0.999529964747356
+          },
+          "Mirai-greip_flood": {
+            "records": 10717,
+            "recognized": 0.0,
+            "still_unknown": 0.004945413828496781,
+            "called_known": 0.9950545861715032
+          },
+          "Mirai-udpplain": {
+            "records": 10907,
+            "recognized": 0.0,
+            "still_unknown": 0.8731090125607408,
+            "called_known": 0.1268909874392592
+          }
+        },
+        "overall_macro_f1_before": 0.44883059585667373,
+        "overall_macro_f1_after": 0.44883059585667373,
+        "old_known_macro_f1_before": 0.5223079750553901,
+        "old_known_macro_f1_after": 0.5223079750553901,
+        "old_known_macro_f1_change": 0.0,
+        "known_records_taken_by_new_class": 0,
+        "known_records_taken_by_new_class_rate": 0.0,
+        "benign_fpr_before": 0.27499770873430485,
+        "benign_fpr_after": 0.27499770873430485,
+        "unknown_rejection_rate_before": 0.03548333333333333,
+        "unknown_rejection_rate_after": 0.03548333333333333
+      },
+      {
+        "strategy": "top_novelty",
+        "prototype_mode": "per_family",
+        "budget": 5,
+        "reviewed_records_total": 5,
+        "reviewed_unfamiliar_records": 1,
+        "reviewed_false_alarms": 4,
+        "confirmed_novel_families": [
+          "Mirai"
+        ],
+        "novel_family_confirmed": true,
+        "added_prototypes": 1,
+        "status": "confirmed_novel_family",
+        "future_query_records": 300000,
+        "future_query_known_records": 265611,
+        "future_query_unfamiliar_records": 34389,
+        "new_family_recognition_recall": 2.907906598040071e-05,
+        "new_family_recognition_recall_by_family": {
+          "Mirai": 2.907906598040071e-05
+        },
+        "heldout_still_unknown_before": 0.2786356102241996,
+        "heldout_called_known_before": 0.7213643897758004,
+        "heldout_still_unknown_after": 0.2786065311582192,
+        "heldout_called_known_after": 0.7213643897758004,
+        "heldout_breakdown_by_subtype": {
+          "Mirai-greeth_flood": {
+            "records": 12765,
+            "recognized": 0.0,
+            "still_unknown": 0.0004700352526439483,
+            "called_known": 0.999529964747356
+          },
+          "Mirai-greip_flood": {
+            "records": 10717,
+            "recognized": 0.0,
+            "still_unknown": 0.004945413828496781,
+            "called_known": 0.9950545861715032
+          },
+          "Mirai-udpplain": {
+            "records": 10907,
+            "recognized": 9.168423947923352e-05,
+            "still_unknown": 0.8730173283212616,
+            "called_known": 0.1268909874392592
+          }
+        },
+        "overall_macro_f1_before": 0.44883059585667373,
+        "overall_macro_f1_after": 0.4487890572996926,
+        "old_known_macro_f1_before": 0.5223079750553901,
+        "old_known_macro_f1_after": 0.5222521565533539,
+        "old_known_macro_f1_change": -5.5818502036175666e-05,
+        "known_records_taken_by_new_class": 65,
+        "known_records_taken_by_new_class_rate": 0.0002447187804721943,
+        "benign_fpr_before": 0.27499770873430485,
+        "benign_fpr_after": 0.27499770873430485,
+        "unknown_rejection_rate_before": 0.03548333333333333,
+        "unknown_rejection_rate_after": 0.03528
+      },
+      {
+        "strategy": "top_novelty",
+        "prototype_mode": "per_family",
+        "budget": 20,
+        "reviewed_records_total": 20,
+        "reviewed_unfamiliar_records": 2,
+        "reviewed_false_alarms": 18,
+        "confirmed_novel_families": [
+          "Mirai"
+        ],
+        "novel_family_confirmed": true,
+        "added_prototypes": 1,
+        "status": "confirmed_novel_family",
+        "future_query_records": 300000,
+        "future_query_known_records": 265611,
+        "future_query_unfamiliar_records": 34389,
+        "new_family_recognition_recall": 0.00017447439588240426,
+        "new_family_recognition_recall_by_family": {
+          "Mirai": 0.00017447439588240426
+        },
+        "heldout_still_unknown_before": 0.2786356102241996,
+        "heldout_called_known_before": 0.7213643897758004,
+        "heldout_still_unknown_after": 0.2784611358283172,
+        "heldout_called_known_after": 0.7213643897758004,
+        "heldout_breakdown_by_subtype": {
+          "Mirai-greeth_flood": {
+            "records": 12765,
+            "recognized": 0.0,
+            "still_unknown": 0.0004700352526439483,
+            "called_known": 0.999529964747356
+          },
+          "Mirai-greip_flood": {
+            "records": 10717,
+            "recognized": 0.0005598581692637865,
+            "still_unknown": 0.004385555659232994,
+            "called_known": 0.9950545861715032
+          },
+          "Mirai-udpplain": {
+            "records": 10907,
+            "recognized": 0.0,
+            "still_unknown": 0.8731090125607408,
+            "called_known": 0.1268909874392592
+          }
+        },
+        "overall_macro_f1_before": 0.44883059585667373,
+        "overall_macro_f1_after": 0.44880274899136446,
+        "old_known_macro_f1_before": 0.5223079750553901,
+        "old_known_macro_f1_after": 0.522226459889999,
+        "old_known_macro_f1_change": -8.151516539101067e-05,
+        "known_records_taken_by_new_class": 158,
+        "known_records_taken_by_new_class_rate": 0.00059485488176318,
+        "benign_fpr_before": 0.27499770873430485,
+        "benign_fpr_after": 0.2752268353038218,
+        "unknown_rejection_rate_before": 0.03548333333333333,
+        "unknown_rejection_rate_after": 0.035063333333333335
+      },
+      {
+        "strategy": "top_novelty",
+        "prototype_mode": "per_family",
+        "budget": 50,
+        "reviewed_records_total": 50,
+        "reviewed_unfamiliar_records": 3,
+        "reviewed_false_alarms": 47,
+        "confirmed_novel_families": [
+          "Mirai"
+        ],
+        "novel_family_confirmed": true,
+        "added_prototypes": 1,
+        "status": "confirmed_novel_family",
+        "future_query_records": 300000,
+        "future_query_known_records": 265611,
+        "future_query_unfamiliar_records": 34389,
+        "new_family_recognition_recall": 0.000697897583529617,
+        "new_family_recognition_recall_by_family": {
+          "Mirai": 0.000697897583529617
+        },
+        "heldout_still_unknown_before": 0.2786356102241996,
+        "heldout_called_known_before": 0.7213643897758004,
+        "heldout_still_unknown_after": 0.278083107970572,
+        "heldout_called_known_after": 0.7212189944458984,
+        "heldout_breakdown_by_subtype": {
+          "Mirai-greeth_flood": {
+            "records": 12765,
+            "recognized": 0.0004700352526439483,
+            "still_unknown": 0.00023501762632197415,
+            "called_known": 0.9992949471210341
+          },
+          "Mirai-greip_flood": {
+            "records": 10717,
+            "recognized": 0.0015862648129140618,
+            "still_unknown": 0.0034524587104600166,
+            "called_known": 0.9949612764766259
+          },
+          "Mirai-udpplain": {
+            "records": 10907,
+            "recognized": 9.168423947923352e-05,
+            "still_unknown": 0.8731090125607408,
+            "called_known": 0.12679930319977994
+          }
+        },
+        "overall_macro_f1_before": 0.44883059585667373,
+        "overall_macro_f1_after": 0.4489628110799987,
+        "old_known_macro_f1_before": 0.5223079750553901,
+        "old_known_macro_f1_after": 0.5222588085683076,
+        "old_known_macro_f1_change": -4.916648708241933e-05,
+        "known_records_taken_by_new_class": 185,
+        "known_records_taken_by_new_class_rate": 0.0006965072982670146,
+        "benign_fpr_before": 0.27499770873430485,
+        "benign_fpr_after": 0.27499770873430485,
+        "unknown_rejection_rate_before": 0.03548333333333333,
+        "unknown_rejection_rate_after": 0.03503666666666667
+      }
+    ]
+  }
+}

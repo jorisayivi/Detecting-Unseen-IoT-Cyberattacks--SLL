@@ -1,5 +1,24 @@
 # Verified run status
 
+## Complete extension verified on 18 December
+
+Snapshot: 2026-12-18T02:25:47.986049+00:00. Both saved version-1 jobs are **COMPLETE**, with all expected stages and artifacts verified.
+
+| Saved job | New fits verified | Pretrains verified | Original-reference evaluations verified | Application runtime |
+|---|---:|---:|---:|---:|
+| [`redaabid/iot-extension-v1-a/1`](https://www.kaggle.com/code/redaabid/iot-extension-v1-a) | 20/20 | 5/5 | 10/10 | 91.6 min |
+| [`redaabid/iot-extension-v1-b/1`](https://www.kaggle.com/code/redaabid/iot-extension-v1-b) | 16/16 | 4/4 | 8/8 | 66.8 min |
+
+Total: **36 new fits, nine pretraining checkpoints and 18 original-reference evaluations**, three seeds for each of Recon/Web/Mirai at 10% fine-tuning labels. Source pin: `1768edef9b3ad5384a6d5b186dab910831a2267f`. No GPU pilots. All 37 local tests passed before submission. The original 105-fit core below remains unchanged.
+
+Read [complete extension results](evidence/EXTENSION_RESULTS.md), [two-page visual PDF](evidence/figures/extension_results.pdf), [source-linked evidence](evidence/extension_study.json) and [machine-readable status](../configs/extension_run_registry.json). No training remains in the approved matrices; do not resubmit these jobs.
+
+The results do not establish a consistent recall gain from attention or contrastive training. The fixed group-mask MLP's total benign alerts fall from 20.6/21.4/25.7% to 0.96/0.93/0.98% for Recon/Web/Mirai after full-alert calibration. This costs unseen-attack binary recall: 76.1/79.2/100% becomes 21.8/11.5/97.7%. Report both sides of that tradeoff.
+
+Verification downloaded 337 compact records with SHA-256 receipts, checked source/configuration and exact population identities, successful stages, finite histories and metrics, remote checkpoint/prediction presence and reproduction of the original 18 reference evaluations. Tensor and full prediction payloads were not independently reevaluated locally. The two runtime counters exclude startup/output persistence and are not summed elapsed time or GPU quota.
+
+## Completed original study
+
 Snapshot: 2026-12-17T19:22:18.677295+00:00. All five saved training jobs and every expected stage have been verified. This is a dated snapshot, not a live dashboard.
 
 **105/105 evaluated fits, 33/33 SSL pretraining checkpoints; zero missing core fits.** There are 96 neural fits and nine Isolation Forest fits. All experiments use training source `cb37cb5eb35d7e55b2773637eebeeb7be37d1387`. The local source has 28 passing integrity/synthetic tests; those tests are separate from benchmark results.
@@ -20,7 +39,7 @@ Read [complete performance and interpretation](evidence/FULL_RESULTS.md), [the o
 - The primary metric is unfamiliar-family recall at the frozen 1% benign calibration target, with achieved test FPR reported. Gains on that metric are mixed.
 - The masking controls do not establish a clear advantage from semantic group meaning.
 - Total benign alerts remain much higher than novelty-only rejection; this is the main practical failure to address.
-- The core supplies substantial material for the five-page report and video. Optional calibration/discovery/adaptation additions are not implemented results yet.
+- The core and completed extension supply substantial material for the five-page report and video. Calibration is now measured; discovery/adaptation remains a separate team contribution pending its own verified results.
 
 ## Completed runtimes
 

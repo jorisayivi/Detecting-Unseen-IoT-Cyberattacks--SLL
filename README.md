@@ -20,15 +20,17 @@ Codex and other coding assistants should read [AGENTS.md](AGENTS.md) and the pro
 
 ## Current state
 
+**The final extension is complete and verified:** 36 new fits, nine new pretraining checkpoints and 18 postprocessed original-model references. Both saved Kaggle jobs are COMPLETE. Attention and contrastive learning do not consistently improve unfamiliar-attack recall. Full-alert calibration cuts benign alerts to about 1%, with a substantial cost in unseen Recon/Web detection. Read the [complete extension results](docs/evidence/EXTENSION_RESULTS.md) and [two-page visual PDF](docs/evidence/figures/extension_results.pdf). The original core below is unchanged.
+
 **The entire declared core study is complete: 105/105 evaluated fits and 33/33 SSL pretraining checkpoints.** This includes 96 neural fits, nine Isolation Forest fits, three seeds, three unseen families, all label budgets, masking ablations and four neural novelty scores. All five saved training jobs are COMPLETE. Stage success markers, training source/configuration, cache lineage and exact evaluation populations have been verified.
 
-Read the [complete results and interpretation](docs/evidence/FULL_RESULTS.md), [main overview PDF](docs/evidence/figures/full_study_overview.pdf), and [metric definitions](docs/evidence/METRICS_AND_NEXT_METHOD.md). There are **28 passing synthetic/integrity tests**, separate from real benchmark performance.
+Read the [complete results and interpretation](docs/evidence/FULL_RESULTS.md), [main overview PDF](docs/evidence/figures/full_study_overview.pdf), and [metric definitions](docs/evidence/METRICS_AND_NEXT_METHOD.md). There are **37 passing synthetic/integrity tests** including the extension, separate from real benchmark performance.
 
 The prepared data remains **`redaabid/iot-prepare-cli/1`**, with **14,830,486 retained unique records and 37 features** derived from 46,649,056 source rows. The known-training pool is capped at two million per holdout; eligible test rows are evaluated in full.
 
 Results are mixed: group masking improves low-label AUROC on Recon and Web, but does not consistently improve the proposal's primary unfamiliar-attack recall at the benign false-positive target. Semantic groups have no demonstrated decisive advantage over shuffled groups. Full-system benign alert rates remain too high. These are reportable findings, not evidence of universal superiority or deployment readiness.
 
-There is enough core evidence to start the five-page report and video. The next practical additions are final-alert calibration and the separately evaluated discovery/analyst-feedback component. Those extensions are still plans. Do not resubmit completed core experiments. See the dated [run snapshot](docs/RUN_STATUS.md) and [next steps](docs/NEXT_STEPS.md).
+There is enough verified evidence to write the five-page report and video. The approved core and extension matrices are finished: 141 distinct fitted models and 42 pretraining checkpoints in total. The 18 reused references are not additional fits. Discovery/analyst-feedback remains a separate team component. Do not resubmit completed core experiments. See the dated [run snapshot](docs/RUN_STATUS.md), [extension protocol](docs/EXTENSION.md) and [next steps](docs/NEXT_STEPS.md).
 
 ## What the GPU experiment does
 
@@ -63,4 +65,4 @@ tests/          Synthetic integrity and end-to-end training checks
 docs/           Context, execution, optional work, literature and deliverables
 ```
 
-Submitted jobs embed source commit `cb37cb5eb35d7e55b2773637eebeeb7be37d1387`. Repository cleanup does not change those running copies. Resume them with their original code/configuration; see [project context](docs/PROJECT_CONTEXT.md). Data, environments, checkpoints and credentials stay outside Git.
+Completed core jobs embed source commit `cb37cb5eb35d7e55b2773637eebeeb7be37d1387`; completed extension jobs embed `1768edef9b3ad5384a6d5b186dab910831a2267f`. Repository updates do not change those saved copies. Resume them with their original code/configuration; see [project context](docs/PROJECT_CONTEXT.md). Data, environments, checkpoints and credentials stay outside Git.
