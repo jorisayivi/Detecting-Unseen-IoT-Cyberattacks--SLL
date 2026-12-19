@@ -45,6 +45,8 @@ The original zero-shot experiment may still report its predeclared full-test met
 
 ## Joris: discovery and triage
 
+Implemented and run on the real corpus for Recon, Web and Mirai (seed-17 group-mask checkpoints, 10% labels). Method, results and limits: [ALERT_DISCOVERY.md](ALERT_DISCOVERY.md); saved outputs: [evidence/discovery/](evidence/discovery/).
+
 Add an export entry point that loads the frozen checkpoint, its training configuration, saved `transform.json`, prototype normalization, prototypes and calibrated threshold. Stream prepared records in batches, reproduce the original embeddings/scores and emit a label-free discovery artifact. Keep benchmark truth in a separate evaluation-only file.
 
 Suggested interface:

@@ -1,0 +1,549 @@
+{
+  "note": "HDBSCAN is primary and predeclared; other methods are robustness comparisons.",
+  "synthetic": false,
+  "holdout": "Mirai",
+  "methods": {
+    "hdbscan": {
+      "k": 60,
+      "k_rule": "density",
+      "noise_protocol": "native",
+      "noise_fraction": 0.3281,
+      "heldout_capture": 0.6680318795660837,
+      "heldout_group_contamination": 0.0001656726308813784,
+      "weighted_family_purity": 0.9685221015031998,
+      "subtype_ari": 0.003899577509584604,
+      "family_nmi": 0.21283246101707234,
+      "review": {
+        "5": {
+          "budget": 5,
+          "reviewed": 5,
+          "heldout_reviewed": 5,
+          "heldout_subtypes_seen": [
+            "Mirai-udpplain"
+          ],
+          "reviews_to_first_heldout": 1,
+          "groups_confirmed_new": 5,
+          "heldout_alerts_explained": 0.3625193712641134,
+          "false_alarms_wrongly_confirmed": 0
+        },
+        "20": {
+          "budget": 20,
+          "reviewed": 20,
+          "heldout_reviewed": 18,
+          "heldout_subtypes_seen": [
+            "Mirai-udpplain"
+          ],
+          "reviews_to_first_heldout": 1,
+          "groups_confirmed_new": 18,
+          "heldout_alerts_explained": 0.5214190834624751,
+          "false_alarms_wrongly_confirmed": 0
+        },
+        "50": {
+          "budget": 50,
+          "reviewed": 50,
+          "heldout_reviewed": 42,
+          "heldout_subtypes_seen": [
+            "Mirai-udpplain"
+          ],
+          "reviews_to_first_heldout": 1,
+          "groups_confirmed_new": 42,
+          "heldout_alerts_explained": 0.6453398273190171,
+          "false_alarms_wrongly_confirmed": 0
+        }
+      },
+      "agreement_with_hdbscan": null
+    },
+    "kmeans_khdb_same_points": {
+      "k": 60,
+      "k_rule": "k from HDBSCAN",
+      "noise_protocol": "same_points",
+      "noise_fraction": 0.3281,
+      "heldout_capture": 0.6690834624750941,
+      "heldout_group_contamination": 0.0009916535823485662,
+      "weighted_family_purity": 0.9776008334573597,
+      "subtype_ari": 0.0025917893411630173,
+      "family_nmi": 0.22821682041233765,
+      "review": {
+        "5": {
+          "budget": 5,
+          "reviewed": 5,
+          "heldout_reviewed": 5,
+          "heldout_subtypes_seen": [
+            "Mirai-udpplain"
+          ],
+          "reviews_to_first_heldout": 1,
+          "groups_confirmed_new": 5,
+          "heldout_alerts_explained": 0.35111799867168475,
+          "false_alarms_wrongly_confirmed": 0
+        },
+        "20": {
+          "budget": 20,
+          "reviewed": 20,
+          "heldout_reviewed": 20,
+          "heldout_subtypes_seen": [
+            "Mirai-udpplain"
+          ],
+          "reviews_to_first_heldout": 1,
+          "groups_confirmed_new": 20,
+          "heldout_alerts_explained": 0.6582355545716183,
+          "false_alarms_wrongly_confirmed": 0
+        },
+        "50": {
+          "budget": 50,
+          "reviewed": 50,
+          "heldout_reviewed": 24,
+          "heldout_subtypes_seen": [
+            "Mirai-greip_flood",
+            "Mirai-udpplain"
+          ],
+          "reviews_to_first_heldout": 1,
+          "groups_confirmed_new": 24,
+          "heldout_alerts_explained": 0.6687513836617224,
+          "false_alarms_wrongly_confirmed": 11
+        }
+      },
+      "agreement_with_hdbscan": {
+        "ari": 0.5572248049734434,
+        "shared_alerts": 0.6719,
+        "noise_jaccard": 1.0
+      }
+    },
+    "kmeans_khdb_full": {
+      "k": 60,
+      "k_rule": "k from HDBSCAN",
+      "noise_protocol": "full",
+      "noise_fraction": 0.0,
+      "heldout_capture": 0.9960150542395395,
+      "heldout_group_contamination": 0.0017750166407810074,
+      "weighted_family_purity": 0.9677,
+      "subtype_ari": 0.0020241876741658392,
+      "family_nmi": 0.21720774136331328,
+      "review": {
+        "5": {
+          "budget": 5,
+          "reviewed": 5,
+          "heldout_reviewed": 5,
+          "heldout_subtypes_seen": [
+            "Mirai-udpplain"
+          ],
+          "reviews_to_first_heldout": 1,
+          "groups_confirmed_new": 5,
+          "heldout_alerts_explained": 0.48738100509187515,
+          "false_alarms_wrongly_confirmed": 7
+        },
+        "20": {
+          "budget": 20,
+          "reviewed": 20,
+          "heldout_reviewed": 18,
+          "heldout_subtypes_seen": [
+            "Mirai-udpplain"
+          ],
+          "reviews_to_first_heldout": 1,
+          "groups_confirmed_new": 18,
+          "heldout_alerts_explained": 0.9888753597520478,
+          "false_alarms_wrongly_confirmed": 15
+        },
+        "50": {
+          "budget": 50,
+          "reviewed": 50,
+          "heldout_reviewed": 22,
+          "heldout_subtypes_seen": [
+            "Mirai-greip_flood",
+            "Mirai-udpplain"
+          ],
+          "reviews_to_first_heldout": 1,
+          "groups_confirmed_new": 22,
+          "heldout_alerts_explained": 0.9982289129953509,
+          "false_alarms_wrongly_confirmed": 108
+        }
+      },
+      "agreement_with_hdbscan": {
+        "ari": 0.612749365699441,
+        "shared_alerts": 0.6719,
+        "noise_jaccard": 0.0
+      }
+    },
+    "kmeans_khdb_matched_noise": {
+      "k": 60,
+      "k_rule": "k from HDBSCAN",
+      "noise_protocol": "matched_noise",
+      "noise_fraction": 0.3281,
+      "heldout_capture": 0.7364954615895506,
+      "heldout_group_contamination": 0.0,
+      "weighted_family_purity": 0.997767524929305,
+      "subtype_ari": 0.0,
+      "family_nmi": 0.04357271405108041,
+      "review": {
+        "5": {
+          "budget": 5,
+          "reviewed": 5,
+          "heldout_reviewed": 5,
+          "heldout_subtypes_seen": [
+            "Mirai-udpplain"
+          ],
+          "reviews_to_first_heldout": 1,
+          "groups_confirmed_new": 5,
+          "heldout_alerts_explained": 0.42068851007305735,
+          "false_alarms_wrongly_confirmed": 0
+        },
+        "20": {
+          "budget": 20,
+          "reviewed": 20,
+          "heldout_reviewed": 17,
+          "heldout_subtypes_seen": [
+            "Mirai-udpplain"
+          ],
+          "reviews_to_first_heldout": 1,
+          "groups_confirmed_new": 17,
+          "heldout_alerts_explained": 0.7358313039628072,
+          "false_alarms_wrongly_confirmed": 0
+        },
+        "50": {
+          "budget": 50,
+          "reviewed": 50,
+          "heldout_reviewed": 38,
+          "heldout_subtypes_seen": [
+            "Mirai-udpplain"
+          ],
+          "reviews_to_first_heldout": 1,
+          "groups_confirmed_new": 18,
+          "heldout_alerts_explained": 0.7364954615895506,
+          "false_alarms_wrongly_confirmed": 0
+        }
+      },
+      "agreement_with_hdbscan": {
+        "ari": 0.617863984546868,
+        "shared_alerts": 0.54385,
+        "noise_jaccard": 0.43856187657568785
+      }
+    },
+    "ward_khdb_full": {
+      "k": 60,
+      "k_rule": "k from HDBSCAN",
+      "noise_protocol": "full",
+      "noise_fraction": 0.0,
+      "heldout_capture": 0.9956829754261678,
+      "heldout_group_contamination": 0.001664816870144284,
+      "weighted_family_purity": 0.96985,
+      "subtype_ari": 0.0022793087181609845,
+      "family_nmi": 0.22371828330402285,
+      "review": {
+        "5": {
+          "budget": 5,
+          "reviewed": 5,
+          "heldout_reviewed": 5,
+          "heldout_subtypes_seen": [
+            "Mirai-udpplain"
+          ],
+          "reviews_to_first_heldout": 1,
+          "groups_confirmed_new": 5,
+          "heldout_alerts_explained": 0.516161168917423,
+          "false_alarms_wrongly_confirmed": 9
+        },
+        "20": {
+          "budget": 20,
+          "reviewed": 20,
+          "heldout_reviewed": 16,
+          "heldout_subtypes_seen": [
+            "Mirai-udpplain"
+          ],
+          "reviews_to_first_heldout": 1,
+          "groups_confirmed_new": 16,
+          "heldout_alerts_explained": 0.9862187292450741,
+          "false_alarms_wrongly_confirmed": 15
+        },
+        "50": {
+          "budget": 50,
+          "reviewed": 50,
+          "heldout_reviewed": 21,
+          "heldout_subtypes_seen": [
+            "Mirai-greip_flood",
+            "Mirai-udpplain"
+          ],
+          "reviews_to_first_heldout": 1,
+          "groups_confirmed_new": 21,
+          "heldout_alerts_explained": 0.9972326765552357,
+          "false_alarms_wrongly_confirmed": 76
+        }
+      },
+      "agreement_with_hdbscan": {
+        "ari": 0.6638600699570888,
+        "shared_alerts": 0.6719,
+        "noise_jaccard": 0.0
+      }
+    },
+    "ward_khdb_matched_noise": {
+      "k": 60,
+      "k_rule": "k from HDBSCAN",
+      "noise_protocol": "matched_noise",
+      "noise_fraction": 0.3281,
+      "heldout_capture": 0.7376577374363515,
+      "heldout_group_contamination": 0.0,
+      "weighted_family_purity": 0.9980651882720643,
+      "subtype_ari": 0.0,
+      "family_nmi": 0.04042446335232753,
+      "review": {
+        "5": {
+          "budget": 5,
+          "reviewed": 5,
+          "heldout_reviewed": 5,
+          "heldout_subtypes_seen": [
+            "Mirai-udpplain"
+          ],
+          "reviews_to_first_heldout": 1,
+          "groups_confirmed_new": 5,
+          "heldout_alerts_explained": 0.4446535311047155,
+          "false_alarms_wrongly_confirmed": 0
+        },
+        "20": {
+          "budget": 20,
+          "reviewed": 20,
+          "heldout_reviewed": 16,
+          "heldout_subtypes_seen": [
+            "Mirai-udpplain"
+          ],
+          "reviews_to_first_heldout": 1,
+          "groups_confirmed_new": 16,
+          "heldout_alerts_explained": 0.7372149656851893,
+          "false_alarms_wrongly_confirmed": 0
+        },
+        "50": {
+          "budget": 50,
+          "reviewed": 50,
+          "heldout_reviewed": 35,
+          "heldout_subtypes_seen": [
+            "Mirai-udpplain"
+          ],
+          "reviews_to_first_heldout": 1,
+          "groups_confirmed_new": 17,
+          "heldout_alerts_explained": 0.7376577374363515,
+          "false_alarms_wrongly_confirmed": 0
+        }
+      },
+      "agreement_with_hdbscan": {
+        "ari": 0.6813090898702775,
+        "shared_alerts": 0.542,
+        "noise_jaccard": 0.43275109170305676
+      }
+    },
+    "kmeans_silhouette_full": {
+      "k": 2,
+      "k_rule": "silhouette",
+      "noise_protocol": "full",
+      "noise_fraction": 0.0,
+      "heldout_capture": 0.9942439672348904,
+      "heldout_group_contamination": 0.0017227007502083913,
+      "weighted_family_purity": 0.93315,
+      "subtype_ari": 0.7949606532443372,
+      "family_nmi": 0.7255624232030743,
+      "review": {
+        "5": {
+          "budget": 5,
+          "reviewed": 5,
+          "heldout_reviewed": 1,
+          "heldout_subtypes_seen": [
+            "Mirai-udpplain"
+          ],
+          "reviews_to_first_heldout": 1,
+          "groups_confirmed_new": 0,
+          "heldout_alerts_explained": 5.534646889528448e-05,
+          "false_alarms_wrongly_confirmed": 0
+        },
+        "20": {
+          "budget": 20,
+          "reviewed": 20,
+          "heldout_reviewed": 9,
+          "heldout_subtypes_seen": [
+            "Mirai-greip_flood",
+            "Mirai-udpplain"
+          ],
+          "reviews_to_first_heldout": 1,
+          "groups_confirmed_new": 1,
+          "heldout_alerts_explained": 0.9942993137037857,
+          "false_alarms_wrongly_confirmed": 31
+        },
+        "50": {
+          "budget": 50,
+          "reviewed": 50,
+          "heldout_reviewed": 25,
+          "heldout_subtypes_seen": [
+            "Mirai-greip_flood",
+            "Mirai-udpplain"
+          ],
+          "reviews_to_first_heldout": 1,
+          "groups_confirmed_new": 1,
+          "heldout_alerts_explained": 0.994354660172681,
+          "false_alarms_wrongly_confirmed": 31
+        }
+      },
+      "agreement_with_hdbscan": {
+        "ari": 0.04421695279271796,
+        "shared_alerts": 0.6719,
+        "noise_jaccard": 0.0
+      }
+    },
+    "kmeans_silhouette_matched_noise": {
+      "k": 2,
+      "k_rule": "silhouette",
+      "noise_protocol": "matched_noise",
+      "noise_fraction": 0.3281,
+      "heldout_capture": 0.7437458490148329,
+      "heldout_group_contamination": 0.0,
+      "weighted_family_purity": 1.0,
+      "subtype_ari": 1.0,
+      "family_nmi": 1.0,
+      "review": {
+        "5": {
+          "budget": 5,
+          "reviewed": 5,
+          "heldout_reviewed": 5,
+          "heldout_subtypes_seen": [
+            "Mirai-udpplain"
+          ],
+          "reviews_to_first_heldout": 1,
+          "groups_confirmed_new": 1,
+          "heldout_alerts_explained": 0.7437458490148329,
+          "false_alarms_wrongly_confirmed": 0
+        },
+        "20": {
+          "budget": 20,
+          "reviewed": 20,
+          "heldout_reviewed": 20,
+          "heldout_subtypes_seen": [
+            "Mirai-udpplain"
+          ],
+          "reviews_to_first_heldout": 1,
+          "groups_confirmed_new": 1,
+          "heldout_alerts_explained": 0.7437458490148329,
+          "false_alarms_wrongly_confirmed": 0
+        },
+        "50": {
+          "budget": 50,
+          "reviewed": 50,
+          "heldout_reviewed": 50,
+          "heldout_subtypes_seen": [
+            "Mirai-udpplain"
+          ],
+          "reviews_to_first_heldout": 1,
+          "groups_confirmed_new": 1,
+          "heldout_alerts_explained": 0.7437458490148329,
+          "false_alarms_wrongly_confirmed": 0
+        }
+      },
+      "agreement_with_hdbscan": {
+        "ari": 0.0,
+        "shared_alerts": 0.4236,
+        "noise_jaccard": 0.13844552394170714
+      }
+    },
+    "gmm_bic_full": {
+      "k": 25,
+      "k_rule": "BIC",
+      "noise_protocol": "full",
+      "noise_fraction": 0.0,
+      "heldout_capture": 0.9957383218950631,
+      "heldout_group_contamination": 0.0031582446808510636,
+      "weighted_family_purity": 0.95425,
+      "subtype_ari": 0.004463782849843427,
+      "family_nmi": 0.2516043805357582,
+      "review": {
+        "5": {
+          "budget": 5,
+          "reviewed": 5,
+          "heldout_reviewed": 5,
+          "heldout_subtypes_seen": [
+            "Mirai-udpplain"
+          ],
+          "reviews_to_first_heldout": 1,
+          "groups_confirmed_new": 5,
+          "heldout_alerts_explained": 0.7840380783705999,
+          "false_alarms_wrongly_confirmed": 0
+        },
+        "20": {
+          "budget": 20,
+          "reviewed": 20,
+          "heldout_reviewed": 9,
+          "heldout_subtypes_seen": [
+            "Mirai-udpplain"
+          ],
+          "reviews_to_first_heldout": 1,
+          "groups_confirmed_new": 9,
+          "heldout_alerts_explained": 0.973544387868054,
+          "false_alarms_wrongly_confirmed": 0
+        },
+        "50": {
+          "budget": 50,
+          "reviewed": 50,
+          "heldout_reviewed": 21,
+          "heldout_subtypes_seen": [
+            "Mirai-greip_flood",
+            "Mirai-udpplain"
+          ],
+          "reviews_to_first_heldout": 1,
+          "groups_confirmed_new": 10,
+          "heldout_alerts_explained": 0.97664379012619,
+          "false_alarms_wrongly_confirmed": 2
+        }
+      },
+      "agreement_with_hdbscan": {
+        "ari": 0.6681162252727502,
+        "shared_alerts": 0.6719,
+        "noise_jaccard": 0.0
+      }
+    },
+    "gmm_bic_matched_noise": {
+      "k": 25,
+      "k_rule": "BIC",
+      "noise_protocol": "matched_noise",
+      "noise_fraction": 0.3281,
+      "heldout_capture": 0.7437458490148329,
+      "heldout_group_contamination": 0.0,
+      "weighted_family_purity": 1.0,
+      "subtype_ari": 0.0,
+      "family_nmi": 0.0,
+      "review": {
+        "5": {
+          "budget": 5,
+          "reviewed": 5,
+          "heldout_reviewed": 5,
+          "heldout_subtypes_seen": [
+            "Mirai-udpplain"
+          ],
+          "reviews_to_first_heldout": 1,
+          "groups_confirmed_new": 5,
+          "heldout_alerts_explained": 0.6560216958158069,
+          "false_alarms_wrongly_confirmed": 0
+        },
+        "20": {
+          "budget": 20,
+          "reviewed": 20,
+          "heldout_reviewed": 20,
+          "heldout_subtypes_seen": [
+            "Mirai-udpplain"
+          ],
+          "reviews_to_first_heldout": 1,
+          "groups_confirmed_new": 8,
+          "heldout_alerts_explained": 0.7437458490148329,
+          "false_alarms_wrongly_confirmed": 0
+        },
+        "50": {
+          "budget": 50,
+          "reviewed": 50,
+          "heldout_reviewed": 50,
+          "heldout_subtypes_seen": [
+            "Mirai-udpplain"
+          ],
+          "reviews_to_first_heldout": 1,
+          "groups_confirmed_new": 8,
+          "heldout_alerts_explained": 0.7437458490148329,
+          "false_alarms_wrongly_confirmed": 0
+        }
+      },
+      "agreement_with_hdbscan": {
+        "ari": 0.6753799694822656,
+        "shared_alerts": 0.558,
+        "noise_jaccard": 0.4846153846153846
+      }
+    }
+  }
+}

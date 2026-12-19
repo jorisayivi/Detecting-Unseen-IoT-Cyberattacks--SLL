@@ -1,0 +1,109 @@
+{
+  "component": "optional alert discovery; not part of the core zero-shot benchmark",
+  "run": "/kaggle/input/notebooks/redaabid/iot-core-web-mirai/main_Mirai_s17/runs/Mirai_grouped_mask_s17_m30/b010",
+  "holdout": "Mirai",
+  "known_classes": [
+    "Benign",
+    "BruteForce",
+    "DDoS",
+    "DoS",
+    "Recon",
+    "Spoofing",
+    "Web"
+  ],
+  "feature_names": [
+    "Header_Length",
+    "Protocol Type",
+    "Time_To_Live",
+    "Rate",
+    "fin_flag_number",
+    "syn_flag_number",
+    "rst_flag_number",
+    "psh_flag_number",
+    "ack_flag_number",
+    "ece_flag_number",
+    "cwr_flag_number",
+    "ack_count",
+    "syn_count",
+    "fin_count",
+    "rst_count",
+    "HTTP",
+    "HTTPS",
+    "DNS",
+    "Telnet",
+    "SMTP",
+    "SSH",
+    "IRC",
+    "TCP",
+    "UDP",
+    "DHCP",
+    "ARP",
+    "ICMP",
+    "IGMP",
+    "IPv",
+    "LLC",
+    "Tot sum",
+    "Min",
+    "Max",
+    "AVG",
+    "Std",
+    "Tot size",
+    "Variance"
+  ],
+  "detector": "prototype_1",
+  "threshold": 1.055127501487732,
+  "cache_fingerprint": "cfde1135628b7f839767e5006447a23dfa23270075fca5cab86908151f85a607",
+  "checkpoint_cache_fingerprint": "6b1e5f6d9206e6a06e889c96484ceaf313d2aa0378cf3e3fddd7b16369f17885",
+  "cache_lineage_audit": {
+    "holdout": "Mirai",
+    "fingerprints": [
+      "6b1e5f6d9206e6a06e889c96484ceaf313d2aa0378cf3e3fddd7b16369f17885",
+      "cfde1135628b7f839767e5006447a23dfa23270075fca5cab86908151f85a607"
+    ],
+    "selected_populations_identical": true,
+    "other_metadata_identical": true,
+    "other_transform_fields_identical": true,
+    "normalization_absolute_tolerance": 1e-14,
+    "max_absolute_difference_by_field": {
+      "mean": 1.1102230246251565e-16,
+      "median": 4.440892098500626e-16,
+      "scale": 2.220446049250313e-16
+    },
+    "note": "Aggregation-only audit. Original fingerprints, files and checkpoint-resume checks are preserved."
+  },
+  "checkpoint_sha256": "3d2d8ab2ad968075fe17c71d9ce7bc1fbc6a1e29d751965b570503f72a1d2021",
+  "prototypes_sha256": "6bca985516f1862ed02b70c16edeafe30876eaa0af32dc65067634d990f5a66f",
+  "model_config": {
+    "hidden": [
+      256,
+      128
+    ],
+    "embedding": 64
+  },
+  "split_rule": "splitmix64(record_id XOR 20261217) even -> discovery; odd -> future query",
+  "split_salt": 20261217,
+  "counts": {
+    "test_known": {
+      "records": 2625307,
+      "discovery_records": 1312817,
+      "discovery_alerts": 5080
+    },
+    "test_unknown": {
+      "records": 340239,
+      "discovery_records": 170068,
+      "discovery_alerts": 47452
+    }
+  },
+  "discovery_alerts_total": 52532,
+  "exported_alerts": 20000,
+  "alert_cap": 20000,
+  "alert_sample_seed": 2027,
+  "alert_sampling": "uniform over all discovery alerts, independent of labels and source file",
+  "future_query_records": 1482661,
+  "future_query_sample": 300000,
+  "future_sampling": "uniform over the future-query buffer, fixed before scoring",
+  "reference_records": 100000,
+  "max_abs_score_difference_vs_saved": 1.3113021850585938e-06,
+  "torch": "2.11.0+cpu",
+  "device": "cpu"
+}

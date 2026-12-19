@@ -1,0 +1,638 @@
+{
+  "note": "Simulated analyst: only reviewed alerts reveal labels. Not a core zero-shot metric.",
+  "holdout": "Recon",
+  "settings": {
+    "algorithm": "HDBSCAN",
+    "min_cluster_size": 50,
+    "min_samples": 10,
+    "metric": "euclidean",
+    "space": "detector-standardized embedding, PCA fitted on known-training sample",
+    "pca_components": 8,
+    "pca_explained_variance": 0.900784764913426,
+    "sklearn": "1.6.1",
+    "review_budgets": [
+      5,
+      20,
+      50
+    ],
+    "seed": 2027
+  },
+  "grouping": {
+    "alerts": 20000,
+    "heldout_alerts": 9133,
+    "false_alarm_alerts": 10867,
+    "groups": 52,
+    "coverage": 0.6606,
+    "noise_fraction": 0.3394,
+    "heldout_majority_groups": 34,
+    "heldout_capture": 0.5470272637687507,
+    "heldout_group_contamination": 0.004582586172544332,
+    "weighted_family_purity": 0.8236451710566152,
+    "family_ari": 0.2226561192133393,
+    "family_nmi": 0.48798203903127946,
+    "subtype_ari": 0.011940978098859963,
+    "subtype_nmi": 0.2045450524889126,
+    "heldout_subtypes": {
+      "Recon-HostDiscovery": {
+        "alerts": 4854,
+        "noise_fraction": 0.39204779563246805,
+        "dominant_group": 25,
+        "share_in_dominant_group": 0.06901524515863205
+      },
+      "Recon-OSScan": {
+        "alerts": 1148,
+        "noise_fraction": 0.45034843205574915,
+        "dominant_group": 25,
+        "share_in_dominant_group": 0.28310104529616725
+      },
+      "Recon-PingSweep": {
+        "alerts": 14,
+        "noise_fraction": 0.7142857142857143,
+        "dominant_group": 11,
+        "share_in_dominant_group": 0.2857142857142857
+      },
+      "Recon-PortScan": {
+        "alerts": 1550,
+        "noise_fraction": 0.4161290322580645,
+        "dominant_group": 25,
+        "share_in_dominant_group": 0.28838709677419355
+      },
+      "VulnerabilityScan": {
+        "alerts": 1424,
+        "noise_fraction": 0.46348314606741575,
+        "dominant_group": 6,
+        "share_in_dominant_group": 0.22120786516853932
+      },
+      "__ambiguous_type__": {
+        "alerts": 143,
+        "noise_fraction": 0.1258741258741259,
+        "dominant_group": 25,
+        "share_in_dominant_group": 0.5804195804195804
+      }
+    },
+    "per_group": [
+      {
+        "group": 0,
+        "size": 80,
+        "majority_family": "Spoofing",
+        "family_purity": 0.975,
+        "heldout_share": 0.0
+      },
+      {
+        "group": 1,
+        "size": 166,
+        "majority_family": "Spoofing",
+        "family_purity": 0.6325301204819277,
+        "heldout_share": 0.018072289156626505,
+        "majority_heldout_subtype": "Recon-OSScan",
+        "heldout_subtype_purity": 0.6666666666666666
+      },
+      {
+        "group": 2,
+        "size": 84,
+        "majority_family": "Mirai",
+        "family_purity": 1.0,
+        "heldout_share": 0.0
+      },
+      {
+        "group": 3,
+        "size": 65,
+        "majority_family": "Spoofing",
+        "family_purity": 1.0,
+        "heldout_share": 0.0
+      },
+      {
+        "group": 4,
+        "size": 259,
+        "majority_family": "Spoofing",
+        "family_purity": 0.8996138996138996,
+        "heldout_share": 0.06177606177606178,
+        "majority_heldout_subtype": "VulnerabilityScan",
+        "heldout_subtype_purity": 0.875
+      },
+      {
+        "group": 5,
+        "size": 123,
+        "majority_family": "Benign",
+        "family_purity": 0.5934959349593496,
+        "heldout_share": 0.4065040650406504,
+        "majority_heldout_subtype": "VulnerabilityScan",
+        "heldout_subtype_purity": 0.64
+      },
+      {
+        "group": 6,
+        "size": 866,
+        "majority_family": "Benign",
+        "family_purity": 0.6362586605080831,
+        "heldout_share": 0.36374133949191684,
+        "majority_heldout_subtype": "VulnerabilityScan",
+        "heldout_subtype_purity": 1.0
+      },
+      {
+        "group": 7,
+        "size": 221,
+        "majority_family": "DoS",
+        "family_purity": 1.0,
+        "heldout_share": 0.0
+      },
+      {
+        "group": 8,
+        "size": 122,
+        "majority_family": "DoS",
+        "family_purity": 1.0,
+        "heldout_share": 0.0
+      },
+      {
+        "group": 9,
+        "size": 64,
+        "majority_family": "DoS",
+        "family_purity": 1.0,
+        "heldout_share": 0.0
+      },
+      {
+        "group": 10,
+        "size": 66,
+        "majority_family": "DDoS",
+        "family_purity": 0.6212121212121212,
+        "heldout_share": 0.0
+      },
+      {
+        "group": 11,
+        "size": 63,
+        "majority_family": "Recon",
+        "family_purity": 0.6825396825396826,
+        "heldout_share": 0.6825396825396826,
+        "majority_heldout_subtype": "Recon-HostDiscovery",
+        "heldout_subtype_purity": 0.5813953488372093
+      },
+      {
+        "group": 12,
+        "size": 82,
+        "majority_family": "Recon",
+        "family_purity": 0.9634146341463414,
+        "heldout_share": 0.9634146341463414,
+        "majority_heldout_subtype": "Recon-OSScan",
+        "heldout_subtype_purity": 0.45569620253164556
+      },
+      {
+        "group": 13,
+        "size": 107,
+        "majority_family": "DoS",
+        "family_purity": 0.9158878504672897,
+        "heldout_share": 0.0
+      },
+      {
+        "group": 14,
+        "size": 378,
+        "majority_family": "DoS",
+        "family_purity": 0.9497354497354498,
+        "heldout_share": 0.0
+      },
+      {
+        "group": 15,
+        "size": 314,
+        "majority_family": "DoS",
+        "family_purity": 1.0,
+        "heldout_share": 0.0
+      },
+      {
+        "group": 16,
+        "size": 194,
+        "majority_family": "DDoS",
+        "family_purity": 1.0,
+        "heldout_share": 0.0
+      },
+      {
+        "group": 17,
+        "size": 183,
+        "majority_family": "DoS",
+        "family_purity": 0.9836065573770492,
+        "heldout_share": 0.0
+      },
+      {
+        "group": 18,
+        "size": 4687,
+        "majority_family": "DDoS",
+        "family_purity": 0.6366545764881587,
+        "heldout_share": 0.0
+      },
+      {
+        "group": 19,
+        "size": 214,
+        "majority_family": "Mirai",
+        "family_purity": 0.5607476635514018,
+        "heldout_share": 0.0
+      },
+      {
+        "group": 20,
+        "size": 73,
+        "majority_family": "Recon",
+        "family_purity": 1.0,
+        "heldout_share": 1.0,
+        "majority_heldout_subtype": "Recon-HostDiscovery",
+        "heldout_subtype_purity": 0.7534246575342466
+      },
+      {
+        "group": 21,
+        "size": 292,
+        "majority_family": "Recon",
+        "family_purity": 1.0,
+        "heldout_share": 1.0,
+        "majority_heldout_subtype": "Recon-PortScan",
+        "heldout_subtype_purity": 0.4657534246575342
+      },
+      {
+        "group": 22,
+        "size": 122,
+        "majority_family": "Recon",
+        "family_purity": 1.0,
+        "heldout_share": 1.0,
+        "majority_heldout_subtype": "Recon-HostDiscovery",
+        "heldout_subtype_purity": 0.7213114754098361
+      },
+      {
+        "group": 23,
+        "size": 139,
+        "majority_family": "Recon",
+        "family_purity": 1.0,
+        "heldout_share": 1.0,
+        "majority_heldout_subtype": "Recon-HostDiscovery",
+        "heldout_subtype_purity": 0.8561151079136691
+      },
+      {
+        "group": 24,
+        "size": 58,
+        "majority_family": "Recon",
+        "family_purity": 1.0,
+        "heldout_share": 1.0,
+        "majority_heldout_subtype": "Recon-HostDiscovery",
+        "heldout_subtype_purity": 0.7413793103448276
+      },
+      {
+        "group": 25,
+        "size": 1243,
+        "majority_family": "Recon",
+        "family_purity": 1.0,
+        "heldout_share": 1.0,
+        "majority_heldout_subtype": "Recon-PortScan",
+        "heldout_subtype_purity": 0.3596138374899437
+      },
+      {
+        "group": 26,
+        "size": 102,
+        "majority_family": "Recon",
+        "family_purity": 1.0,
+        "heldout_share": 1.0,
+        "majority_heldout_subtype": "Recon-HostDiscovery",
+        "heldout_subtype_purity": 0.696078431372549
+      },
+      {
+        "group": 27,
+        "size": 77,
+        "majority_family": "Recon",
+        "family_purity": 1.0,
+        "heldout_share": 1.0,
+        "majority_heldout_subtype": "Recon-HostDiscovery",
+        "heldout_subtype_purity": 0.8441558441558441
+      },
+      {
+        "group": 28,
+        "size": 118,
+        "majority_family": "Recon",
+        "family_purity": 1.0,
+        "heldout_share": 1.0,
+        "majority_heldout_subtype": "Recon-HostDiscovery",
+        "heldout_subtype_purity": 0.8050847457627118
+      },
+      {
+        "group": 29,
+        "size": 100,
+        "majority_family": "Recon",
+        "family_purity": 1.0,
+        "heldout_share": 1.0,
+        "majority_heldout_subtype": "Recon-HostDiscovery",
+        "heldout_subtype_purity": 0.76
+      },
+      {
+        "group": 30,
+        "size": 93,
+        "majority_family": "Recon",
+        "family_purity": 1.0,
+        "heldout_share": 1.0,
+        "majority_heldout_subtype": "Recon-HostDiscovery",
+        "heldout_subtype_purity": 0.6344086021505376
+      },
+      {
+        "group": 31,
+        "size": 136,
+        "majority_family": "Recon",
+        "family_purity": 1.0,
+        "heldout_share": 1.0,
+        "majority_heldout_subtype": "Recon-HostDiscovery",
+        "heldout_subtype_purity": 0.9117647058823529
+      },
+      {
+        "group": 32,
+        "size": 171,
+        "majority_family": "Recon",
+        "family_purity": 1.0,
+        "heldout_share": 1.0,
+        "majority_heldout_subtype": "Recon-HostDiscovery",
+        "heldout_subtype_purity": 0.935672514619883
+      },
+      {
+        "group": 33,
+        "size": 101,
+        "majority_family": "Recon",
+        "family_purity": 1.0,
+        "heldout_share": 1.0,
+        "majority_heldout_subtype": "Recon-HostDiscovery",
+        "heldout_subtype_purity": 0.6633663366336634
+      },
+      {
+        "group": 34,
+        "size": 67,
+        "majority_family": "Recon",
+        "family_purity": 1.0,
+        "heldout_share": 1.0,
+        "majority_heldout_subtype": "Recon-PortScan",
+        "heldout_subtype_purity": 0.40298507462686567
+      },
+      {
+        "group": 35,
+        "size": 132,
+        "majority_family": "Recon",
+        "family_purity": 1.0,
+        "heldout_share": 1.0,
+        "majority_heldout_subtype": "Recon-HostDiscovery",
+        "heldout_subtype_purity": 0.8787878787878788
+      },
+      {
+        "group": 36,
+        "size": 64,
+        "majority_family": "Recon",
+        "family_purity": 1.0,
+        "heldout_share": 1.0,
+        "majority_heldout_subtype": "Recon-HostDiscovery",
+        "heldout_subtype_purity": 0.59375
+      },
+      {
+        "group": 37,
+        "size": 50,
+        "majority_family": "Recon",
+        "family_purity": 1.0,
+        "heldout_share": 1.0,
+        "majority_heldout_subtype": "Recon-PortScan",
+        "heldout_subtype_purity": 0.42
+      },
+      {
+        "group": 38,
+        "size": 115,
+        "majority_family": "Recon",
+        "family_purity": 1.0,
+        "heldout_share": 1.0,
+        "majority_heldout_subtype": "Recon-HostDiscovery",
+        "heldout_subtype_purity": 0.8434782608695652
+      },
+      {
+        "group": 39,
+        "size": 179,
+        "majority_family": "Recon",
+        "family_purity": 1.0,
+        "heldout_share": 1.0,
+        "majority_heldout_subtype": "Recon-HostDiscovery",
+        "heldout_subtype_purity": 0.8938547486033519
+      },
+      {
+        "group": 40,
+        "size": 131,
+        "majority_family": "Recon",
+        "family_purity": 1.0,
+        "heldout_share": 1.0,
+        "majority_heldout_subtype": "Recon-HostDiscovery",
+        "heldout_subtype_purity": 0.8473282442748091
+      },
+      {
+        "group": 41,
+        "size": 173,
+        "majority_family": "Recon",
+        "family_purity": 1.0,
+        "heldout_share": 1.0,
+        "majority_heldout_subtype": "Recon-HostDiscovery",
+        "heldout_subtype_purity": 0.884393063583815
+      },
+      {
+        "group": 42,
+        "size": 82,
+        "majority_family": "Recon",
+        "family_purity": 1.0,
+        "heldout_share": 1.0,
+        "majority_heldout_subtype": "Recon-HostDiscovery",
+        "heldout_subtype_purity": 0.8780487804878049
+      },
+      {
+        "group": 43,
+        "size": 53,
+        "majority_family": "Recon",
+        "family_purity": 1.0,
+        "heldout_share": 1.0,
+        "majority_heldout_subtype": "Recon-PortScan",
+        "heldout_subtype_purity": 0.5094339622641509
+      },
+      {
+        "group": 44,
+        "size": 137,
+        "majority_family": "Recon",
+        "family_purity": 1.0,
+        "heldout_share": 1.0,
+        "majority_heldout_subtype": "Recon-HostDiscovery",
+        "heldout_subtype_purity": 0.9343065693430657
+      },
+      {
+        "group": 45,
+        "size": 76,
+        "majority_family": "Recon",
+        "family_purity": 1.0,
+        "heldout_share": 1.0,
+        "majority_heldout_subtype": "Recon-PortScan",
+        "heldout_subtype_purity": 0.618421052631579
+      },
+      {
+        "group": 46,
+        "size": 61,
+        "majority_family": "Recon",
+        "family_purity": 1.0,
+        "heldout_share": 1.0,
+        "majority_heldout_subtype": "Recon-HostDiscovery",
+        "heldout_subtype_purity": 0.8852459016393442
+      },
+      {
+        "group": 47,
+        "size": 63,
+        "majority_family": "Recon",
+        "family_purity": 1.0,
+        "heldout_share": 1.0,
+        "majority_heldout_subtype": "Recon-HostDiscovery",
+        "heldout_subtype_purity": 0.9365079365079365
+      },
+      {
+        "group": 48,
+        "size": 234,
+        "majority_family": "Recon",
+        "family_purity": 1.0,
+        "heldout_share": 1.0,
+        "majority_heldout_subtype": "Recon-HostDiscovery",
+        "heldout_subtype_purity": 0.717948717948718
+      },
+      {
+        "group": 49,
+        "size": 132,
+        "majority_family": "Recon",
+        "family_purity": 1.0,
+        "heldout_share": 1.0,
+        "majority_heldout_subtype": "Recon-HostDiscovery",
+        "heldout_subtype_purity": 0.8636363636363636
+      },
+      {
+        "group": 50,
+        "size": 167,
+        "majority_family": "Recon",
+        "family_purity": 1.0,
+        "heldout_share": 1.0,
+        "majority_heldout_subtype": "Recon-HostDiscovery",
+        "heldout_subtype_purity": 0.7604790419161677
+      },
+      {
+        "group": 51,
+        "size": 133,
+        "majority_family": "Recon",
+        "family_purity": 1.0,
+        "heldout_share": 1.0,
+        "majority_heldout_subtype": "Recon-HostDiscovery",
+        "heldout_subtype_purity": 0.7819548872180451
+      }
+    ]
+  },
+  "review": {
+    "grouped": {
+      "5": {
+        "budget": 5,
+        "reviewed": 5,
+        "heldout_reviewed": 1,
+        "heldout_subtypes_seen": [
+          "Recon-PortScan"
+        ],
+        "reviews_to_first_heldout": 2,
+        "groups_confirmed_new": 1,
+        "heldout_alerts_explained": 0.13609985765903865,
+        "false_alarms_wrongly_confirmed": 0
+      },
+      "20": {
+        "budget": 20,
+        "reviewed": 20,
+        "heldout_reviewed": 10,
+        "heldout_subtypes_seen": [
+          "Recon-HostDiscovery",
+          "Recon-OSScan",
+          "Recon-PortScan",
+          "VulnerabilityScan"
+        ],
+        "reviews_to_first_heldout": 2,
+        "groups_confirmed_new": 10,
+        "heldout_alerts_explained": 0.313040621920508,
+        "false_alarms_wrongly_confirmed": 0
+      },
+      "50": {
+        "budget": 50,
+        "reviewed": 50,
+        "heldout_reviewed": 33,
+        "heldout_subtypes_seen": [
+          "Recon-HostDiscovery",
+          "Recon-OSScan",
+          "Recon-PortScan",
+          "VulnerabilityScan"
+        ],
+        "reviews_to_first_heldout": 2,
+        "groups_confirmed_new": 33,
+        "heldout_alerts_explained": 0.542319062739516,
+        "false_alarms_wrongly_confirmed": 3
+      }
+    },
+    "random": {
+      "5": {
+        "budget": 5,
+        "reviewed": 5,
+        "heldout_reviewed": 1,
+        "heldout_subtypes_seen": [
+          "VulnerabilityScan"
+        ],
+        "reviews_to_first_heldout": 1,
+        "groups_confirmed_new": 0,
+        "heldout_alerts_explained": 0.00010949304719150334,
+        "false_alarms_wrongly_confirmed": 0
+      },
+      "20": {
+        "budget": 20,
+        "reviewed": 20,
+        "heldout_reviewed": 9,
+        "heldout_subtypes_seen": [
+          "Recon-HostDiscovery",
+          "Recon-OSScan",
+          "Recon-PortScan",
+          "VulnerabilityScan"
+        ],
+        "reviews_to_first_heldout": 1,
+        "groups_confirmed_new": 0,
+        "heldout_alerts_explained": 0.00098543742472353,
+        "false_alarms_wrongly_confirmed": 0
+      },
+      "50": {
+        "budget": 50,
+        "reviewed": 50,
+        "heldout_reviewed": 24,
+        "heldout_subtypes_seen": [
+          "Recon-HostDiscovery",
+          "Recon-OSScan",
+          "Recon-PortScan",
+          "VulnerabilityScan"
+        ],
+        "reviews_to_first_heldout": 1,
+        "groups_confirmed_new": 0,
+        "heldout_alerts_explained": 0.00262783313259608,
+        "false_alarms_wrongly_confirmed": 0
+      }
+    },
+    "top_novelty": {
+      "5": {
+        "budget": 5,
+        "reviewed": 5,
+        "heldout_reviewed": 0,
+        "heldout_subtypes_seen": [],
+        "reviews_to_first_heldout": null,
+        "groups_confirmed_new": 0,
+        "heldout_alerts_explained": 0.0,
+        "false_alarms_wrongly_confirmed": 0
+      },
+      "20": {
+        "budget": 20,
+        "reviewed": 20,
+        "heldout_reviewed": 0,
+        "heldout_subtypes_seen": [],
+        "reviews_to_first_heldout": null,
+        "groups_confirmed_new": 0,
+        "heldout_alerts_explained": 0.0,
+        "false_alarms_wrongly_confirmed": 0
+      },
+      "50": {
+        "budget": 50,
+        "reviewed": 50,
+        "heldout_reviewed": 0,
+        "heldout_subtypes_seen": [],
+        "reviews_to_first_heldout": null,
+        "groups_confirmed_new": 0,
+        "heldout_alerts_explained": 0.0,
+        "false_alarms_wrongly_confirmed": 0
+      }
+    }
+  }
+}

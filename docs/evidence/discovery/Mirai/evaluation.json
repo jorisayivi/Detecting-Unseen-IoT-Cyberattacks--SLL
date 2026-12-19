@@ -1,0 +1,703 @@
+{
+  "note": "Simulated analyst: only reviewed alerts reveal labels. Not a core zero-shot metric.",
+  "holdout": "Mirai",
+  "settings": {
+    "algorithm": "HDBSCAN",
+    "min_cluster_size": 50,
+    "min_samples": 10,
+    "metric": "euclidean",
+    "space": "detector-standardized embedding, PCA fitted on known-training sample",
+    "pca_components": 11,
+    "pca_explained_variance": 0.9064392511747776,
+    "sklearn": "1.6.1",
+    "review_budgets": [
+      5,
+      20,
+      50
+    ],
+    "seed": 2027
+  },
+  "grouping": {
+    "alerts": 20000,
+    "heldout_alerts": 18068,
+    "false_alarm_alerts": 1932,
+    "groups": 60,
+    "coverage": 0.6719,
+    "noise_fraction": 0.3281,
+    "heldout_majority_groups": 49,
+    "heldout_capture": 0.6680318795660837,
+    "heldout_group_contamination": 0.0001656726308813784,
+    "weighted_family_purity": 0.9685221015031998,
+    "family_ari": 0.0422927533316073,
+    "family_nmi": 0.21283246101707234,
+    "subtype_ari": 0.003899577509584604,
+    "subtype_nmi": 0.03077670739314256,
+    "heldout_subtypes": {
+      "Mirai-greeth_flood": {
+        "alerts": 18,
+        "noise_fraction": 0.5555555555555556,
+        "dominant_group": 6,
+        "share_in_dominant_group": 0.4444444444444444
+      },
+      "Mirai-greip_flood": {
+        "alerts": 106,
+        "noise_fraction": 0.16981132075471697,
+        "dominant_group": 4,
+        "share_in_dominant_group": 0.4528301886792453
+      },
+      "Mirai-udpplain": {
+        "alerts": 17944,
+        "noise_fraction": 0.3296923762817655,
+        "dominant_group": 12,
+        "share_in_dominant_group": 0.1765492643780651
+      }
+    },
+    "per_group": [
+      {
+        "group": 0,
+        "size": 74,
+        "majority_family": "Spoofing",
+        "family_purity": 0.9459459459459459,
+        "heldout_share": 0.0
+      },
+      {
+        "group": 1,
+        "size": 385,
+        "majority_family": "Recon",
+        "family_purity": 0.8649350649350649,
+        "heldout_share": 0.0
+      },
+      {
+        "group": 2,
+        "size": 109,
+        "majority_family": "Spoofing",
+        "family_purity": 0.5229357798165137,
+        "heldout_share": 0.009174311926605505,
+        "majority_heldout_subtype": "Mirai-greip_flood",
+        "heldout_subtype_purity": 1.0
+      },
+      {
+        "group": 3,
+        "size": 70,
+        "majority_family": "DDoS",
+        "family_purity": 0.9714285714285714,
+        "heldout_share": 0.02857142857142857,
+        "majority_heldout_subtype": "Mirai-greip_flood",
+        "heldout_subtype_purity": 1.0
+      },
+      {
+        "group": 4,
+        "size": 50,
+        "majority_family": "Mirai",
+        "family_purity": 0.96,
+        "heldout_share": 0.96,
+        "majority_heldout_subtype": "Mirai-greip_flood",
+        "heldout_subtype_purity": 1.0
+      },
+      {
+        "group": 5,
+        "size": 156,
+        "majority_family": "DDoS",
+        "family_purity": 0.3782051282051282,
+        "heldout_share": 0.2564102564102564,
+        "majority_heldout_subtype": "Mirai-greip_flood",
+        "heldout_subtype_purity": 0.925
+      },
+      {
+        "group": 6,
+        "size": 51,
+        "majority_family": "DDoS",
+        "family_purity": 0.7647058823529411,
+        "heldout_share": 0.1568627450980392,
+        "majority_heldout_subtype": "Mirai-greeth_flood",
+        "heldout_subtype_purity": 1.0
+      },
+      {
+        "group": 7,
+        "size": 100,
+        "majority_family": "Spoofing",
+        "family_purity": 0.37,
+        "heldout_share": 0.03,
+        "majority_heldout_subtype": "Mirai-udpplain",
+        "heldout_subtype_purity": 1.0
+      },
+      {
+        "group": 8,
+        "size": 194,
+        "majority_family": "Benign",
+        "family_purity": 0.7164948453608248,
+        "heldout_share": 0.0
+      },
+      {
+        "group": 9,
+        "size": 90,
+        "majority_family": "Spoofing",
+        "family_purity": 0.7555555555555555,
+        "heldout_share": 0.0
+      },
+      {
+        "group": 10,
+        "size": 78,
+        "majority_family": "Benign",
+        "family_purity": 0.5128205128205128,
+        "heldout_share": 0.0
+      },
+      {
+        "group": 11,
+        "size": 59,
+        "majority_family": "Benign",
+        "family_purity": 0.5932203389830508,
+        "heldout_share": 0.0
+      },
+      {
+        "group": 12,
+        "size": 3168,
+        "majority_family": "Mirai",
+        "family_purity": 1.0,
+        "heldout_share": 1.0,
+        "majority_heldout_subtype": "Mirai-udpplain",
+        "heldout_subtype_purity": 1.0
+      },
+      {
+        "group": 13,
+        "size": 52,
+        "majority_family": "Mirai",
+        "family_purity": 1.0,
+        "heldout_share": 1.0,
+        "majority_heldout_subtype": "Mirai-udpplain",
+        "heldout_subtype_purity": 1.0
+      },
+      {
+        "group": 14,
+        "size": 78,
+        "majority_family": "Mirai",
+        "family_purity": 1.0,
+        "heldout_share": 1.0,
+        "majority_heldout_subtype": "Mirai-udpplain",
+        "heldout_subtype_purity": 1.0
+      },
+      {
+        "group": 15,
+        "size": 83,
+        "majority_family": "Mirai",
+        "family_purity": 1.0,
+        "heldout_share": 1.0,
+        "majority_heldout_subtype": "Mirai-udpplain",
+        "heldout_subtype_purity": 1.0
+      },
+      {
+        "group": 16,
+        "size": 322,
+        "majority_family": "Mirai",
+        "family_purity": 1.0,
+        "heldout_share": 1.0,
+        "majority_heldout_subtype": "Mirai-udpplain",
+        "heldout_subtype_purity": 1.0
+      },
+      {
+        "group": 17,
+        "size": 63,
+        "majority_family": "Mirai",
+        "family_purity": 1.0,
+        "heldout_share": 1.0,
+        "majority_heldout_subtype": "Mirai-udpplain",
+        "heldout_subtype_purity": 1.0
+      },
+      {
+        "group": 18,
+        "size": 104,
+        "majority_family": "Mirai",
+        "family_purity": 1.0,
+        "heldout_share": 1.0,
+        "majority_heldout_subtype": "Mirai-udpplain",
+        "heldout_subtype_purity": 1.0
+      },
+      {
+        "group": 19,
+        "size": 80,
+        "majority_family": "Mirai",
+        "family_purity": 1.0,
+        "heldout_share": 1.0,
+        "majority_heldout_subtype": "Mirai-udpplain",
+        "heldout_subtype_purity": 1.0
+      },
+      {
+        "group": 20,
+        "size": 187,
+        "majority_family": "Mirai",
+        "family_purity": 1.0,
+        "heldout_share": 1.0,
+        "majority_heldout_subtype": "Mirai-udpplain",
+        "heldout_subtype_purity": 1.0
+      },
+      {
+        "group": 21,
+        "size": 121,
+        "majority_family": "Mirai",
+        "family_purity": 1.0,
+        "heldout_share": 1.0,
+        "majority_heldout_subtype": "Mirai-udpplain",
+        "heldout_subtype_purity": 1.0
+      },
+      {
+        "group": 22,
+        "size": 57,
+        "majority_family": "Mirai",
+        "family_purity": 1.0,
+        "heldout_share": 1.0,
+        "majority_heldout_subtype": "Mirai-udpplain",
+        "heldout_subtype_purity": 1.0
+      },
+      {
+        "group": 23,
+        "size": 243,
+        "majority_family": "Mirai",
+        "family_purity": 1.0,
+        "heldout_share": 1.0,
+        "majority_heldout_subtype": "Mirai-udpplain",
+        "heldout_subtype_purity": 1.0
+      },
+      {
+        "group": 24,
+        "size": 116,
+        "majority_family": "Mirai",
+        "family_purity": 1.0,
+        "heldout_share": 1.0,
+        "majority_heldout_subtype": "Mirai-udpplain",
+        "heldout_subtype_purity": 1.0
+      },
+      {
+        "group": 25,
+        "size": 89,
+        "majority_family": "Mirai",
+        "family_purity": 1.0,
+        "heldout_share": 1.0,
+        "majority_heldout_subtype": "Mirai-udpplain",
+        "heldout_subtype_purity": 1.0
+      },
+      {
+        "group": 26,
+        "size": 129,
+        "majority_family": "Mirai",
+        "family_purity": 1.0,
+        "heldout_share": 1.0,
+        "majority_heldout_subtype": "Mirai-udpplain",
+        "heldout_subtype_purity": 1.0
+      },
+      {
+        "group": 27,
+        "size": 172,
+        "majority_family": "Mirai",
+        "family_purity": 1.0,
+        "heldout_share": 1.0,
+        "majority_heldout_subtype": "Mirai-udpplain",
+        "heldout_subtype_purity": 1.0
+      },
+      {
+        "group": 28,
+        "size": 150,
+        "majority_family": "Mirai",
+        "family_purity": 1.0,
+        "heldout_share": 1.0,
+        "majority_heldout_subtype": "Mirai-udpplain",
+        "heldout_subtype_purity": 1.0
+      },
+      {
+        "group": 29,
+        "size": 69,
+        "majority_family": "Mirai",
+        "family_purity": 1.0,
+        "heldout_share": 1.0,
+        "majority_heldout_subtype": "Mirai-udpplain",
+        "heldout_subtype_purity": 1.0
+      },
+      {
+        "group": 30,
+        "size": 305,
+        "majority_family": "Mirai",
+        "family_purity": 1.0,
+        "heldout_share": 1.0,
+        "majority_heldout_subtype": "Mirai-udpplain",
+        "heldout_subtype_purity": 1.0
+      },
+      {
+        "group": 31,
+        "size": 87,
+        "majority_family": "Mirai",
+        "family_purity": 1.0,
+        "heldout_share": 1.0,
+        "majority_heldout_subtype": "Mirai-udpplain",
+        "heldout_subtype_purity": 1.0
+      },
+      {
+        "group": 32,
+        "size": 160,
+        "majority_family": "Mirai",
+        "family_purity": 1.0,
+        "heldout_share": 1.0,
+        "majority_heldout_subtype": "Mirai-udpplain",
+        "heldout_subtype_purity": 1.0
+      },
+      {
+        "group": 33,
+        "size": 174,
+        "majority_family": "Mirai",
+        "family_purity": 1.0,
+        "heldout_share": 1.0,
+        "majority_heldout_subtype": "Mirai-udpplain",
+        "heldout_subtype_purity": 1.0
+      },
+      {
+        "group": 34,
+        "size": 67,
+        "majority_family": "Mirai",
+        "family_purity": 1.0,
+        "heldout_share": 1.0,
+        "majority_heldout_subtype": "Mirai-udpplain",
+        "heldout_subtype_purity": 1.0
+      },
+      {
+        "group": 35,
+        "size": 227,
+        "majority_family": "Mirai",
+        "family_purity": 1.0,
+        "heldout_share": 1.0,
+        "majority_heldout_subtype": "Mirai-udpplain",
+        "heldout_subtype_purity": 1.0
+      },
+      {
+        "group": 36,
+        "size": 73,
+        "majority_family": "Mirai",
+        "family_purity": 1.0,
+        "heldout_share": 1.0,
+        "majority_heldout_subtype": "Mirai-udpplain",
+        "heldout_subtype_purity": 1.0
+      },
+      {
+        "group": 37,
+        "size": 95,
+        "majority_family": "Mirai",
+        "family_purity": 1.0,
+        "heldout_share": 1.0,
+        "majority_heldout_subtype": "Mirai-udpplain",
+        "heldout_subtype_purity": 1.0
+      },
+      {
+        "group": 38,
+        "size": 241,
+        "majority_family": "Mirai",
+        "family_purity": 1.0,
+        "heldout_share": 1.0,
+        "majority_heldout_subtype": "Mirai-udpplain",
+        "heldout_subtype_purity": 1.0
+      },
+      {
+        "group": 39,
+        "size": 62,
+        "majority_family": "Mirai",
+        "family_purity": 1.0,
+        "heldout_share": 1.0,
+        "majority_heldout_subtype": "Mirai-udpplain",
+        "heldout_subtype_purity": 1.0
+      },
+      {
+        "group": 40,
+        "size": 86,
+        "majority_family": "Mirai",
+        "family_purity": 1.0,
+        "heldout_share": 1.0,
+        "majority_heldout_subtype": "Mirai-udpplain",
+        "heldout_subtype_purity": 1.0
+      },
+      {
+        "group": 41,
+        "size": 60,
+        "majority_family": "Mirai",
+        "family_purity": 1.0,
+        "heldout_share": 1.0,
+        "majority_heldout_subtype": "Mirai-udpplain",
+        "heldout_subtype_purity": 1.0
+      },
+      {
+        "group": 42,
+        "size": 185,
+        "majority_family": "Mirai",
+        "family_purity": 1.0,
+        "heldout_share": 1.0,
+        "majority_heldout_subtype": "Mirai-udpplain",
+        "heldout_subtype_purity": 1.0
+      },
+      {
+        "group": 43,
+        "size": 122,
+        "majority_family": "Mirai",
+        "family_purity": 1.0,
+        "heldout_share": 1.0,
+        "majority_heldout_subtype": "Mirai-udpplain",
+        "heldout_subtype_purity": 1.0
+      },
+      {
+        "group": 44,
+        "size": 106,
+        "majority_family": "Mirai",
+        "family_purity": 1.0,
+        "heldout_share": 1.0,
+        "majority_heldout_subtype": "Mirai-udpplain",
+        "heldout_subtype_purity": 1.0
+      },
+      {
+        "group": 45,
+        "size": 70,
+        "majority_family": "Mirai",
+        "family_purity": 1.0,
+        "heldout_share": 1.0,
+        "majority_heldout_subtype": "Mirai-udpplain",
+        "heldout_subtype_purity": 1.0
+      },
+      {
+        "group": 46,
+        "size": 543,
+        "majority_family": "Mirai",
+        "family_purity": 1.0,
+        "heldout_share": 1.0,
+        "majority_heldout_subtype": "Mirai-udpplain",
+        "heldout_subtype_purity": 1.0
+      },
+      {
+        "group": 47,
+        "size": 138,
+        "majority_family": "Mirai",
+        "family_purity": 1.0,
+        "heldout_share": 1.0,
+        "majority_heldout_subtype": "Mirai-udpplain",
+        "heldout_subtype_purity": 1.0
+      },
+      {
+        "group": 48,
+        "size": 2131,
+        "majority_family": "Mirai",
+        "family_purity": 1.0,
+        "heldout_share": 1.0,
+        "majority_heldout_subtype": "Mirai-udpplain",
+        "heldout_subtype_purity": 1.0
+      },
+      {
+        "group": 49,
+        "size": 60,
+        "majority_family": "Mirai",
+        "family_purity": 1.0,
+        "heldout_share": 1.0,
+        "majority_heldout_subtype": "Mirai-udpplain",
+        "heldout_subtype_purity": 1.0
+      },
+      {
+        "group": 50,
+        "size": 52,
+        "majority_family": "Mirai",
+        "family_purity": 1.0,
+        "heldout_share": 1.0,
+        "majority_heldout_subtype": "Mirai-udpplain",
+        "heldout_subtype_purity": 1.0
+      },
+      {
+        "group": 51,
+        "size": 356,
+        "majority_family": "Mirai",
+        "family_purity": 1.0,
+        "heldout_share": 1.0,
+        "majority_heldout_subtype": "Mirai-udpplain",
+        "heldout_subtype_purity": 1.0
+      },
+      {
+        "group": 52,
+        "size": 138,
+        "majority_family": "Mirai",
+        "family_purity": 1.0,
+        "heldout_share": 1.0,
+        "majority_heldout_subtype": "Mirai-udpplain",
+        "heldout_subtype_purity": 1.0
+      },
+      {
+        "group": 53,
+        "size": 263,
+        "majority_family": "Mirai",
+        "family_purity": 1.0,
+        "heldout_share": 1.0,
+        "majority_heldout_subtype": "Mirai-udpplain",
+        "heldout_subtype_purity": 1.0
+      },
+      {
+        "group": 54,
+        "size": 106,
+        "majority_family": "Mirai",
+        "family_purity": 1.0,
+        "heldout_share": 1.0,
+        "majority_heldout_subtype": "Mirai-udpplain",
+        "heldout_subtype_purity": 1.0
+      },
+      {
+        "group": 55,
+        "size": 352,
+        "majority_family": "Mirai",
+        "family_purity": 1.0,
+        "heldout_share": 1.0,
+        "majority_heldout_subtype": "Mirai-udpplain",
+        "heldout_subtype_purity": 1.0
+      },
+      {
+        "group": 56,
+        "size": 75,
+        "majority_family": "Mirai",
+        "family_purity": 1.0,
+        "heldout_share": 1.0,
+        "majority_heldout_subtype": "Mirai-udpplain",
+        "heldout_subtype_purity": 1.0
+      },
+      {
+        "group": 57,
+        "size": 62,
+        "majority_family": "Mirai",
+        "family_purity": 1.0,
+        "heldout_share": 1.0,
+        "majority_heldout_subtype": "Mirai-udpplain",
+        "heldout_subtype_purity": 1.0
+      },
+      {
+        "group": 58,
+        "size": 242,
+        "majority_family": "Mirai",
+        "family_purity": 1.0,
+        "heldout_share": 1.0,
+        "majority_heldout_subtype": "Mirai-udpplain",
+        "heldout_subtype_purity": 1.0
+      },
+      {
+        "group": 59,
+        "size": 101,
+        "majority_family": "Mirai",
+        "family_purity": 1.0,
+        "heldout_share": 1.0,
+        "majority_heldout_subtype": "Mirai-udpplain",
+        "heldout_subtype_purity": 1.0
+      }
+    ]
+  },
+  "review": {
+    "grouped": {
+      "5": {
+        "budget": 5,
+        "reviewed": 5,
+        "heldout_reviewed": 5,
+        "heldout_subtypes_seen": [
+          "Mirai-udpplain"
+        ],
+        "reviews_to_first_heldout": 1,
+        "groups_confirmed_new": 5,
+        "heldout_alerts_explained": 0.3625193712641134,
+        "false_alarms_wrongly_confirmed": 0
+      },
+      "20": {
+        "budget": 20,
+        "reviewed": 20,
+        "heldout_reviewed": 18,
+        "heldout_subtypes_seen": [
+          "Mirai-udpplain"
+        ],
+        "reviews_to_first_heldout": 1,
+        "groups_confirmed_new": 18,
+        "heldout_alerts_explained": 0.5214190834624751,
+        "false_alarms_wrongly_confirmed": 0
+      },
+      "50": {
+        "budget": 50,
+        "reviewed": 50,
+        "heldout_reviewed": 42,
+        "heldout_subtypes_seen": [
+          "Mirai-udpplain"
+        ],
+        "reviews_to_first_heldout": 1,
+        "groups_confirmed_new": 42,
+        "heldout_alerts_explained": 0.6453398273190171,
+        "false_alarms_wrongly_confirmed": 0
+      }
+    },
+    "random": {
+      "5": {
+        "budget": 5,
+        "reviewed": 5,
+        "heldout_reviewed": 4,
+        "heldout_subtypes_seen": [
+          "Mirai-udpplain"
+        ],
+        "reviews_to_first_heldout": 2,
+        "groups_confirmed_new": 0,
+        "heldout_alerts_explained": 0.00022138587558113792,
+        "false_alarms_wrongly_confirmed": 0
+      },
+      "20": {
+        "budget": 20,
+        "reviewed": 20,
+        "heldout_reviewed": 18,
+        "heldout_subtypes_seen": [
+          "Mirai-udpplain"
+        ],
+        "reviews_to_first_heldout": 2,
+        "groups_confirmed_new": 0,
+        "heldout_alerts_explained": 0.0009962364401151207,
+        "false_alarms_wrongly_confirmed": 0
+      },
+      "50": {
+        "budget": 50,
+        "reviewed": 50,
+        "heldout_reviewed": 45,
+        "heldout_subtypes_seen": [
+          "Mirai-greip_flood",
+          "Mirai-udpplain"
+        ],
+        "reviews_to_first_heldout": 2,
+        "groups_confirmed_new": 0,
+        "heldout_alerts_explained": 0.002490591100287802,
+        "false_alarms_wrongly_confirmed": 0
+      }
+    },
+    "top_novelty": {
+      "5": {
+        "budget": 5,
+        "reviewed": 5,
+        "heldout_reviewed": 1,
+        "heldout_subtypes_seen": [
+          "Mirai-greip_flood"
+        ],
+        "reviews_to_first_heldout": 2,
+        "groups_confirmed_new": 0,
+        "heldout_alerts_explained": 5.534646889528448e-05,
+        "false_alarms_wrongly_confirmed": 0
+      },
+      "20": {
+        "budget": 20,
+        "reviewed": 20,
+        "heldout_reviewed": 2,
+        "heldout_subtypes_seen": [
+          "Mirai-greip_flood"
+        ],
+        "reviews_to_first_heldout": 2,
+        "groups_confirmed_new": 0,
+        "heldout_alerts_explained": 0.00011069293779056896,
+        "false_alarms_wrongly_confirmed": 0
+      },
+      "50": {
+        "budget": 50,
+        "reviewed": 50,
+        "heldout_reviewed": 3,
+        "heldout_subtypes_seen": [
+          "Mirai-greip_flood"
+        ],
+        "reviews_to_first_heldout": 2,
+        "groups_confirmed_new": 0,
+        "heldout_alerts_explained": 0.00016603940668585344,
+        "false_alarms_wrongly_confirmed": 0
+      }
+    }
+  }
+}

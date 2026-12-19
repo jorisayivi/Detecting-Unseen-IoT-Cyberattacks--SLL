@@ -1,0 +1,230 @@
+{
+ "note": "Optional alert discovery; not part of the core zero-shot result. Seed-17 group-mask checkpoints at 10% labels. Simulated analyst.",
+ "families": {
+  "Recon": {
+   "kaggle_kernel": "jorisayivi/iot-discovery-recon-grouped-mask-s17-m30-b010",
+   "threshold": 0.8500795960426331,
+   "discovery_alerts": 23172,
+   "heldout_discovery_alerts": 10555,
+   "cache_lineage_audit_used": false,
+   "max_abs_score_difference_vs_saved": 1.0728836059570312e-06,
+   "alerts": 20000,
+   "heldout_alerts": 9133,
+   "groups": 52,
+   "noise_fraction": 0.3394,
+   "heldout_majority_groups": 34,
+   "heldout_capture": 0.5470272637687507,
+   "heldout_group_contamination": 0.004582586172544332,
+   "weighted_family_purity": 0.8236451710566152,
+   "subtype_ari": 0.011940978098859963,
+   "review": {
+    "grouped": {
+     "5": {
+      "heldout_reviewed": 1,
+      "heldout_alerts_explained": 0.13609985765903865,
+      "false_alarms_wrongly_confirmed": 0
+     },
+     "20": {
+      "heldout_reviewed": 10,
+      "heldout_alerts_explained": 0.313040621920508,
+      "false_alarms_wrongly_confirmed": 0
+     },
+     "50": {
+      "heldout_reviewed": 33,
+      "heldout_alerts_explained": 0.542319062739516,
+      "false_alarms_wrongly_confirmed": 3
+     }
+    },
+    "random": {
+     "5": {
+      "heldout_reviewed": 1,
+      "heldout_alerts_explained": 0.00010949304719150334,
+      "false_alarms_wrongly_confirmed": 0
+     },
+     "20": {
+      "heldout_reviewed": 9,
+      "heldout_alerts_explained": 0.00098543742472353,
+      "false_alarms_wrongly_confirmed": 0
+     },
+     "50": {
+      "heldout_reviewed": 24,
+      "heldout_alerts_explained": 0.00262783313259608,
+      "false_alarms_wrongly_confirmed": 0
+     }
+    },
+    "top_novelty": {
+     "5": {
+      "heldout_reviewed": 0,
+      "heldout_alerts_explained": 0.0,
+      "false_alarms_wrongly_confirmed": 0
+     },
+     "20": {
+      "heldout_reviewed": 0,
+      "heldout_alerts_explained": 0.0,
+      "false_alarms_wrongly_confirmed": 0
+     },
+     "50": {
+      "heldout_reviewed": 0,
+      "heldout_alerts_explained": 0.0,
+      "false_alarms_wrongly_confirmed": 0
+     }
+    }
+   },
+   "kmeans_full": {
+    "heldout_capture": 0.936494032628928,
+    "heldout_group_contamination": 0.03104112382462898,
+    "false_alarms_confirmed_B50": 775
+   }
+  },
+  "Web": {
+   "kaggle_kernel": "jorisayivi/iot-discovery-web-grouped-mask-s17-m30-b010",
+   "threshold": 0.7037307620048523,
+   "discovery_alerts": 31471,
+   "heldout_discovery_alerts": 143,
+   "cache_lineage_audit_used": false,
+   "max_abs_score_difference_vs_saved": 7.748603820800781e-07,
+   "alerts": 20000,
+   "heldout_alerts": 94,
+   "groups": 47,
+   "noise_fraction": 0.3205,
+   "heldout_majority_groups": 0,
+   "heldout_capture": 0.0,
+   "heldout_group_contamination": null,
+   "weighted_family_purity": 0.7126563649742458,
+   "subtype_ari": 0.05318542947084395,
+   "review": {
+    "grouped": {
+     "5": {
+      "heldout_reviewed": 0,
+      "heldout_alerts_explained": 0.0,
+      "false_alarms_wrongly_confirmed": 0
+     },
+     "20": {
+      "heldout_reviewed": 0,
+      "heldout_alerts_explained": 0.0,
+      "false_alarms_wrongly_confirmed": 0
+     },
+     "50": {
+      "heldout_reviewed": 0,
+      "heldout_alerts_explained": 0.0,
+      "false_alarms_wrongly_confirmed": 0
+     }
+    },
+    "random": {
+     "5": {
+      "heldout_reviewed": 0,
+      "heldout_alerts_explained": 0.0,
+      "false_alarms_wrongly_confirmed": 0
+     },
+     "20": {
+      "heldout_reviewed": 0,
+      "heldout_alerts_explained": 0.0,
+      "false_alarms_wrongly_confirmed": 0
+     },
+     "50": {
+      "heldout_reviewed": 0,
+      "heldout_alerts_explained": 0.0,
+      "false_alarms_wrongly_confirmed": 0
+     }
+    },
+    "top_novelty": {
+     "5": {
+      "heldout_reviewed": 0,
+      "heldout_alerts_explained": 0.0,
+      "false_alarms_wrongly_confirmed": 0
+     },
+     "20": {
+      "heldout_reviewed": 0,
+      "heldout_alerts_explained": 0.0,
+      "false_alarms_wrongly_confirmed": 0
+     },
+     "50": {
+      "heldout_reviewed": 0,
+      "heldout_alerts_explained": 0.0,
+      "false_alarms_wrongly_confirmed": 0
+     }
+    }
+   },
+   "kmeans_full": {
+    "heldout_capture": 0.0,
+    "heldout_group_contamination": null,
+    "false_alarms_confirmed_B50": 0
+   }
+  },
+  "Mirai": {
+   "kaggle_kernel": "jorisayivi/iot-discovery-mirai-grouped-mask-s17-m30-b010",
+   "threshold": 1.055127501487732,
+   "discovery_alerts": 52532,
+   "heldout_discovery_alerts": 47452,
+   "cache_lineage_audit_used": true,
+   "max_abs_score_difference_vs_saved": 1.3113021850585938e-06,
+   "alerts": 20000,
+   "heldout_alerts": 18068,
+   "groups": 60,
+   "noise_fraction": 0.3281,
+   "heldout_majority_groups": 49,
+   "heldout_capture": 0.6680318795660837,
+   "heldout_group_contamination": 0.0001656726308813784,
+   "weighted_family_purity": 0.9685221015031998,
+   "subtype_ari": 0.003899577509584604,
+   "review": {
+    "grouped": {
+     "5": {
+      "heldout_reviewed": 5,
+      "heldout_alerts_explained": 0.3625193712641134,
+      "false_alarms_wrongly_confirmed": 0
+     },
+     "20": {
+      "heldout_reviewed": 18,
+      "heldout_alerts_explained": 0.5214190834624751,
+      "false_alarms_wrongly_confirmed": 0
+     },
+     "50": {
+      "heldout_reviewed": 42,
+      "heldout_alerts_explained": 0.6453398273190171,
+      "false_alarms_wrongly_confirmed": 0
+     }
+    },
+    "random": {
+     "5": {
+      "heldout_reviewed": 4,
+      "heldout_alerts_explained": 0.00022138587558113792,
+      "false_alarms_wrongly_confirmed": 0
+     },
+     "20": {
+      "heldout_reviewed": 18,
+      "heldout_alerts_explained": 0.0009962364401151207,
+      "false_alarms_wrongly_confirmed": 0
+     },
+     "50": {
+      "heldout_reviewed": 45,
+      "heldout_alerts_explained": 0.002490591100287802,
+      "false_alarms_wrongly_confirmed": 0
+     }
+    },
+    "top_novelty": {
+     "5": {
+      "heldout_reviewed": 1,
+      "heldout_alerts_explained": 5.534646889528448e-05,
+      "false_alarms_wrongly_confirmed": 0
+     },
+     "20": {
+      "heldout_reviewed": 2,
+      "heldout_alerts_explained": 0.00011069293779056896,
+      "false_alarms_wrongly_confirmed": 0
+     },
+     "50": {
+      "heldout_reviewed": 3,
+      "heldout_alerts_explained": 0.00016603940668585344,
+      "false_alarms_wrongly_confirmed": 0
+     }
+    }
+   },
+   "kmeans_full": {
+    "heldout_capture": 0.9960150542395395,
+    "heldout_group_contamination": 0.0017750166407810074,
+    "false_alarms_confirmed_B50": 108
+   }
+  }
+ }
+}

@@ -1,0 +1,42 @@
+{
+  "base_revision": "5833e1ac4eaf9dbcf33f4a4d3e2ceecd1d589e20",
+  "files": {
+    "configs/README.md": "1e4b76596089f7cc7e69b8e7d6a47b80c89bf7d419f429b7f44c2fb63e4b8d6c",
+    "configs/ciciot2023_manifest.json": "5043c5298bf8f293e9b2b42bbcf000580d0518e98576857032855d7941694680",
+    "configs/dataset_spec.json": "7915617413a8965267b4caadf92e32196de76fac358f553d9f55e2483b01193c",
+    "configs/experiment_stages.json": "2c40f33e35fc96ed135d3cabf555b6ff5ce93564f39e1d8a6f1212ea67088703",
+    "configs/overnight_plan.json": "764fd3250275cf0c3775936a59fa59f7942b34af353ee3e112ad7638b7a49cf7",
+    "configs/run_registry.json": "688cb0300b8c40e7607cdfcc228e39ebe9f0bdc272feacdca70ae2a7df012a2b",
+    "configs/study.json": "a96a9ce33e9943b892c37220298febaacaa68a70f9d8c305f95b86fcccaf9148",
+    "iotids/__init__.py": "2f7719ef4f1b840d1240f027e51475868e9c98ad789140965723601fc8f21e6a",
+    "iotids/clustering_compare.py": "5ba599bd80d661e1b8f0d4fa45180f04481ccc3b7d82e01b283b7974c4fd25c5",
+    "iotids/data.py": "8a9b358b17a9d0c8a6e10b43bee97369084714f3331566d69f07d4efacf316b2",
+    "iotids/detection.py": "fdf4d4171586381e437aefa58d077c4e9d51c1d681d58c5f44d5730037bced6d",
+    "iotids/discovery.py": "22a2db206b27146b3f39d2c32577e61c6743e35407c03256cde5f4fc0646cad6",
+    "iotids/model.py": "7c8244029ddcef161c4090b6af32ba97ba3a7cbfcfc2d96762d958df2d2a740c",
+    "scripts/audit_csv.py": "1f30d28e9a489f66687f811635d2dd33470dcfca359af239a379483ece0c584a",
+    "scripts/build_caches.py": "1108d5157b6a9d53768ab693452a6ca7d32166cd9017eb155f47d60f476f1c25",
+    "scripts/cache_compatibility.py": "4fe96760e6552ceab5d6e6af3a565951111e9910edcdd7a5b8022c2175236db4",
+    "scripts/cache_holdout.py": "51fd11a801ada7af45045a0407113bf151b181121e011f8bfebb55af4cd3a37e",
+    "scripts/check_environment.py": "3f4d844238dba14acda05b0092a1938c5cf685c71502c16ff3e2112c9c5a33cb",
+    "scripts/cluster_alerts.py": "ffa5cac60e111880bc9bf518fce4f8e22af534d55d0c34173547c469001e52dc",
+    "scripts/collect_results.py": "c585136c48262756262002ad841fd31c1ab389158b9fd9ae605010dcf46babd6",
+    "scripts/compare_clustering.py": "da816cc8d2d6c1c0de8746c692c1f9f53db2131bb8d149c6203d61223b1663c5",
+    "scripts/download_data.py": "0819b9f89e115eb57bda80f370bbd84e22ab725ad8527b38a125b31d56957ca3",
+    "scripts/export_discovery.py": "98297807943e23e2875fced8fa4fbe993a0c22a4449ac80283f6b77a06900920",
+    "scripts/kaggle_prepare.py": "672b1cf263465c3ba7bdea29cb4d1e29ef3ed364dca7ef93a63c5fffacda2ea4",
+    "scripts/kaggle_session.py": "59e51a59e11e47c033e5993937e34d0b4aa5a3c9951b7afde0952ffb6cc42286",
+    "scripts/make_overnight_plan.py": "e6f70d3f15deba6f4489cca8279d102c2f0504cf16306c53e92cdeed89c565aa",
+    "scripts/merge_kaggle_results.py": "f23adcf8a89b9e30c02f2f1625122c2f78bb736bddb22ff78c92dc59f58a0379",
+    "scripts/plan_experiments.py": "2203573bd70328b50d7f29816a8c488df60d77c3b9dd6388def68592c6d40fc6",
+    "scripts/prepare_data.py": "f1d87b6b2d46af998e4ed3db0aa288a04b939d880b1560f051a1e29ee9a5fa35",
+    "scripts/train.py": "39906dd1c033304a4412167b38c7b5d4cc7d2bbd58c01f13d81100663014dfeb"
+  },
+  "uncommitted_paths": [
+    "iotids/clustering_compare.py",
+    "iotids/discovery.py",
+    "scripts/cluster_alerts.py",
+    "scripts/compare_clustering.py",
+    "scripts/export_discovery.py"
+  ]
+}
